@@ -77,6 +77,14 @@ Só podemos dizer uma coisa: **isso é só o começo.** Fique de olho. 🚀
 
 O Heavenly Ports é um **fork**: nasceu de **vários projetos open source** e foi reconstruído com identidade, catálogo, servidor e assinatura próprios, mantidos por MAOU.
 
+## ⚖️ Disclaimer
+
+O **Heavenly Ports** é um projeto independente, sem afiliação com as empresas donas dos jogos, consoles ou marcas citados. Todos os nomes, marcas e imagens pertencem aos seus respectivos donos e aparecem aqui apenas para identificação.
+
+Este projeto **não distribui jogos nem arquivos de jogos**. O aplicativo apenas organiza informações sobre portes criados pela comunidade e ajuda na instalação deles; os arquivos originais de cada jogo devem vir da cópia legítima do próprio usuário.
+
+Cada porte é mantido pelo seu autor, e os links levam aos projetos originais. O uso do aplicativo e dos portes é de responsabilidade de cada usuário, que deve respeitar as leis do seu país e os direitos dos donos das obras.
+
 ## Licença e créditos
 
 GPL-3.0. Veja `LICENSE` e `NOTICE.md`.
