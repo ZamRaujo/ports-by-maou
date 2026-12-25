@@ -1,0 +1,56 @@
+name: Build
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode binary assets
+        run: |
+          python3 tools/decode_binaries.py
+          find app/src/main/res -name "*.b64" -delete
+      - name: Assinatura própria
+        env:
+          KS_PASS: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          base64 -d signing/keystore.b64 > ports-by-maou.jks
+          printf 'storeFile=ports-by-maou.jks\nstorePassword=%s\nkeyAlias=maou\nkeyPassword=%s\n' "$KS_PASS" "$KS_PASS" > keystore.properties
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Tests
+        run: ./gradlew :core:test
+      - name: Debug build
+        run: ./gradlew :app:assembleRelease
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ports-by-maou-debug-apk
+          path: app/build/outputs/apk/release/*.apk
+  catalog:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate catalog
+        run: python3 tools/gerar_catalogo.py
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: catalog-dist
+      - id: deployment
+        uses: actions/deploy-pages@v4
