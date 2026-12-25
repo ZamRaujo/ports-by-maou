@@ -1,0 +1,40 @@
+name: Sincronizar catalogo
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 * * * *'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Importar catalogo
+        env:
+          FONTE_CATALOGO: ${{ secrets.FONTE_CATALOGO }}
+        run: |
+          curl -s "$FONTE_CATALOGO" -o /tmp/fonte.html
+          python3 tools/importar_catalogo.py /tmp/fonte.html
+      - name: Commit se houver mudancas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Catalogo sincronizado"
+          git push || true
+      - name: Gerar catalogo
+        run: python3 tools/gerar_catalogo.py
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: catalog-dist
+      - id: deployment
+        uses: actions/deploy-pages@v4
