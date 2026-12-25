@@ -21,6 +21,7 @@ class App : Application(), ImageLoaderFactory {
         AppLog.init(this)
         // Anonymous Statistics: on unless turned off in Settings or the setup wizard.
         Stats.load(this)
+        Sinal.enviar(this)
         // Potato Mode from the first frame (settings haven't loaded yet): the last answer, or the hardware check once.
         Potato.on = Potato.startValue(this)
         // Background check for newer versions of installed ports, every 12 hours. (WorkManager's setup is slow, so it

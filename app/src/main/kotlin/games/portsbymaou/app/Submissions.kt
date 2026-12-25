@@ -111,4 +111,10 @@ class SubmissionClient(
             if (testedDevice.isNotBlank()) put("testedDevice", testedDevice)
             if (notes.isNotBlank()) put("notes", notes)
         })
+
+    suspend fun sendSinal(codigo: String, versao: String, modelo: String, android: String, primeira: Boolean): Result<Unit> =
+        post("/v1/sinal", buildJsonObject {
+            put("codigo", codigo); put("versao", versao); put("modelo", modelo)
+            put("android", android); put("primeira", primeira)
+        })
 }
