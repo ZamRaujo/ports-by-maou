@@ -27,8 +27,8 @@ android {
         applicationId = "games.portsbymaou.app"
         minSdk = 26 // Android 8.0
         targetSdk = 35
-        versionCode = 16
-        versionName = "0.3.8"
+        versionCode = 17
+        versionName = "0.3.9"
         buildConfigField("String", "CATALOG_URL", "\"https://zamraujo.github.io/ports-by-maou\"")
         // The catalog Worker's write endpoints (compatibility reports, port suggestions).
         buildConfigField("String", "API_URL", "\"https://heavenly-ports-relatos.samuel18matrys.workers.dev\"")
