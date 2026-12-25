@@ -1,0 +1,5429 @@
+[
+ {
+  "id": "WjPxLefBI9MoPm",
+  "apId": 62,
+  "name": "Anbernic RG 353M",
+  "model": "RG 353M",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/207d1430bd6e0b79fa38.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/de48771a4b3f8ea0d41a.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Compacto",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "2uREFQkqd7VFtq",
+    "name": "RK3566",
+    "manufacturer": "RockChip",
+    "performance": "Fraco",
+    "score": 14
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 14,
+  "priceTier": "Econômico",
+  "price": 118,
+  "ram": [
+   "2GB"
+  ],
+  "gpu": "Mali-G52 MC1",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "11"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks"
+  ],
+  "features": [
+   "Metal"
+  ],
+  "activeCooling": false,
+  "videoOut": true,
+  "released": "2022-11-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": [
+   {
+    "id": "npdINtRstQUrhk",
+    "name": "NEW5SAVE - $5 de desconto em pedidos de $100+ para novos pedidos",
+    "code": "NEW5SAVE",
+    "amount": "$5 de desconto em pedidos de $100+ para novos pedidos",
+    "store": "Anbernic Store",
+    "expires": null
+   }
+  ]
+ },
+ {
+  "id": "izsoqRHWWd6ePT",
+  "apId": 67,
+  "name": "Anbernic RG 353P",
+  "model": "RG 353P",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/63e2957e358d8e8fe511.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/d0eb092d2faa3407bcf5.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Compacto",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "2uREFQkqd7VFtq",
+    "name": "RK3566",
+    "manufacturer": "RockChip",
+    "performance": "Fraco",
+    "score": 14
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 14,
+  "priceTier": "Econômico",
+  "price": 88,
+  "ram": [
+   "2GB"
+  ],
+  "gpu": "Mali-G52 MC1",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "11"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks"
+  ],
+  "features": [],
+  "activeCooling": false,
+  "videoOut": true,
+  "released": "2022-06-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": [
+   {
+    "id": "npdINtRstQUrhk",
+    "name": "NEW5SAVE - $5 de desconto em pedidos de $100+ para novos pedidos",
+    "code": "NEW5SAVE",
+    "amount": "$5 de desconto em pedidos de $100+ para novos pedidos",
+    "store": "Anbernic Store",
+    "expires": null
+   }
+  ]
+ },
+ {
+  "id": "L9S0kqlIgV89Ab",
+  "apId": 64,
+  "name": "Anbernic RG 353V",
+  "model": "RG 353V",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/ea15357aa0421a0a7bc4.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/35f7d3fa57c53d69f6c3.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Vertical",
+  "size": "Compacto",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "2uREFQkqd7VFtq",
+    "name": "RK3566",
+    "manufacturer": "RockChip",
+    "performance": "Fraco",
+    "score": 14
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 14,
+  "priceTier": "Econômico",
+  "price": 98,
+  "ram": [
+   "2GB"
+  ],
+  "gpu": "Mali-G52 MC1",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "11"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks"
+  ],
+  "features": [],
+  "activeCooling": false,
+  "videoOut": true,
+  "released": "2022-09-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": [
+   {
+    "id": "npdINtRstQUrhk",
+    "name": "NEW5SAVE - $5 de desconto em pedidos de $100+ para novos pedidos",
+    "code": "NEW5SAVE",
+    "amount": "$5 de desconto em pedidos de $100+ para novos pedidos",
+    "store": "Anbernic Store",
+    "expires": null
+   }
+  ]
+ },
+ {
+  "id": "dAovFINbeZ1zR8",
+  "apId": 60,
+  "name": "Anbernic RG 405M",
+  "model": "RG 405M",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/bfab40c11066ffbbf1a6.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/6b58ee1a0f67d1cb3e81.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/e1f8304bd8ae4697aa8d.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "31SHFCpltU8gT1",
+    "name": "Tiger T618",
+    "manufacturer": "UNISOC",
+    "performance": "Low-End",
+    "score": 30
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 30,
+  "priceTier": "Econômico",
+  "price": 119,
+  "ram": [
+   "4GB"
+  ],
+  "gpu": "Mali-G52 MC2",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "12"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "Metal"
+  ],
+  "activeCooling": true,
+  "videoOut": false,
+  "released": "2023-03-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "EG00SI81a0knIJ",
+  "apId": 57,
+  "name": "Anbernic RG 405V",
+  "model": "RG 405V",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/89f3c76421fd1f657337.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/ac9e6605ba08e6d26290.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Vertical",
+  "size": "Compacto",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "31SHFCpltU8gT1",
+    "name": "Tiger T618",
+    "manufacturer": "UNISOC",
+    "performance": "Low-End",
+    "score": 30
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 30,
+  "priceTier": "Econômico",
+  "price": 109,
+  "ram": [
+   "4GB"
+  ],
+  "gpu": "Mali-G52 MC2",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "12"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": false,
+  "released": "2023-09-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "v6stVbXlJCOzei",
+  "apId": 43,
+  "name": "Anbernic RG 406H",
+  "model": "RG 406H",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/4b19ed0a2ebf640f1f65.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/09871c724e9b3bf62ff6.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "WBTkcUEpFymo9k",
+    "name": "Tiger T820",
+    "manufacturer": "UNISOC",
+    "performance": "Intermediário baixo",
+    "score": 36
+   }
+  ],
+  "performance": "Intermediário baixo",
+  "performanceScore": 36,
+  "priceTier": "Intermediário",
+  "price": 149,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Mali-G57 MC4",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2024-12-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "xcmIvt2cE8Vt3g",
+  "apId": 49,
+  "name": "Anbernic RG 406V",
+  "model": "RG 406V",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/257bfbe6f4faebab516a.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/21c657308787db9fad98.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Vertical",
+  "size": "Compacto",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "WBTkcUEpFymo9k",
+    "name": "Tiger T820",
+    "manufacturer": "UNISOC",
+    "performance": "Intermediário baixo",
+    "score": 36
+   }
+  ],
+  "performance": "Intermediário baixo",
+  "performanceScore": 36,
+  "priceTier": "Intermediário",
+  "price": 149,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Mali-G57 MC4",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2024-09-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "Sd6X9xyKlkX5Y8",
+  "apId": 27,
+  "name": "Anbernic RG 476H",
+  "model": "RG 476H",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/2f68d1c45ab0c1b008c0.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/8c2b3dea9a4033f7d1af.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "WBTkcUEpFymo9k",
+    "name": "Tiger T820",
+    "manufacturer": "UNISOC",
+    "performance": "Intermediário baixo",
+    "score": 36
+   }
+  ],
+  "performance": "Intermediário baixo",
+  "performanceScore": 36,
+  "priceTier": "Intermediário",
+  "price": 160,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Mali-G57 MC4",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "Tela de alta taxa"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-09-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": [
+   {
+    "id": "npdINtRstQUrhk",
+    "name": "NEW5SAVE - $5 de desconto em pedidos de $100+ para novos pedidos",
+    "code": "NEW5SAVE",
+    "amount": "$5 de desconto em pedidos de $100+ para novos pedidos",
+    "store": "Anbernic Store",
+    "expires": null
+   }
+  ]
+ },
+ {
+  "id": "bSFnn6QtLMk5zr",
+  "apId": 28,
+  "name": "Anbernic RG 477M",
+  "model": "RG 477M",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/ecc152da90e4d78810ce.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/c62d515ca420f48d4348.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "lqGO7GSQzlj9gu",
+    "name": "Dimensity 8300",
+    "manufacturer": "MediaTek",
+    "performance": "Topo de linha",
+    "score": 70
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 70,
+  "priceTier": "Intermediário alto",
+  "price": 264,
+  "ram": [
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Mali-G615 MC6",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "14"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "Metal",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-08-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": [
+   {
+    "id": "npdINtRstQUrhk",
+    "name": "NEW5SAVE - $5 de desconto em pedidos de $100+ para novos pedidos",
+    "code": "NEW5SAVE",
+    "amount": "$5 de desconto em pedidos de $100+ para novos pedidos",
+    "store": "Anbernic Store",
+    "expires": null
+   }
+  ]
+ },
+ {
+  "id": "AlYhKXOx5ZyU5u",
+  "apId": 17,
+  "name": "Anbernic RG 477V",
+  "model": "RG 477V",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/d02673cb3b01c269659d.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/4d63b8f8b8727ba9fcb9.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/a8d219533df31a74e0c5.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Vertical",
+  "size": "Médio",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "lqGO7GSQzlj9gu",
+    "name": "Dimensity 8300",
+    "manufacturer": "MediaTek",
+    "performance": "Topo de linha",
+    "score": 70
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 70,
+  "priceTier": "Intermediário alto",
+  "price": 259,
+  "ram": [
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Mali-G615 MC6",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "14"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "Tela de alta taxa"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-12-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "ce3abgHxlJimwt",
+  "apId": 98,
+  "name": "Anbernic RG 47G1",
+  "model": "RG 47G1",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/4ff12b807b6f77d0dfe9.webp",
+  "images": [],
+  "status": "Em breve",
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Vertical",
+  "size": "Grande",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "v48rm30SNRsGCS",
+    "name": "Snapdragon G1 Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário baixo",
+    "score": 32
+   }
+  ],
+  "performance": "Intermediário baixo",
+  "performanceScore": 32,
+  "priceTier": null,
+  "price": null,
+  "ram": [
+   "4GB",
+   "8GB"
+  ],
+  "gpu": "Adreno A12",
+  "gpuArch": "Adreno G-Series",
+  "androidVersions": [
+   "14"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "L2/R2 Buttons (Switch Style)"
+  ],
+  "features": [
+   "Tela de alta taxa"
+  ],
+  "activeCooling": true,
+  "videoOut": false,
+  "released": "2027-01-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "V69WuR0yxFEYlT",
+  "apId": 63,
+  "name": "Anbernic RG 505",
+  "model": "RG 505",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/ee9fb18fbc2413b6b038.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/28105f9ffd6872b3f750.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "31SHFCpltU8gT1",
+    "name": "Tiger T618",
+    "manufacturer": "UNISOC",
+    "performance": "Low-End",
+    "score": 30
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 30,
+  "priceTier": "Econômico",
+  "price": 109,
+  "ram": [
+   "4GB"
+  ],
+  "gpu": "Mali-G52 MC2",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "12"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2022-11-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": [
+   {
+    "id": "npdINtRstQUrhk",
+    "name": "NEW5SAVE - $5 de desconto em pedidos de $100+ para novos pedidos",
+    "code": "NEW5SAVE",
+    "amount": "$5 de desconto em pedidos de $100+ para novos pedidos",
+    "store": "Anbernic Store",
+    "expires": null
+   }
+  ]
+ },
+ {
+  "id": "NaBP49j3THdhMx",
+  "apId": 69,
+  "name": "Anbernic RG 552",
+  "model": "RG 552",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/c4f20dd72421cdf06921.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/921069249327a3ce689f.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/62273d2dd5274e749e43.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "5:3",
+  "chipsets": [
+   {
+    "id": "eWyaOymNiFmiSt",
+    "name": "RK3399",
+    "manufacturer": "RockChip",
+    "performance": "Low-End",
+    "score": 21
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 21,
+  "priceTier": "Econômico",
+  "price": 119,
+  "ram": [
+   "4GB"
+  ],
+  "gpu": "Mali-T860 MP4",
+  "gpuArch": "Mali Midgard",
+  "androidVersions": [
+   "11"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2021-12-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": [
+   {
+    "id": "npdINtRstQUrhk",
+    "name": "NEW5SAVE - $5 de desconto em pedidos de $100+ para novos pedidos",
+    "code": "NEW5SAVE",
+    "amount": "$5 de desconto em pedidos de $100+ para novos pedidos",
+    "store": "Anbernic Store",
+    "expires": null
+   }
+  ]
+ },
+ {
+  "id": "jAEJhdw02wRB8T",
+  "apId": 52,
+  "name": "Anbernic RG 556",
+  "model": "RG 556",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/05abddefb8e24b268aeb.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/1226d3a47598b25745bd.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "WBTkcUEpFymo9k",
+    "name": "Tiger T820",
+    "manufacturer": "UNISOC",
+    "performance": "Intermediário baixo",
+    "score": 36
+   }
+  ],
+  "performance": "Intermediário baixo",
+  "performanceScore": 36,
+  "priceTier": "Intermediário",
+  "price": 179,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Mali-G57 MC4",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2024-03-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "2RAnIP7NfKJLGg",
+  "apId": 37,
+  "name": "Anbernic RG 557",
+  "model": "RG 557",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/1d06f9d1d691540be34c.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/7096dc9b48ef0e19caf5.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "lqGO7GSQzlj9gu",
+    "name": "Dimensity 8300",
+    "manufacturer": "MediaTek",
+    "performance": "Topo de linha",
+    "score": 70
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 70,
+  "priceTier": "Intermediário alto",
+  "price": 275,
+  "ram": [
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Mali-G615 MC6",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "14"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-04-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": [
+   {
+    "id": "pqk48RskwGF43C",
+    "name": "ABN - A partir de $299.19",
+    "code": "ABN",
+    "amount": "A partir de $299.19",
+    "store": "LITNXT",
+    "expires": null
+   }
+  ]
+ },
+ {
+  "id": "lUuxrqqGjiRPWr",
+  "apId": 1,
+  "name": "Anbernic RG 55G1",
+  "model": "RG 55G1",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/6760706923514500c33c.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/c3cc112e6c0d53938220.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/1f0b35fc48e857aa60af.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "v48rm30SNRsGCS",
+    "name": "Snapdragon G1 Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário baixo",
+    "score": 32
+   }
+  ],
+  "performance": "Intermediário baixo",
+  "performanceScore": 32,
+  "priceTier": "Intermediário",
+  "price": 149,
+  "ram": [
+   "4GB",
+   "8GB"
+  ],
+  "gpu": "Adreno A12",
+  "gpuArch": "Adreno G-Series",
+  "androidVersions": [
+   "14"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": false,
+  "released": "2026-09-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "SNXJoGcUaGFWh5",
+  "apId": 55,
+  "name": "Anbernic RG ARC-D",
+  "model": "RG ARC-D",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/438564e9dfdeddc5055c.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/59494a24b279f2fc5efe.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "2uREFQkqd7VFtq",
+    "name": "RK3566",
+    "manufacturer": "RockChip",
+    "performance": "Fraco",
+    "score": 14
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 14,
+  "priceTier": "Econômico",
+  "price": 88,
+  "ram": [
+   "4GB"
+  ],
+  "gpu": "Mali-G52 MC1",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "11"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "No L3/R3",
+   "Touch Screen Display"
+  ],
+  "features": [],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2023-11-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": [
+   {
+    "id": "npdINtRstQUrhk",
+    "name": "NEW5SAVE - $5 de desconto em pedidos de $100+ para novos pedidos",
+    "code": "NEW5SAVE",
+    "amount": "$5 de desconto em pedidos de $100+ para novos pedidos",
+    "store": "Anbernic Store",
+    "expires": null
+   }
+  ]
+ },
+ {
+  "id": "Zf0lipWFyfaSxw",
+  "apId": 51,
+  "name": "Anbernic RG Cube",
+  "model": "RG Cube",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/9dbc44cea3c78c461022.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/472c50984994fd80da3b.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/976c86f0c8aa1f7b6bbe.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "1:1",
+  "chipsets": [
+   {
+    "id": "WBTkcUEpFymo9k",
+    "name": "Tiger T820",
+    "manufacturer": "UNISOC",
+    "performance": "Intermediário baixo",
+    "score": 36
+   }
+  ],
+  "performance": "Intermediário baixo",
+  "performanceScore": 36,
+  "priceTier": "Econômico",
+  "price": 123,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Mali-G57 MC4",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2024-06-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "DtS4FmNds3sYNT",
+  "apId": 80,
+  "name": "Anbernic RG DDS",
+  "model": "RG DDS",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/d6f41e7ad2e0197ca1c5.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Duas telas dobrável",
+  "size": "Médio",
+  "aspectRatio": "5:3",
+  "chipsets": [
+   {
+    "id": "7xNURYxAup21od",
+    "name": "Snapdragon G2 Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 64
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 64,
+  "priceTier": "Topo de linha",
+  "price": 299,
+  "ram": [
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Adreno G22",
+  "gpuArch": "Adreno G-Series",
+  "androidVersions": [
+   "16"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "Tela dupla"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2026-10-15",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "MZ7eYfKJg4M21k",
+  "apId": 18,
+  "name": "Anbernic RG DS",
+  "model": "RG DS",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/5071689536a9464908b6.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/6959030e6e35eaf8298e.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/4b42945cce1d88c9cd2c.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Duas telas dobrável",
+  "size": "Médio",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "ELlsTsQ4C2jZAt",
+    "name": "RK3568",
+    "manufacturer": "RockChip",
+    "performance": "Fraco",
+    "score": 15
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 15,
+  "priceTier": "Econômico",
+  "price": 95,
+  "ram": [
+   "3GB"
+  ],
+  "gpu": "Mali-G52 MC1",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "14"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "Tela dupla"
+  ],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2025-12-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "pvMEbnnP5YtrLd",
+  "apId": 8,
+  "name": "Anbernic RG Rotate",
+  "model": "RG Rotate",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/c81ea83a77c0365133f9.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/9c29775ee5adfc3b12ad.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/0cbd6052b4724354b7c9.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/aaae13ee03fd7255d266.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/f02678dfae9105e1ebaa.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Quadrado",
+  "size": "Pequeno",
+  "aspectRatio": "1:1",
+  "chipsets": [
+   {
+    "id": "31SHFCpltU8gT1",
+    "name": "Tiger T618",
+    "manufacturer": "UNISOC",
+    "performance": "Low-End",
+    "score": 30
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 30,
+  "priceTier": "Econômico",
+  "price": 88,
+  "ram": [
+   "3GB"
+  ],
+  "gpu": "Mali-G52 MC2",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "12"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "No Analog Sticks",
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "Metal",
+   "Rotate Out"
+  ],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2026-05-01",
+  "notes": null,
+  "reviewVideo": "https://youtu.be/p2xMh_6enyk",
+  "recommendedPortIds": [
+   "S9cGJZ2wmMmCjF",
+   "Mf2cWaaaqQCUew"
+  ],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "Dpf61UdsdGi6ok",
+  "apId": 31,
+  "name": "Anbernic RG Slide",
+  "model": "RG Slide",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/db4fda6583fecf3fb44e.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/3c8ba1245576f2be4644.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "WBTkcUEpFymo9k",
+    "name": "Tiger T820",
+    "manufacturer": "UNISOC",
+    "performance": "Intermediário baixo",
+    "score": 36
+   }
+  ],
+  "performance": "Intermediário baixo",
+  "performanceScore": 36,
+  "priceTier": "Intermediário",
+  "price": 139,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Mali-G57 MC4",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "Tela de alta taxa",
+   "Slide Out"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-06-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "1wOoRWSEQqwgvg",
+  "apId": 9,
+  "name": "Anbernic RG Vita",
+  "model": "RG Vita",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/77e53b7ab715e8d78298.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/4e6bacafceebaf39147b.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/19985148216d5cde38e1.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/b6c00b17e19c5ac2c72f.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/dbfdee345cd0b147786e.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "31SHFCpltU8gT1",
+    "name": "Tiger T618",
+    "manufacturer": "UNISOC",
+    "performance": "Low-End",
+    "score": 30
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 30,
+  "priceTier": "Econômico",
+  "price": 99,
+  "ram": [
+   "3GB"
+  ],
+  "gpu": "Mali-G52 MC2",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "12"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": false,
+  "released": "2026-03-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "adehMjuw7450Zn",
+  "apId": 10,
+  "name": "Anbernic RG Vita Pro",
+  "model": "RG Vita Pro",
+  "company": "Anbernic",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/7c4ad92aaae5dd515f39.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/543ec880610becbbfada.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/1f908190c537ebe7f380.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/7bed6e370d76411e5625.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "tdmsZjLOuomNtD",
+    "name": "RK3576",
+    "manufacturer": "RockChip",
+    "performance": "Intermediário",
+    "score": 38
+   }
+  ],
+  "performance": "Intermediário",
+  "performanceScore": 38,
+  "priceTier": "Intermediário",
+  "price": 139,
+  "ram": [
+   "4GB"
+  ],
+  "gpu": "Mali-G52 MC3",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "14"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2026-03-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "Pa2cTjY4HIe1RK",
+  "apId": 33,
+  "name": "AYANEO Pocket ACE",
+  "model": "Pocket ACE",
+  "company": "AYANEO",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/e28ae1ba2f30fc8152ec.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/4e117176262595941e49.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/a94ed258c46d7d278ee7.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "3:2",
+  "chipsets": [
+   {
+    "id": "fN75ik1TXMM57Q",
+    "name": "Snapdragon G3x Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 84
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 84,
+  "priceTier": "Topo de linha",
+  "price": 329,
+  "ram": [
+   "8GB",
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno A32",
+  "gpuArch": "Adreno G-Series",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-05-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": [
+   {
+    "id": "Tt7sH3Dq6aJEjX",
+    "name": "AYANEO - A partir de $439.99",
+    "code": "AYANEO",
+    "amount": "A partir de $439.99",
+    "store": "LITNXT",
+    "expires": null
+   }
+  ]
+ },
+ {
+  "id": "3cggyY4G6wuDGo",
+  "apId": 44,
+  "name": "AYANEO Pocket Air",
+  "model": "Pocket Air",
+  "company": "AYANEO",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/984153242a0c9d3144fd.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "nvB7S13JH5j4u7",
+    "name": "Dimensity 1200",
+    "manufacturer": "MediaTek",
+    "performance": "Intermediário",
+    "score": 52
+   }
+  ],
+  "performance": "Intermediário",
+  "performanceScore": 52,
+  "priceTier": "Intermediário alto",
+  "price": 279,
+  "ram": [
+   "6GB",
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Mali-G77 MC9",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "12"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2023-09-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "XHaHzmAuEAHzo6",
+  "apId": 19,
+  "name": "AYANEO Pocket Air Mini",
+  "model": "Pocket Air Mini",
+  "company": "AYANEO",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/1e189bc6d0d90be26cac.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/b102ea18eb43af923f07.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/e6204c63c867cfbaed66.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/266272e9b2e4621c301c.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/bf570349fe44580aa03d.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/b93dbb5c86aa668fbd3a.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/5182e35d9d5ffb2c7de8.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Compacto",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "fLbVu4nNZEEt5a",
+    "name": "Helio G90T",
+    "manufacturer": "MediaTek",
+    "performance": "Low-End",
+    "score": 31
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 31,
+  "priceTier": "Econômico",
+  "price": 90,
+  "ram": [
+   "2GB",
+   "3GB"
+  ],
+  "gpu": "Mali-G76 MC4",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "11"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": false,
+  "released": "2025-11-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "e3HNRAJrnWP031",
+  "apId": 42,
+  "name": "AYANEO Pocket DMG",
+  "model": "Pocket DMG",
+  "company": "AYANEO",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/87dbe4471a69c00fbdb0.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/e6f8a87dc71bde58eba4.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/6fa0ec7854c3ac861ad2.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/b0408c404af68d8564cf.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/7493435d1843f7097b84.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/1f3d9d5e9014fd34c8b8.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/a008de879caf41d84542.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "31:27",
+  "chipsets": [
+   {
+    "id": "fN75ik1TXMM57Q",
+    "name": "Snapdragon G3x Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 84
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 84,
+  "priceTier": "Topo de linha",
+  "price": 340,
+  "ram": [
+   "8GB",
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno A32",
+  "gpuArch": "Adreno G-Series",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "One Analog Stick",
+   "Touchpad"
+  ],
+  "features": [
+   "OLED"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2024-12-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "oIWa2ZqRUEFm3j",
+  "apId": 23,
+  "name": "AYANEO Pocket DS",
+  "model": "Pocket DS",
+  "company": "AYANEO",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/6daf74ea6a66743a32e3.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/ee7760dc331f7fa3a28f.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/2a7c2f1ba2acddbc4b38.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/127f7152a7b7128c5e63.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/1b1e37da217b90922820.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/ab409caae2ca0d39be8b.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/37f23882719aaa7f6cd4.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Duas telas dobrável",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "fN75ik1TXMM57Q",
+    "name": "Snapdragon G3x Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 84
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 84,
+  "priceTier": "Premium raro",
+  "price": 579,
+  "ram": [
+   "8GB",
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno A32",
+  "gpuArch": "Adreno G-Series",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "L2/R2 Triggers (PS/XB Style)",
+   "Gyroscope"
+  ],
+  "features": [
+   "Metal",
+   "Tela dupla"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-10-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "jhttMpzk4yPfCQ",
+  "apId": 45,
+  "name": "AYANEO Pocket EVO",
+  "model": "Pocket EVO",
+  "company": "AYANEO",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/f6cb4b0dd9a220db1657.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/5051cebce9ffc036c3d1.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/22e43a2617c87721181c.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/b3255335d83a446f820e.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "fN75ik1TXMM57Q",
+    "name": "Snapdragon G3x Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 84
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 84,
+  "priceTier": "Premium raro",
+  "price": 499,
+  "ram": [
+   "8GB",
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno A32",
+  "gpuArch": "Adreno G-Series",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "Tela de alta taxa"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2024-11-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "vlerXlL0qgqEiD",
+  "apId": 47,
+  "name": "AYANEO Pocket Micro",
+  "model": "Pocket Micro",
+  "company": "AYANEO",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/06a1c58760f6a15ccde6.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/60d41f35c35755cb622e.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/789a2b117919bb833bce.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/6fcc9a359f4b8ccc2ece.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/cccb03d754d13d040bf2.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Compacto",
+  "aspectRatio": "3:2",
+  "chipsets": [
+   {
+    "id": "G7n8wndPcUxMYk",
+    "name": "Helio G99",
+    "manufacturer": "MediaTek",
+    "performance": "Intermediário baixo",
+    "score": 34
+   }
+  ],
+  "performance": "Intermediário baixo",
+  "performanceScore": 34,
+  "priceTier": "Intermediário",
+  "price": 219,
+  "ram": [
+   "6GB",
+   "8GB"
+  ],
+  "gpu": "Mali-G57 MC2",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "Metal"
+  ],
+  "activeCooling": true,
+  "videoOut": false,
+  "released": "2024-09-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [
+   "58h0HNaba6SwzA"
+  ],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "qFZgnTNQLwqFWs",
+  "apId": 6,
+  "name": "AYANEO Pocket Micro 2",
+  "model": "Pocket Micro 2",
+  "company": "AYANEO",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/c304b1291c05addaddec.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/81935f2a97e157dd02ea.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/bae89f1706fd23f0ce0c.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/e5fb7bc1bb1d66ef1eac.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/664426c233bfc64ad858.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/bb6a9b3787e1c46b85df.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/927cbd1c11d6fcc89225.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Compacto",
+  "aspectRatio": "3:2",
+  "chipsets": [
+   {
+    "id": "UdlRoSPeA5Zj25",
+    "name": "Snapdragon 865",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 60
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 60,
+  "priceTier": "Topo de linha",
+  "price": 309,
+  "ram": [
+   "6GB",
+   "8GB"
+  ],
+  "gpu": "Adreno 650",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "Metal"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2026-07-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "xHd7recWRUOtfG",
+  "apId": 38,
+  "name": "AYANEO Pocket Micro Classic",
+  "model": "Pocket Micro Classic",
+  "company": "AYANEO",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/a6756141dc4aea259142.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/127ab8e205c9c0dfdec1.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/99cabc5df0a34b8dbb58.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/5e5e02f9670385454857.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/f364ca82b74eafd28aa4.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/7a750ff0e3193b98885b.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Compacto",
+  "aspectRatio": "3:2",
+  "chipsets": [
+   {
+    "id": "G7n8wndPcUxMYk",
+    "name": "Helio G99",
+    "manufacturer": "MediaTek",
+    "performance": "Intermediário baixo",
+    "score": 34
+   }
+  ],
+  "performance": "Intermediário baixo",
+  "performanceScore": 34,
+  "priceTier": "Intermediário",
+  "price": 209,
+  "ram": [
+   "6GB",
+   "8GB"
+  ],
+  "gpu": "Mali-G57 MC2",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "No Analog Sticks",
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "Metal"
+  ],
+  "activeCooling": true,
+  "videoOut": false,
+  "released": "2025-03-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [
+   "S9cGJZ2wmMmCjF"
+  ],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "GQr2vPSy13QW6Z",
+  "apId": 46,
+  "name": "AYANEO Pocket S",
+  "model": "Pocket S",
+  "company": "AYANEO",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/4b7c183d272082527e4d.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/f156dbd2b95b69d2307f.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/8f1d53d112d58c6b40b8.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/fa2f7876a419eb746dfe.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/c2f648e5277f5f2e2406.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/05bd3e3a35a7dc01dd41.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "fN75ik1TXMM57Q",
+    "name": "Snapdragon G3x Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 84
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 84,
+  "priceTier": "Topo de linha",
+  "price": 399,
+  "ram": [
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno A32",
+  "gpuArch": "Adreno G-Series",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2024-11-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "GPfCn1Lfl19Aii",
+  "apId": 12,
+  "name": "AYANEO Pocket S Mini",
+  "model": "Pocket S Mini",
+  "company": "AYANEO",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/eb09975fc9dd745af2e8.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/3cd15ab0205c530fac1d.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/8be553b90202e128bd05.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/a4f3287f777324051b64.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/d1b9122f95938939875f.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/3b78297449bab83cadbf.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/2b2d0e3611888162a9a3.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "fN75ik1TXMM57Q",
+    "name": "Snapdragon G3x Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 84
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 84,
+  "priceTier": "Topo de linha",
+  "price": 319,
+  "ram": [
+   "8GB",
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno A32",
+  "gpuArch": "Adreno G-Series",
+  "androidVersions": [
+   "14"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "Metal"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2026-02-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "jJB7gQhDjAbTnw",
+  "apId": 30,
+  "name": "AYANEO Pocket S2",
+  "model": "Pocket S2",
+  "company": "AYANEO",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/65069f92a5220dd852bb.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/dc0a8ab531eddd68c0ae.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "SJfEHEfHHdarP7",
+    "name": "Snapdragon G3 Gen 3",
+    "manufacturer": "Qualcomm",
+    "performance": "Ultra potente",
+    "score": 92
+   }
+  ],
+  "performance": "Ultra potente",
+  "performanceScore": 92,
+  "priceTier": "Topo de linha",
+  "price": 439,
+  "ram": [
+   "8GB",
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno A32",
+  "gpuArch": "Adreno G-Series",
+  "androidVersions": [
+   "14"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "Metal"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-07-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "GTKI2lGEeIT9DU",
+  "apId": 14,
+  "name": "AYANEO Pocket Vert",
+  "model": "Pocket Vert",
+  "company": "AYANEO",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/6af8d34c7f76d8df9d72.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/0d45f7482bd6082fc55a.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/4f3e7b7876c2279efce9.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/fccba8f51b5827f040f2.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Vertical",
+  "size": "Compacto",
+  "aspectRatio": "10:9",
+  "chipsets": [
+   {
+    "id": "0avsGFecMvIMCr",
+    "name": "Snapdragon 8+ Gen 1",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 80
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 80,
+  "priceTier": "Intermediário alto",
+  "price": 269,
+  "ram": [
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Adreno 730",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "14"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "No Analog Sticks",
+   "No L3/R3",
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "Metal"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2026-01-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "NFPrnB3tfdLtVD",
+  "apId": 68,
+  "name": "AYN Odin",
+  "model": "Odin",
+  "company": "AYN",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/2f8ba612debf32e4fd2e.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "Wm6TI5WUOb2eIm",
+    "name": "Snapdragon 845",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário",
+    "score": 47
+   }
+  ],
+  "performance": "Intermediário",
+  "performanceScore": 47,
+  "priceTier": "Intermediário",
+  "price": 199,
+  "ram": [
+   "4GB",
+   "8GB"
+  ],
+  "gpu": "Adreno 630",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "10"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Custom Macro Buttons",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2022-01-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "ZlADyPTPtZ12Ol",
+  "apId": 56,
+  "name": "AYN Odin 2",
+  "model": "Odin 2",
+  "company": "AYN",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/a2040f850667db8579b2.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "1IAL1wuvet6e2g",
+    "name": "Snapdragon 8 Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 88
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 88,
+  "priceTier": "Topo de linha",
+  "price": 299,
+  "ram": [
+   "8GB",
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno 740",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Custom Macro Buttons",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2023-10-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "jVlTHHxxNNwbVN",
+  "apId": 50,
+  "name": "AYN Odin 2 Mini",
+  "model": "Odin 2 Mini",
+  "company": "AYN",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/86d1a3c254198ab81ea8.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "1IAL1wuvet6e2g",
+    "name": "Snapdragon 8 Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 88
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 88,
+  "priceTier": "Topo de linha",
+  "price": 339,
+  "ram": [
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Adreno 740",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2024-06-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "whD3NtgiGuQaLE",
+  "apId": 40,
+  "name": "AYN Odin 2 Portal",
+  "model": "Odin 2 Portal",
+  "company": "AYN",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/09da187fe737484aa2ae.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "1IAL1wuvet6e2g",
+    "name": "Snapdragon 8 Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 88
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 88,
+  "priceTier": "Intermediário alto",
+  "price": 259,
+  "ram": [
+   "8GB",
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno 740",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Custom Macro Buttons",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-01-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "mwJeIG42EFgIBn",
+  "apId": 15,
+  "name": "AYN Odin 3",
+  "model": "Odin 3",
+  "company": "AYN",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/8e77f39025a6e954ed14.webp",
+  "images": [],
+  "status": null,
+  "flares": [
+   "Destaque da equipe"
+  ],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "eKYoaJbw9AtNxX",
+    "name": "Snapdragon 8 Elite",
+    "manufacturer": "Qualcomm",
+    "performance": "Ultra potente",
+    "score": 96
+   }
+  ],
+  "performance": "Ultra potente",
+  "performanceScore": 96,
+  "priceTier": "Topo de linha",
+  "price": 369,
+  "ram": [
+   "8GB",
+   "12GB",
+   "16GB",
+   "24GB"
+  ],
+  "gpu": "Adreno 830",
+  "gpuArch": "Adreno 800",
+  "androidVersions": [
+   "15"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Custom Macro Buttons",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-12-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "ithFCamgEVT4eC",
+  "apId": 81,
+  "name": "AYN Odin 3 Portal",
+  "model": "Odin 3 Portal",
+  "company": "AYN",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/87ba0a44891f67177949.webp",
+  "images": [],
+  "status": null,
+  "flares": [
+   "Destaque da equipe"
+  ],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "eKYoaJbw9AtNxX",
+    "name": "Snapdragon 8 Elite",
+    "manufacturer": "Qualcomm",
+    "performance": "Ultra potente",
+    "score": 96
+   }
+  ],
+  "performance": "Ultra potente",
+  "performanceScore": 96,
+  "priceTier": "Topo de linha",
+  "price": 419,
+  "ram": [
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno 830",
+  "gpuArch": "Adreno 800",
+  "androidVersions": [
+   "15"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Custom Macro Buttons",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2026-10-22",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": [
+   {
+    "id": "sxpXMTi2njwYpI",
+    "name": "Odin 3 Portal - $20 off",
+    "code": null,
+    "amount": "$20-30 off",
+    "store": "AYN Store",
+    "expires": null
+   }
+  ]
+ },
+ {
+  "id": "muJDOiDUp3Em1D",
+  "apId": 66,
+  "name": "AYN Odin Lite",
+  "model": "Odin Lite",
+  "company": "AYN",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/ab5d960024ff5d5bccee.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "uLkYqhebQp8pjI",
+    "name": "Dimensity 900",
+    "manufacturer": "MediaTek",
+    "performance": "Intermediário",
+    "score": 45
+   }
+  ],
+  "performance": "Intermediário",
+  "performanceScore": 45,
+  "priceTier": "Intermediário",
+  "price": 165,
+  "ram": [
+   "4GB"
+  ],
+  "gpu": "Mali-G68 MC4",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "11"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Custom Macro Buttons",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2022-07-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "nKEebZ4KTi3hfr",
+  "apId": 25,
+  "name": "AYN Thor",
+  "model": "Thor",
+  "company": "AYN",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/4182c3e4678d820ca3e7.webp",
+  "images": [],
+  "status": null,
+  "flares": [
+   "Destaque da equipe"
+  ],
+  "type": "Portátil",
+  "formFactor": "Duas telas dobrável",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "1IAL1wuvet6e2g",
+    "name": "Snapdragon 8 Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 88
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 88,
+  "priceTier": "Topo de linha",
+  "price": 329,
+  "ram": [
+   "8GB",
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno 740",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "L2/R2 Triggers (PS/XB Style)",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa",
+   "Tela dupla"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-10-01",
+  "notes": null,
+  "reviewVideo": "https://youtu.be/V-K8S0zbg30",
+  "recommendedPortIds": [
+   "6NyxkqHE1C8lZz",
+   "a6RGWwWqv8SdiC",
+   "D9BtEAQKtQSYZR",
+   "xg0sLyHFdJewKn",
+   "QmfMS21PKNvhXv",
+   "2ONZYEpUdn9MEi",
+   "QJJ2H6Xm3CGADO",
+   "8csu9ncPnh7Wnb",
+   "ILug9D6Mh4mOuJ",
+   "nrmbjLNLo2vo03",
+   "l83i7eqXuLfSUR",
+   "897g0geAW5jDyN",
+   "4iF11SSz3Z7upV",
+   "EroVSnmDHIpb67",
+   "AXww9BGhM2ZbIF",
+   "YP6qoBxHvAfqLh",
+   "h2EiiyUCfqmEy0",
+   "N82d86kxCxplNc",
+   "KtMilbFgMNxOZi",
+   "B3HXRzrCm5KKWe",
+   "58h0HNaba6SwzA",
+   "gPcIm9CnFSJS0P",
+   "XO63xmwtqlYRBr",
+   "GnHFXc2meJve48"
+  ],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "1ggp5qFFWX4sKb",
+  "apId": 26,
+  "name": "AYN Thor (Lite)",
+  "model": "Thor (Lite)",
+  "company": "AYN",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/52a802053978522ba5bf.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Duas telas dobrável",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "UdlRoSPeA5Zj25",
+    "name": "Snapdragon 865",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 60
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 60,
+  "priceTier": "Intermediário alto",
+  "price": 259,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Adreno 650",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa",
+   "Tela dupla"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-10-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [
+   "d1aLfIAyabL9jn",
+   "897g0geAW5jDyN",
+   "EroVSnmDHIpb67",
+   "6NyxkqHE1C8lZz",
+   "a6RGWwWqv8SdiC",
+   "AXww9BGhM2ZbIF",
+   "D9BtEAQKtQSYZR",
+   "YP6qoBxHvAfqLh",
+   "58h0HNaba6SwzA",
+   "ILug9D6Mh4mOuJ",
+   "nrmbjLNLo2vo03",
+   "GnHFXc2meJve48"
+  ],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "Q2DUneo86uT6Vr",
+  "apId": 5,
+  "name": "KONKR Pocket Advance",
+  "model": "Pocket Advance",
+  "company": "KONKR",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/ad3507744147aa5da486.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/901678b602b131145621.jpg",
+   "https://zamraujo.github.io/ports-by-maou/img/1cf0a06539a5103d0b00.jpg",
+   "https://zamraujo.github.io/ports-by-maou/img/e5093761f04b39c22439.jpg",
+   "https://zamraujo.github.io/ports-by-maou/img/7f3e190ddeba6a1ccde4.jpg"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Pequeno",
+  "aspectRatio": "3:2",
+  "chipsets": [
+   {
+    "id": "fLbVu4nNZEEt5a",
+    "name": "Helio G90T",
+    "manufacturer": "MediaTek",
+    "performance": "Low-End",
+    "score": 31
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 31,
+  "priceTier": "Econômico",
+  "price": 89,
+  "ram": [
+   "3GB",
+   "4GB"
+  ],
+  "gpu": "Mali-G76 MC4",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "12"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "L2/R2 Buttons (Switch Style)",
+   "No Analog Sticks"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": false,
+  "released": "2026-08-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [
+   "S9cGJZ2wmMmCjF"
+  ],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "jRo0XrqLz20UKw",
+  "apId": 73,
+  "name": "KONKR Pocket Block",
+  "model": "Pocket Block",
+  "company": "KONKR",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/e27872a87d6eaa8578ae.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/80796cb9626565269b99.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/8cf520bb80c7394a2b67.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/5e67adf835e29193d86f.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/1ce4f00dab65e0caa9bb.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/221adc081fad045c98a0.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Vertical",
+  "size": "Pequeno",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "BYH2LvfTihuXyR",
+    "name": "Helio G85",
+    "manufacturer": "MediaTek",
+    "performance": "Low-End",
+    "score": 22
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 22,
+  "priceTier": "Econômico",
+  "price": 99,
+  "ram": [
+   "2GB",
+   "3GB"
+  ],
+  "gpu": "Mali-G52 MC2",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "12"
+  ],
+  "controls": [
+   "Touch Screen Display"
+  ],
+  "features": [
+   "Tela dupla"
+  ],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2026-09-28",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "B1cwGzr3VC1rhm",
+  "apId": 20,
+  "name": "KONKR Pocket Fit",
+  "model": "Pocket Fit",
+  "company": "KONKR",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/1859f06f973eaa5affc1.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/938d9726a4d2f6b588cd.jpg",
+   "https://zamraujo.github.io/ports-by-maou/img/2b9d7546b58a665e1da3.jpg",
+   "https://zamraujo.github.io/ports-by-maou/img/f3ec1fdf381ae7b1f538.jpg",
+   "https://zamraujo.github.io/ports-by-maou/img/be1cc6e33f15d678346d.jpg"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "SJfEHEfHHdarP7",
+    "name": "Snapdragon G3 Gen 3",
+    "manufacturer": "Qualcomm",
+    "performance": "Ultra potente",
+    "score": 92
+   }
+  ],
+  "performance": "Ultra potente",
+  "performanceScore": 92,
+  "priceTier": "Topo de linha",
+  "price": 299,
+  "ram": [
+   "8GB",
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno A32",
+  "gpuArch": "Adreno G-Series",
+  "androidVersions": [
+   "14"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "Tela de alta taxa"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-11-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "9nQYOmxz0stLM7",
+  "apId": 21,
+  "name": "KONKR Pocket Fit Elite",
+  "model": "Pocket Fit Elite",
+  "company": "KONKR",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/687530dc71928138b81d.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/f8c9de0d7e4ada8b01b4.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "eKYoaJbw9AtNxX",
+    "name": "Snapdragon 8 Elite",
+    "manufacturer": "Qualcomm",
+    "performance": "Ultra potente",
+    "score": 96
+   }
+  ],
+  "performance": "Ultra potente",
+  "performanceScore": 96,
+  "priceTier": "Topo de linha",
+  "price": 469,
+  "ram": [
+   "8GB",
+   "12GB",
+   "16GB",
+   "24GB"
+  ],
+  "gpu": "Adreno 830",
+  "gpuArch": "Adreno 800",
+  "androidVersions": [
+   "16"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "Tela de alta taxa"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-11-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "S7YlH0LDPhzJjb",
+  "apId": 95,
+  "name": "Lenovo Legion Y700 Gen 3",
+  "model": "Legion Y700 Gen 3",
+  "company": "Lenovo",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/5bc7bd8c8e5a7073e5d0.webp",
+  "images": [],
+  "status": "Lançado",
+  "flares": [],
+  "type": "Tablet",
+  "formFactor": "Tablet",
+  "size": "Enorme",
+  "aspectRatio": "16:10",
+  "chipsets": [
+   {
+    "id": "RdG3ThTjrRhKpC",
+    "name": "Snapdragon 8 Gen 3",
+    "manufacturer": "Qualcomm",
+    "performance": "Ultra potente",
+    "score": 93
+   }
+  ],
+  "performance": "Ultra potente",
+  "performanceScore": 93,
+  "priceTier": "Topo de linha",
+  "price": 399,
+  "ram": [
+   "12GB"
+  ],
+  "gpu": "Adreno 750",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "14",
+   "15"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "Tela de alta taxa"
+  ],
+  "activeCooling": null,
+  "videoOut": true,
+  "released": "2025-01-07",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "oACfV0Gk2twjvW",
+  "apId": 94,
+  "name": "Lenovo Legion Y700 Gen 4",
+  "model": "Legion Y700 Gen 4",
+  "company": "Lenovo",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/26e646ad8c4fbe370d3a.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Tablet",
+  "formFactor": "Tablet",
+  "size": "Enorme",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "eKYoaJbw9AtNxX",
+    "name": "Snapdragon 8 Elite",
+    "manufacturer": "Qualcomm",
+    "performance": "Ultra potente",
+    "score": 96
+   }
+  ],
+  "performance": "Ultra potente",
+  "performanceScore": 96,
+  "priceTier": "Premium raro",
+  "price": 499,
+  "ram": [
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno 830",
+  "gpuArch": "Adreno 800",
+  "androidVersions": [
+   "15",
+   "16"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "Tela de alta taxa"
+  ],
+  "activeCooling": false,
+  "videoOut": true,
+  "released": "2025-05-08",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "5LVrIAkXOWTOzA",
+  "apId": 93,
+  "name": "Lenovo Legion Y700 Gen 5",
+  "model": "Legion Y700 Gen 5",
+  "company": "Lenovo",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/8db5ee5d6e9696cc3277.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Tablet",
+  "formFactor": "Tablet",
+  "size": "Enorme",
+  "aspectRatio": "16:10",
+  "chipsets": [
+   {
+    "id": "iWoF9e7dfqZRnW",
+    "name": "Snapdragon 8 Elite Gen 5",
+    "manufacturer": "Qualcomm",
+    "performance": "Ultra potente",
+    "score": 100
+   }
+  ],
+  "performance": "Ultra potente",
+  "performanceScore": 100,
+  "priceTier": "Premium raro",
+  "price": 699,
+  "ram": [
+   "12GB",
+   "16GB",
+   "24GB"
+  ],
+  "gpu": "Adreno 840",
+  "gpuArch": "Adreno 800",
+  "androidVersions": [
+   "16"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "Tela de alta taxa"
+  ],
+  "activeCooling": false,
+  "videoOut": true,
+  "released": "2026-03-21",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "lvdUSGBJzhXdA0",
+  "apId": 92,
+  "name": "Logitech G Cloud",
+  "model": "G Cloud",
+  "company": "Logitech",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/ee05f5c0c3e193680cd4.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "BjINMgbPM8Hfh9",
+    "name": "Snapdragon 720G",
+    "manufacturer": "Qualcomm",
+    "performance": "Low-End",
+    "score": 31
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 31,
+  "priceTier": "Intermediário",
+  "price": 199,
+  "ram": [
+   "4GB"
+  ],
+  "gpu": "Adreno 618",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "11"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "L2/R2 Triggers (PS/XB Style)",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": false,
+  "videoOut": null,
+  "released": "2022-10-11",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "ypzhJqTNhx8W0Z",
+  "apId": 39,
+  "name": "MagicX Mini Zero 28",
+  "model": "Mini Zero 28",
+  "company": "MagicX",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/c2dd7769b9b1189ad4f8.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Pequeno",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "hvZBNX4t3nOe9W",
+    "name": "A133P",
+    "manufacturer": "Allwinner",
+    "performance": "Fraco",
+    "score": 13
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 13,
+  "priceTier": "Econômico",
+  "price": 49,
+  "ram": [
+   "2GB"
+  ],
+  "gpu": "PowerVR GE8300",
+  "gpuArch": "PowerVR Rogue",
+  "androidVersions": [
+   "10"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "No Touch Screen",
+   "Touch Screen Display",
+   "Two Analog Sticks"
+  ],
+  "features": [],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2025-01-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "VKpJ31YVml6B7V",
+  "apId": 16,
+  "name": "MagicX One 35",
+  "model": "One 35",
+  "company": "MagicX",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/63b602358b46d0f15afb.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Compacto",
+  "aspectRatio": "3:2",
+  "chipsets": [
+   {
+    "id": "BYH2LvfTihuXyR",
+    "name": "Helio G85",
+    "manufacturer": "MediaTek",
+    "performance": "Low-End",
+    "score": 22
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 22,
+  "priceTier": "Econômico",
+  "price": 85,
+  "ram": [
+   "4GB"
+  ],
+  "gpu": "Mali-G52 MC2",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "12"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two D-Pads"
+  ],
+  "features": [
+   "Multiple Orientations"
+  ],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2025-12-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "tSPyLr9cRMt3pe",
+  "apId": 29,
+  "name": "MagicX XU20 V32",
+  "model": "XU20 V32",
+  "company": "MagicX",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/aa95cdb181ea009f571e.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Vertical",
+  "size": "Pequeno",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "hvZBNX4t3nOe9W",
+    "name": "A133P",
+    "manufacturer": "Allwinner",
+    "performance": "Fraco",
+    "score": 13
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 13,
+  "priceTier": "Super econômico",
+  "price": 39,
+  "ram": [
+   "2GB"
+  ],
+  "gpu": "PowerVR GE8300",
+  "gpuArch": "PowerVR Rogue",
+  "androidVersions": [
+   "10"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "No Analog Sticks",
+   "No L3/R3",
+   "Touch Screen Display"
+  ],
+  "features": [],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2025-08-01",
+  "notes": null,
+  "reviewVideo": "https://youtu.be/XnV4SAvfUuA",
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "B771jDcn0KdVwF",
+  "apId": 32,
+  "name": "MagicX Zero 40",
+  "model": "Zero 40",
+  "company": "MagicX",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/ffd81726f5e32cad8da7.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Quadrado",
+  "size": "Pequeno",
+  "aspectRatio": "3:5",
+  "chipsets": [
+   {
+    "id": "hvZBNX4t3nOe9W",
+    "name": "A133P",
+    "manufacturer": "Allwinner",
+    "performance": "Fraco",
+    "score": 13
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 13,
+  "priceTier": "Econômico",
+  "price": 51,
+  "ram": [
+   "2GB"
+  ],
+  "gpu": "PowerVR GE8300",
+  "gpuArch": "PowerVR Rogue",
+  "androidVersions": [
+   "10"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "No L3/R3",
+   "Touch Screen Display",
+   "One Analog Stick"
+  ],
+  "features": [],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2025-06-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "CpO6uGGsvtGhsv",
+  "apId": 22,
+  "name": "Mangmi Air X",
+  "model": "Air X",
+  "company": "Mangmi",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/fa7e7b1353213c0b0b2e.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "9252FHDg1Xsc8o",
+    "name": "Snapdragon 662",
+    "manufacturer": "Qualcomm",
+    "performance": "Low-End",
+    "score": 24
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 24,
+  "priceTier": "Econômico",
+  "price": 99,
+  "ram": [
+   "4GB"
+  ],
+  "gpu": "Adreno 610",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "14"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": false,
+  "released": "2025-10-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "JCsT1CiHGoJUi9",
+  "apId": 99,
+  "name": "Mangmi Air X Pro",
+  "model": "Air X Pro",
+  "company": "Mangmi",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/0a77772c4d80703db090.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "UdlRoSPeA5Zj25",
+    "name": "Snapdragon 865",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 60
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 60,
+  "priceTier": "Intermediário",
+  "price": 199,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Adreno 650",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "L2/R2 Triggers (PS/XB Style)",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2026-12-10",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "a8qvoOMao4U12D",
+  "apId": 3,
+  "name": "Mangmi Air Y",
+  "model": "Air Y",
+  "company": "Mangmi",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/2c72e3b39b71e3d6e684.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Vertical",
+  "size": "Compacto",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "9252FHDg1Xsc8o",
+    "name": "Snapdragon 662",
+    "manufacturer": "Qualcomm",
+    "performance": "Low-End",
+    "score": 24
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 24,
+  "priceTier": "Econômico",
+  "price": 95,
+  "ram": [
+   "3GB"
+  ],
+  "gpu": "Adreno 610",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "14"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "One Analog Stick",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": false,
+  "released": "2026-08-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "wkCK4ePGZMJF78",
+  "apId": 4,
+  "name": "Mangmi Air Y Pro",
+  "model": "Air Y Pro",
+  "company": "Mangmi",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/5cce815b84be6481f5d3.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Vertical",
+  "size": "Compacto",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "UdlRoSPeA5Zj25",
+    "name": "Snapdragon 865",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 60
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 60,
+  "priceTier": "Intermediário",
+  "price": 159,
+  "ram": [
+   "4GB",
+   "6GB"
+  ],
+  "gpu": "Adreno 650",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "One Analog Stick",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2026-08-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "1JDu8QcRgDICoI",
+  "apId": 11,
+  "name": "Mangmi Pocket Max",
+  "model": "Pocket Max",
+  "company": "Mangmi",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/cd5d807496c2aaab001e.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "UdlRoSPeA5Zj25",
+    "name": "Snapdragon 865",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 60
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 60,
+  "priceTier": "Intermediário alto",
+  "price": 229,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Adreno 650",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa",
+   "Modular"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2026-02-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "qQoFuG5a9oHleL",
+  "apId": 83,
+  "name": "Motorola Moto Edge Plus (2022)",
+  "model": "Moto Edge Plus (2022)",
+  "company": "Motorola",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/5806db81aa6aa1cf79a6.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Celular",
+  "formFactor": "Celular",
+  "size": "Médio",
+  "aspectRatio": "20:9",
+  "chipsets": [
+   {
+    "id": "GlTizuCZDIJj8N",
+    "name": "Snapdragon 8 Gen 1",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 76
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 76,
+  "priceTier": "Intermediário",
+  "price": 149,
+  "ram": [
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Adreno 730",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "12",
+   "13"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": false,
+  "videoOut": true,
+  "released": "2022-03-24",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "H060L3LroUMCPT",
+  "apId": 82,
+  "name": "Motorola Moto G84",
+  "model": "Moto G84",
+  "company": "Motorola",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/30ca74f8a0a3a2dd381c.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Celular",
+  "size": "Médio",
+  "aspectRatio": "20:9",
+  "chipsets": [
+   {
+    "id": "QaTNaOoq8swBk2",
+    "name": "Snapdragon 695",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário baixo",
+    "score": 33
+   }
+  ],
+  "performance": "Intermediário baixo",
+  "performanceScore": 33,
+  "priceTier": "Intermediário",
+  "price": 249,
+  "ram": [
+   "12GB"
+  ],
+  "gpu": "Adreno 619",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [],
+  "features": [
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2023-09-08",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "RMLU0XQUdgLo34",
+  "apId": 89,
+  "name": "Poco F6",
+  "model": "F6",
+  "company": "Poco",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/cbd72da7a84d3b8eafe5.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Celular",
+  "formFactor": "Celular",
+  "size": "Médio",
+  "aspectRatio": "20:9",
+  "chipsets": [
+   {
+    "id": "Sph5dZ9M49Kh3v",
+    "name": "Snapdragon 8s Gen 3",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 72
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 72,
+  "priceTier": "Intermediário",
+  "price": 229,
+  "ram": [
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Adreno 735",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "14",
+   "15",
+   "16"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2024-05-23",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "PvxKUVVblQPZd7",
+  "apId": 86,
+  "name": "Poco F7 Ultra",
+  "model": "F7 Ultra",
+  "company": "Poco",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/1118ccb3a80caab8c8f5.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Celular",
+  "formFactor": "Celular",
+  "size": "Médio",
+  "aspectRatio": "20:9",
+  "chipsets": [
+   {
+    "id": "eKYoaJbw9AtNxX",
+    "name": "Snapdragon 8 Elite",
+    "manufacturer": "Qualcomm",
+    "performance": "Ultra potente",
+    "score": 96
+   }
+  ],
+  "performance": "Ultra potente",
+  "performanceScore": 96,
+  "priceTier": "Premium raro",
+  "price": 599,
+  "ram": [
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno 830",
+  "gpuArch": "Adreno 800",
+  "androidVersions": [
+   "15",
+   "16"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "Metal",
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": false,
+  "videoOut": true,
+  "released": "2025-03-27",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "wcm6C73JbskaT0",
+  "apId": 96,
+  "name": "Razer Edge",
+  "model": "Edge",
+  "company": "Razer",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/5b00bcf3bbaf49d45f6f.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "20:9",
+  "chipsets": [
+   {
+    "id": "nBsmBBwr1CR3n8",
+    "name": "Snapdragon G3x Gen 1",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 67
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 67,
+  "priceTier": "Intermediário",
+  "price": 149,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Adreno 660",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "12"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "L2/R2 Triggers (PS/XB Style)",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2023-01-26",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "Aw2M0PzZfA1bW8",
+  "apId": 88,
+  "name": "Redmi Note 13",
+  "model": "Note 13",
+  "company": "Redmi",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/5d4a8d0eba0ae4530500.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Celular",
+  "formFactor": "Celular",
+  "size": "Médio",
+  "aspectRatio": "20:9",
+  "chipsets": [
+   {
+    "id": "LRFcs7QbmERkp7",
+    "name": "Dimensity 6080",
+    "manufacturer": "MediaTek",
+    "performance": "Intermediário baixo",
+    "score": 34
+   }
+  ],
+  "performance": "Intermediário baixo",
+  "performanceScore": 34,
+  "priceTier": "Econômico",
+  "price": 179,
+  "ram": [
+   "6GB",
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Mali-G57 MC2",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "13",
+   "14",
+   "15"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2024-01-11",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "JdkC5YUALvfboZ",
+  "apId": 85,
+  "name": "Redmi Note 14 Pro Plus",
+  "model": "Note 14 Pro Plus",
+  "company": "Redmi",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/82e1d4929120c7333ef8.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Celular",
+  "formFactor": "Celular",
+  "size": "Médio",
+  "aspectRatio": "20:9",
+  "chipsets": [
+   {
+    "id": "JKapuphrhi9zL3",
+    "name": "Snapdragon 7s Gen 3",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário",
+    "score": 57
+   }
+  ],
+  "performance": "Intermediário",
+  "performanceScore": 57,
+  "priceTier": "Intermediário alto",
+  "price": 289,
+  "ram": [
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Adreno 810",
+  "gpuArch": "Adreno 800",
+  "androidVersions": [
+   "14",
+   "15"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2025-01-10",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "YIMacjWJcEfbTz",
+  "apId": 97,
+  "name": "Redmi Turbo 3",
+  "model": "Turbo 3",
+  "company": "Redmi",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/22d6152ca8672cf62bf1.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Celular",
+  "formFactor": "Celular",
+  "size": "Médio",
+  "aspectRatio": "20:9",
+  "chipsets": [
+   {
+    "id": "Sph5dZ9M49Kh3v",
+    "name": "Snapdragon 8s Gen 3",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 72
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 72,
+  "priceTier": "Intermediário",
+  "price": 249,
+  "ram": [
+   "8GB",
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno 735",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "14",
+   "15"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2024-04-10",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "bavdI5tWDBoklO",
+  "apId": 71,
+  "name": "Retroid Pocket 1",
+  "model": "Pocket 1",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/1949c6a1f57d1c5459f3.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Vertical",
+  "size": "Compacto",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "P0u4XBNahIa7Vn",
+    "name": "MT6580A",
+    "manufacturer": "MediaTek",
+    "performance": "Fraco",
+    "score": 4
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 4,
+  "priceTier": "Econômico",
+  "price": 75,
+  "ram": [],
+  "gpu": "Mali-400 MP1",
+  "gpuArch": "Mali Utgard",
+  "androidVersions": [
+   "6"
+  ],
+  "controls": [
+   "No Analog Sticks",
+   "No L2/R2",
+   "No L3/R3",
+   "No Touch Screen",
+   "One Analog Stick",
+   "6 Button Layout"
+  ],
+  "features": [],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2020-02-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "sCJ31TiGh6CzMv",
+  "apId": 70,
+  "name": "Retroid Pocket 2",
+  "model": "Pocket 2",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/d8f110895ec6f0c36b30.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Compacto",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "P0u4XBNahIa7Vn",
+    "name": "MT6580A",
+    "manufacturer": "MediaTek",
+    "performance": "Fraco",
+    "score": 4
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 4,
+  "priceTier": "Econômico",
+  "price": 80,
+  "ram": [
+   "1GB"
+  ],
+  "gpu": "Mali-400 MP1",
+  "gpuArch": "Mali Utgard",
+  "androidVersions": [
+   "8"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "No L3/R3",
+   "No Touch Screen",
+   "Two Analog Sticks"
+  ],
+  "features": [],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2020-08-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "MLJ3lBlMSgbosC",
+  "apId": 58,
+  "name": "Retroid Pocket 2S",
+  "model": "Pocket 2S",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/db3d2abc190d11dd6ca7.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Compacto",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "NO4QHAt78nO6D9",
+    "name": "Tiger T610",
+    "manufacturer": "UNISOC",
+    "performance": "Low-End",
+    "score": 23
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 23,
+  "priceTier": "Econômico",
+  "price": 99,
+  "ram": [
+   "3GB"
+  ],
+  "gpu": "Mali-G52 MC2",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "11"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks"
+  ],
+  "features": [
+   "Metal"
+  ],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2023-08-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "ITegaevqP6r4Cz",
+  "apId": 65,
+  "name": "Retroid Pocket 3",
+  "model": "Pocket 3",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/2e3c55d33bc93c8baf1a.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "2w1u9HvOSQW3O1",
+    "name": "Tiger T310",
+    "manufacturer": "UNISOC",
+    "performance": "Fraco",
+    "score": 10
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 10,
+  "priceTier": "Econômico",
+  "price": 119,
+  "ram": [
+   "2GB"
+  ],
+  "gpu": "PowerVR GE8300",
+  "gpuArch": "PowerVR Rogue",
+  "androidVersions": [
+   "11"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": false,
+  "videoOut": false,
+  "released": "2022-08-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "nGzj5LdUMOQF8t",
+  "apId": 61,
+  "name": "Retroid Pocket 3 Plus",
+  "model": "Pocket 3 Plus",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/1abe8d1b0684c39810ef.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "31SHFCpltU8gT1",
+    "name": "Tiger T618",
+    "manufacturer": "UNISOC",
+    "performance": "Low-End",
+    "score": 30
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 30,
+  "priceTier": "Intermediário",
+  "price": 149,
+  "ram": [
+   "4GB"
+  ],
+  "gpu": "Mali-G52 MC2",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "11"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2022-11-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "sAvyuTSKgwvHC2",
+  "apId": 53,
+  "name": "Retroid Pocket 4",
+  "model": "Pocket 4",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/fc3e6b3bccc858b0ed47.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "uLkYqhebQp8pjI",
+    "name": "Dimensity 900",
+    "manufacturer": "MediaTek",
+    "performance": "Intermediário",
+    "score": 45
+   }
+  ],
+  "performance": "Intermediário",
+  "performanceScore": 45,
+  "priceTier": "Intermediário",
+  "price": 139,
+  "ram": [
+   "4GB"
+  ],
+  "gpu": "Mali-G68 MC4",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "11"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2024-01-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "MZsiaqFH7Wm1zQ",
+  "apId": 54,
+  "name": "Retroid Pocket 4 Pro",
+  "model": "Pocket 4 Pro",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/ed54a3bd5000184df316.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Médio",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "sZ67QBr6QLUpAp",
+    "name": "Dimensity 1100",
+    "manufacturer": "MediaTek",
+    "performance": "Intermediário",
+    "score": 50
+   }
+  ],
+  "performance": "Intermediário",
+  "performanceScore": 50,
+  "priceTier": "Intermediário",
+  "price": 159,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Mali-G77 MC9",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2024-01-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "EduvHVWilFDSVe",
+  "apId": 41,
+  "name": "Retroid Pocket 5",
+  "model": "Pocket 5",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/bc3a6aa20fe9d41a01bf.webp",
+  "images": [],
+  "status": null,
+  "flares": [
+   "Destaque da equipe"
+  ],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "UdlRoSPeA5Zj25",
+    "name": "Snapdragon 865",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 60
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 60,
+  "priceTier": "Intermediário",
+  "price": 179,
+  "ram": [
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Adreno 650",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2024-12-01",
+  "notes": null,
+  "reviewVideo": "https://youtu.be/k8OoIvSIiT8",
+  "recommendedPortIds": [
+   "ezYK9XUHNzS8Am",
+   "PEwt95UhEKrLOb",
+   "8U3CI9Bvb9yQF0"
+  ],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "eefeaL3Vbv0RYV",
+  "apId": 13,
+  "name": "Retroid Pocket 6",
+  "model": "Pocket 6",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/bf0d1c5b898cdd976a9f.webp",
+  "images": [],
+  "status": null,
+  "flares": [
+   "Destaque da equipe"
+  ],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "1IAL1wuvet6e2g",
+    "name": "Snapdragon 8 Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 88
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 88,
+  "priceTier": "Intermediário alto",
+  "price": 244,
+  "ram": [
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Adreno 740",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Custom Macro Buttons",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2026-01-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [
+   "a6RGWwWqv8SdiC",
+   "FJNh0B1cFKo9Av",
+   "X8RIafwK7OplT1",
+   "XCZ8mNhyoLBbaA",
+   "EPpyOPEIjAIjkm",
+   "GsFw40s17LRTvk"
+  ],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "XksNXzAztk4Urk",
+  "apId": 34,
+  "name": "Retroid Pocket Classic",
+  "model": "Pocket Classic",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/444bedb2ccb18923ee0e.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/e960290e908cee9d0e67.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/7a1224f2451c6aa9dcda.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Vertical",
+  "size": "Compacto",
+  "aspectRatio": "31:27",
+  "chipsets": [
+   {
+    "id": "v48rm30SNRsGCS",
+    "name": "Snapdragon G1 Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário baixo",
+    "score": 32
+   }
+  ],
+  "performance": "Intermediário baixo",
+  "performanceScore": 32,
+  "priceTier": "Intermediário",
+  "price": 99,
+  "ram": [
+   "4GB",
+   "6GB"
+  ],
+  "gpu": "Adreno A12",
+  "gpuArch": "Adreno G-Series",
+  "androidVersions": [
+   "14"
+  ],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "No Analog Sticks",
+   "Touch Screen Display",
+   "Gyroscope",
+   "6 Button Layout"
+  ],
+  "features": [
+   "OLED"
+  ],
+  "activeCooling": true,
+  "videoOut": false,
+  "released": "2025-04-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [
+   "S9cGJZ2wmMmCjF"
+  ],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "tmB2DUmuRBGQkh",
+  "apId": 76,
+  "name": "Retroid Pocket Duo",
+  "model": "Pocket Duo",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/d8593c73db6ca0ea191a.webp",
+  "images": [
+   "https://zamraujo.github.io/ports-by-maou/img/9297c6c25ae44ab9f033.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/e87da99ccbb7ab1a0028.webp",
+   "https://zamraujo.github.io/ports-by-maou/img/436edc7007bdea712303.webp"
+  ],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Duas telas dobrável",
+  "size": "Médio",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "2uRtmEfCPDwNIL",
+    "name": "Snapdragon 7 Gen 4",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 65
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 65,
+  "priceTier": "Intermediário alto",
+  "price": 269,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Adreno 722",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "15"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "L2/R2 Triggers (PS/XB Style)",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa",
+   "Tela dupla"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2026-09-11",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "IhqIvbNhk2iikJ",
+  "apId": 75,
+  "name": "Retroid Pocket Duo Lite",
+  "model": "Pocket Duo Lite",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/6a08712ed6fcbbe8c6bc.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Duas telas dobrável",
+  "size": "Médio",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "8Rd9uUnaRgWXIA",
+    "name": "Snapdragon 665",
+    "manufacturer": "Qualcomm",
+    "performance": "Low-End",
+    "score": 25
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 25,
+  "priceTier": "Intermediário",
+  "price": 149,
+  "ram": [
+   "4GB",
+   "6GB"
+  ],
+  "gpu": "Adreno 610",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "15"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "L2/R2 Buttons (Switch Style)",
+   "Gyroscope"
+  ],
+  "features": [
+   "Tela dupla"
+  ],
+  "activeCooling": true,
+  "videoOut": false,
+  "released": "2026-09-11",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [
+   "d1aLfIAyabL9jn",
+   "58h0HNaba6SwzA"
+  ],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "bjLfn6FnjJ0WSz",
+  "apId": 78,
+  "name": "Retroid Pocket Duo Lite Plus",
+  "model": "Pocket Duo Lite Plus",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/592b32c78f4c4bd989aa.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Duas telas dobrável",
+  "size": "Médio",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "2uRtmEfCPDwNIL",
+    "name": "Snapdragon 7 Gen 4",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 65
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 65,
+  "priceTier": "Intermediário alto",
+  "price": 219,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Adreno 722",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "15"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "L2/R2 Buttons (Switch Style)",
+   "Gyroscope"
+  ],
+  "features": [
+   "Tela dupla"
+  ],
+  "activeCooling": true,
+  "videoOut": false,
+  "released": "2026-09-11",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "fDQucgPeFT1Cxn",
+  "apId": 59,
+  "name": "Retroid Pocket Flip",
+  "model": "Pocket Flip",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/0839349fba9942094555.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Dobrável",
+  "size": "Compacto",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "31SHFCpltU8gT1",
+    "name": "Tiger T618",
+    "manufacturer": "UNISOC",
+    "performance": "Low-End",
+    "score": 30
+   }
+  ],
+  "performance": "Fraco",
+  "performanceScore": 30,
+  "priceTier": "Intermediário",
+  "price": 159,
+  "ram": [
+   "4GB"
+  ],
+  "gpu": "Mali-G52 MC2",
+  "gpuArch": "Mali Bifrost",
+  "androidVersions": [
+   "11"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks"
+  ],
+  "features": [],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2023-04-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "i1xEol8IAVZtKM",
+  "apId": 35,
+  "name": "Retroid Pocket Flip 2 (D1100)",
+  "model": "Pocket Flip 2 (D1100)",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/aa97bef0837d053d8bcb.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Dobrável",
+  "size": "Compacto",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "sZ67QBr6QLUpAp",
+    "name": "Dimensity 1100",
+    "manufacturer": "MediaTek",
+    "performance": "Intermediário",
+    "score": 50
+   }
+  ],
+  "performance": "Intermediário",
+  "performanceScore": 50,
+  "priceTier": "Intermediário",
+  "price": 149,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Mali-G77 MC9",
+  "gpuArch": "Mali Valhall",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-04-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "SMlGtsLh7uowOE",
+  "apId": 36,
+  "name": "Retroid Pocket Flip 2 (SD865)",
+  "model": "Pocket Flip 2 (SD865)",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/824e7947684734aa9949.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Dobrável",
+  "size": "Compacto",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "UdlRoSPeA5Zj25",
+    "name": "Snapdragon 865",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 60
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 60,
+  "priceTier": "Intermediário",
+  "price": 189,
+  "ram": [
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Adreno 650",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-04-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [
+   "ezYK9XUHNzS8Am",
+   "PEwt95UhEKrLOb",
+   "8U3CI9Bvb9yQF0"
+  ],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "fWbb5Tl2Q9lFIh",
+  "apId": 24,
+  "name": "Retroid Pocket G2",
+  "model": "Pocket G2",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/916158e4659c002cd659.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "16:9",
+  "chipsets": [
+   {
+    "id": "7xNURYxAup21od",
+    "name": "Snapdragon G2 Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 64
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 64,
+  "priceTier": "Intermediário",
+  "price": 219,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Adreno G22",
+  "gpuArch": "Adreno G-Series",
+  "androidVersions": [
+   "15"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-10-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "ZG8CQUFkQPJmc4",
+  "apId": 48,
+  "name": "Retroid Pocket Mini",
+  "model": "Pocket Mini",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/33753dff89cf08b2cc08.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Compacto",
+  "aspectRatio": "31:27",
+  "chipsets": [
+   {
+    "id": "UdlRoSPeA5Zj25",
+    "name": "Snapdragon 865",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 60
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 60,
+  "priceTier": "Intermediário",
+  "price": 189,
+  "ram": [
+   "6GB"
+  ],
+  "gpu": "Adreno 650",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "10"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2024-09-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "rDvuBbRqnZf148",
+  "apId": 74,
+  "name": "Retroid Pocket Mini V2",
+  "model": "Pocket Mini V2",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/ddf55717f0f95e5693a5.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Compacto",
+  "aspectRatio": "31:27",
+  "chipsets": [
+   {
+    "id": "UdlRoSPeA5Zj25",
+    "name": "Snapdragon 865",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 60
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 60,
+  "priceTier": "Intermediário",
+  "price": 199,
+  "ram": [
+   "6GB"
+  ],
+  "gpu": "Adreno 650",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2025-05-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [
+   "i0qnyn31S902sl"
+  ],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "yGrGAUx45b1ihz",
+  "apId": 7,
+  "name": "Retroid Pocket Nova",
+  "model": "Pocket Nova",
+  "company": "Retroid",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/965f62ee1be596c9dc0e.webp",
+  "images": [],
+  "status": null,
+  "flares": [
+   "Destaque da equipe"
+  ],
+  "type": "Portátil",
+  "formFactor": "Horizontal",
+  "size": "Grande",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "1IAL1wuvet6e2g",
+    "name": "Snapdragon 8 Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 88
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 88,
+  "priceTier": "Intermediário alto",
+  "price": 239,
+  "ram": [
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Adreno 740",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "13"
+  ],
+  "controls": [
+   "L2/R2 Triggers (PS/XB Style)",
+   "Custom Macro Buttons",
+   "Touch Screen Display",
+   "Two Analog Sticks",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": true,
+  "videoOut": true,
+  "released": "2026-07-01",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [
+   "FJNh0B1cFKo9Av",
+   "T6ck38ofefsdJW",
+   "i0qnyn31S902sl"
+  ],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "7t24QFoJUL8SRS",
+  "apId": 90,
+  "name": "Samsung Galaxy S20 FE",
+  "model": "Galaxy S20 FE",
+  "company": "Samsung",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/121dfa39e0c341ac333c.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Celular",
+  "formFactor": "Celular",
+  "size": "Médio",
+  "aspectRatio": "20:9",
+  "chipsets": [
+   {
+    "id": "UdlRoSPeA5Zj25",
+    "name": "Snapdragon 865",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 60
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 60,
+  "priceTier": "Econômico",
+  "price": 139,
+  "ram": [
+   "6GB",
+   "8GB"
+  ],
+  "gpu": "Adreno 650",
+  "gpuArch": "Adreno 600",
+  "androidVersions": [
+   "10",
+   "11",
+   "12",
+   "13"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": false,
+  "videoOut": true,
+  "released": "2020-09-24",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "xUKdhcd1YpzknJ",
+  "apId": 87,
+  "name": "Samsung Galaxy S23",
+  "model": "Galaxy S23",
+  "company": "Samsung",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/b28dbc44a58f82235a8a.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Celular",
+  "formFactor": "Celular",
+  "size": "Médio",
+  "aspectRatio": "20:9",
+  "chipsets": [
+   {
+    "id": "1IAL1wuvet6e2g",
+    "name": "Snapdragon 8 Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 88
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 88,
+  "priceTier": "Topo de linha",
+  "price": 249,
+  "ram": [
+   "8GB"
+  ],
+  "gpu": "Adreno 740",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "13",
+   "14",
+   "15",
+   "16"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "Metal",
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": false,
+  "videoOut": true,
+  "released": "2023-02-17",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "qbL6LyFf1qLxE3",
+  "apId": 91,
+  "name": "Samsung Galaxy S23 Ultra",
+  "model": "Galaxy S23 Ultra",
+  "company": "Samsung",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/14c4f6540cbca77894d5.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Celular",
+  "formFactor": "Celular",
+  "size": "Médio",
+  "aspectRatio": "20:9",
+  "chipsets": [
+   {
+    "id": "1IAL1wuvet6e2g",
+    "name": "Snapdragon 8 Gen 2",
+    "manufacturer": "Qualcomm",
+    "performance": "Topo de linha",
+    "score": 88
+   }
+  ],
+  "performance": "Topo de linha",
+  "performanceScore": 88,
+  "priceTier": "Topo de linha",
+  "price": 399,
+  "ram": [
+   "8GB",
+   "12GB"
+  ],
+  "gpu": "Adreno 740",
+  "gpuArch": "Adreno 700",
+  "androidVersions": [
+   "13",
+   "14",
+   "15",
+   "16"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "Metal",
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": false,
+  "videoOut": true,
+  "released": "2023-02-17",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "CKvkKe8KCapiVR",
+  "apId": 84,
+  "name": "Samsung Galaxy S25 Ultra",
+  "model": "Galaxy S25 Ultra",
+  "company": "Samsung",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/ea3fb96554ce435d918c.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Celular",
+  "formFactor": "Celular",
+  "size": "Médio",
+  "aspectRatio": "20:9",
+  "chipsets": [
+   {
+    "id": "eKYoaJbw9AtNxX",
+    "name": "Snapdragon 8 Elite",
+    "manufacturer": "Qualcomm",
+    "performance": "Ultra potente",
+    "score": 96
+   }
+  ],
+  "performance": "Ultra potente",
+  "performanceScore": 96,
+  "priceTier": "Premium raro",
+  "price": 649,
+  "ram": [
+   "12GB",
+   "16GB"
+  ],
+  "gpu": "Adreno 830",
+  "gpuArch": "Adreno 800",
+  "androidVersions": [
+   "15",
+   "16"
+  ],
+  "controls": [
+   "Touch Screen Display",
+   "Gyroscope"
+  ],
+  "features": [
+   "Metal",
+   "OLED",
+   "Tela de alta taxa"
+  ],
+  "activeCooling": false,
+  "videoOut": true,
+  "released": "2025-02-07",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ },
+ {
+  "id": "RZPWfJuxFiYYNU",
+  "apId": 72,
+  "name": "TrimUI Brick Hammer Pro U",
+  "model": "Brick Hammer Pro U",
+  "company": "TrimUI",
+  "hero": "https://zamraujo.github.io/ports-by-maou/img/199f4878e0c1d246f292.webp",
+  "images": [],
+  "status": null,
+  "flares": [],
+  "type": "Portátil",
+  "formFactor": "Vertical",
+  "size": "Compacto",
+  "aspectRatio": "4:3",
+  "chipsets": [
+   {
+    "id": "3D7r5CA9KSr0Es",
+    "name": "Snapdragon G2 Gen 1",
+    "manufacturer": "Qualcomm",
+    "performance": "Intermediário alto",
+    "score": 61
+   }
+  ],
+  "performance": "Intermediário alto",
+  "performanceScore": 61,
+  "priceTier": "Intermediário alto",
+  "price": 299,
+  "ram": [
+   "6GB"
+  ],
+  "gpu": "Adreno A21",
+  "gpuArch": "Adreno G-Series",
+  "androidVersions": [],
+  "controls": [
+   "L2/R2 Buttons (Switch Style)",
+   "Touch Screen Display",
+   "Two Analog Sticks"
+  ],
+  "features": [],
+  "activeCooling": null,
+  "videoOut": true,
+  "released": "2026-10-31",
+  "notes": null,
+  "reviewVideo": null,
+  "recommendedPortIds": [],
+  "featured": false,
+  "coupons": []
+ }
+]

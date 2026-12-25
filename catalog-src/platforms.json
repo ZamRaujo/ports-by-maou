@@ -1,0 +1,440 @@
+[
+ {
+  "id": "pc",
+  "name": "PC",
+  "gamesPlatformLabel": "PC",
+  "description": "409 portes de PC no catálogo."
+ },
+ {
+  "id": "xbox-360",
+  "name": "Xbox 360",
+  "gamesPlatformLabel": "Xbox 360",
+  "description": "105 portes de Xbox 360 no catálogo."
+ },
+ {
+  "id": "switch",
+  "name": "Switch",
+  "gamesPlatformLabel": "Switch",
+  "description": "63 portes de Switch no catálogo."
+ },
+ {
+  "id": "xbox",
+  "name": "Xbox",
+  "gamesPlatformLabel": "Xbox",
+  "description": "47 portes de Xbox no catálogo."
+ },
+ {
+  "id": "nintendo-64",
+  "name": "Nintendo 64",
+  "gamesPlatformLabel": "Nintendo 64",
+  "description": "36 portes de Nintendo 64 no catálogo."
+ },
+ {
+  "id": "playstation-2",
+  "name": "PlayStation 2",
+  "gamesPlatformLabel": "PlayStation 2",
+  "description": "36 portes de PlayStation 2 no catálogo."
+ },
+ {
+  "id": "playstation",
+  "name": "PlayStation",
+  "gamesPlatformLabel": "PlayStation",
+  "description": "30 portes de PlayStation no catálogo."
+ },
+ {
+  "id": "android",
+  "name": "Android",
+  "gamesPlatformLabel": "Android",
+  "description": "28 portes de Android no catálogo."
+ },
+ {
+  "id": "gamecube",
+  "name": "GameCube",
+  "gamesPlatformLabel": "GameCube",
+  "description": "27 portes de GameCube no catálogo."
+ },
+ {
+  "id": "dos",
+  "name": "DOS",
+  "gamesPlatformLabel": "DOS",
+  "description": "26 portes de DOS no catálogo."
+ },
+ {
+  "id": "psp",
+  "name": "PSP",
+  "gamesPlatformLabel": "PSP",
+  "description": "25 portes de PSP no catálogo."
+ },
+ {
+  "id": "game-boy-advance",
+  "name": "Game Boy Advance",
+  "gamesPlatformLabel": "Game Boy Advance",
+  "description": "24 portes de Game Boy Advance no catálogo."
+ },
+ {
+  "id": "super-nintendo",
+  "name": "Super Nintendo",
+  "gamesPlatformLabel": "Super Nintendo",
+  "description": "23 portes de Super Nintendo no catálogo."
+ },
+ {
+  "id": "outra",
+  "name": "Outra",
+  "gamesPlatformLabel": "Outra",
+  "description": "18 portes de Outra no catálogo."
+ },
+ {
+  "id": "nintendo-ds",
+  "name": "Nintendo DS",
+  "gamesPlatformLabel": "Nintendo DS",
+  "description": "17 portes de Nintendo DS no catálogo."
+ },
+ {
+  "id": "iphone-os",
+  "name": "iPhone OS",
+  "gamesPlatformLabel": "iPhone OS",
+  "description": "15 portes de iPhone OS no catálogo."
+ },
+ {
+  "id": "arcade",
+  "name": "Arcade",
+  "gamesPlatformLabel": "Arcade",
+  "description": "14 portes de Arcade no catálogo."
+ },
+ {
+  "id": "n64",
+  "name": "N64",
+  "gamesPlatformLabel": "N64",
+  "description": "14 portes de N64 no catálogo."
+ },
+ {
+  "id": "wii",
+  "name": "Wii",
+  "gamesPlatformLabel": "Wii",
+  "description": "13 portes de Wii no catálogo."
+ },
+ {
+  "id": "xbox-original",
+  "name": "Xbox original",
+  "gamesPlatformLabel": "Xbox original",
+  "description": "13 portes de Xbox original no catálogo."
+ },
+ {
+  "id": "mega-drive",
+  "name": "Mega Drive",
+  "gamesPlatformLabel": "Mega Drive",
+  "description": "11 portes de Mega Drive no catálogo."
+ },
+ {
+  "id": "playstation-4",
+  "name": "PlayStation 4",
+  "gamesPlatformLabel": "PlayStation 4",
+  "description": "10 portes de PlayStation 4 no catálogo."
+ },
+ {
+  "id": "game-boy-color",
+  "name": "Game Boy Color",
+  "gamesPlatformLabel": "Game Boy Color",
+  "description": "9 portes de Game Boy Color no catálogo."
+ },
+ {
+  "id": "nintendo-3ds",
+  "name": "Nintendo 3DS",
+  "gamesPlatformLabel": "Nintendo 3DS",
+  "description": "9 portes de Nintendo 3DS no catálogo."
+ },
+ {
+  "id": "wii-u",
+  "name": "Wii U",
+  "gamesPlatformLabel": "Wii U",
+  "description": "9 portes de Wii U no catálogo."
+ },
+ {
+  "id": "java-me-j2me",
+  "name": "Java ME (J2ME)",
+  "gamesPlatformLabel": "Java ME (J2ME)",
+  "description": "8 portes de Java ME (J2ME) no catálogo."
+ },
+ {
+  "id": "ps-vita",
+  "name": "PS Vita",
+  "gamesPlatformLabel": "PS Vita",
+  "description": "8 portes de PS Vita no catálogo."
+ },
+ {
+  "id": "switch-2",
+  "name": "Switch 2",
+  "gamesPlatformLabel": "Switch 2",
+  "description": "8 portes de Switch 2 no catálogo."
+ },
+ {
+  "id": "nes",
+  "name": "NES",
+  "gamesPlatformLabel": "NES",
+  "description": "7 portes de NES no catálogo."
+ },
+ {
+  "id": "pc-steam",
+  "name": "PC (Steam)",
+  "gamesPlatformLabel": "PC (Steam)",
+  "description": "7 portes de PC (Steam) no catálogo."
+ },
+ {
+  "id": "gba",
+  "name": "GBA",
+  "gamesPlatformLabel": "GBA",
+  "description": "7 portes de GBA no catálogo."
+ },
+ {
+  "id": "amiga",
+  "name": "Amiga",
+  "gamesPlatformLabel": "Amiga",
+  "description": "6 portes de Amiga no catálogo."
+ },
+ {
+  "id": "dreamcast",
+  "name": "Dreamcast",
+  "gamesPlatformLabel": "Dreamcast",
+  "description": "5 portes de Dreamcast no catálogo."
+ },
+ {
+  "id": "playstation-3",
+  "name": "PlayStation 3",
+  "gamesPlatformLabel": "PlayStation 3",
+  "description": "5 portes de PlayStation 3 no catálogo."
+ },
+ {
+  "id": "ps1",
+  "name": "PS1",
+  "gamesPlatformLabel": "PS1",
+  "description": "5 portes de PS1 no catálogo."
+ },
+ {
+  "id": "ps4",
+  "name": "PS4",
+  "gamesPlatformLabel": "PS4",
+  "description": "5 portes de PS4 no catálogo."
+ },
+ {
+  "id": "ps2",
+  "name": "PS2",
+  "gamesPlatformLabel": "PS2",
+  "description": "5 portes de PS2 no catálogo."
+ },
+ {
+  "id": "game-boy",
+  "name": "Game Boy",
+  "gamesPlatformLabel": "Game Boy",
+  "description": "4 portes de Game Boy no catálogo."
+ },
+ {
+  "id": "sega-saturn",
+  "name": "Sega Saturn",
+  "gamesPlatformLabel": "Sega Saturn",
+  "description": "4 portes de Sega Saturn no catálogo."
+ },
+ {
+  "id": "snes",
+  "name": "SNES",
+  "gamesPlatformLabel": "SNES",
+  "description": "4 portes de SNES no catálogo."
+ },
+ {
+  "id": "3ds",
+  "name": "3DS",
+  "gamesPlatformLabel": "3DS",
+  "description": "4 portes de 3DS no catálogo."
+ },
+ {
+  "id": "master-system",
+  "name": "Master System",
+  "gamesPlatformLabel": "Master System",
+  "description": "3 portes de Master System no catálogo."
+ },
+ {
+  "id": "ps3",
+  "name": "PS3",
+  "gamesPlatformLabel": "PS3",
+  "description": "3 portes de PS3 no catálogo."
+ },
+ {
+  "id": "xbox-original-usa",
+  "name": "Xbox original (USA)",
+  "gamesPlatformLabel": "Xbox original (USA)",
+  "description": "2 portes de Xbox original (USA) no catálogo."
+ },
+ {
+  "id": "ds",
+  "name": "DS",
+  "gamesPlatformLabel": "DS",
+  "description": "2 portes de DS no catálogo."
+ },
+ {
+  "id": "amiga-aga",
+  "name": "Amiga AGA",
+  "gamesPlatformLabel": "Amiga AGA",
+  "description": "2 portes de Amiga AGA no catálogo."
+ },
+ {
+  "id": "32x",
+  "name": "32X",
+  "gamesPlatformLabel": "32X",
+  "description": "1 portes de 32X no catálogo."
+ },
+ {
+  "id": "neo-geo-pocket-color",
+  "name": "Neo Geo Pocket Color",
+  "gamesPlatformLabel": "Neo Geo Pocket Color",
+  "description": "1 portes de Neo Geo Pocket Color no catálogo."
+ },
+ {
+  "id": "xbox-360-xbox-live-arcade",
+  "name": "Xbox 360 (Xbox Live Arcade)",
+  "gamesPlatformLabel": "Xbox 360 (Xbox Live Arcade)",
+  "description": "1 portes de Xbox 360 (Xbox Live Arcade) no catálogo."
+ },
+ {
+  "id": "wii-us-rsbe01-pal-rsbp01",
+  "name": "Wii (US RSBE01 / PAL RSBP01)",
+  "gamesPlatformLabel": "Wii (US RSBE01 / PAL RSBP01)",
+  "description": "1 portes de Wii (US RSBE01 / PAL RSBP01) no catálogo."
+ },
+ {
+  "id": "nintendo-switch-2",
+  "name": "Nintendo Switch 2",
+  "gamesPlatformLabel": "Nintendo Switch 2",
+  "description": "1 portes de Nintendo Switch 2 no catálogo."
+ },
+ {
+  "id": "pc-gog",
+  "name": "PC (GOG)",
+  "gamesPlatformLabel": "PC (GOG)",
+  "description": "1 portes de PC (GOG) no catálogo."
+ },
+ {
+  "id": "xbox-original",
+  "name": "Xbox (original)",
+  "gamesPlatformLabel": "Xbox (original)",
+  "description": "1 portes de Xbox (original) no catálogo."
+ },
+ {
+  "id": "ios-apple-arcade-1-4-2",
+  "name": "iOS (Apple Arcade 1.4.2)",
+  "gamesPlatformLabel": "iOS (Apple Arcade 1.4.2)",
+  "description": "1 portes de iOS (Apple Arcade 1.4.2) no catálogo."
+ },
+ {
+  "id": "pc-steam-gog",
+  "name": "PC (Steam/GOG)",
+  "gamesPlatformLabel": "PC (Steam/GOG)",
+  "description": "1 portes de PC (Steam/GOG) no catálogo."
+ },
+ {
+  "id": "dreamcast-com-conteudo-opcional-de-gba-ios-android",
+  "name": "Dreamcast (com conteúdo opcional de GBA/iOS/Android)",
+  "gamesPlatformLabel": "Dreamcast (com conteúdo opcional de GBA/iOS/Android)",
+  "description": "1 portes de Dreamcast (com conteúdo opcional de GBA/iOS/Android) no catálogo."
+ },
+ {
+  "id": "pc-steam-windows",
+  "name": "PC (Steam/Windows)",
+  "gamesPlatformLabel": "PC (Steam/Windows)",
+  "description": "1 portes de PC (Steam/Windows) no catálogo."
+ },
+ {
+  "id": "xbox-360-usa-europa",
+  "name": "Xbox 360 (USA/Europa)",
+  "gamesPlatformLabel": "Xbox 360 (USA/Europa)",
+  "description": "1 portes de Xbox 360 (USA/Europa) no catálogo."
+ },
+ {
+  "id": "xbox-original-usa-europa",
+  "name": "Xbox original (USA/Europa)",
+  "gamesPlatformLabel": "Xbox original (USA/Europa)",
+  "description": "1 portes de Xbox original (USA/Europa) no catálogo."
+ },
+ {
+  "id": "pc-itch-io-linux-steam-windows-1-10-2",
+  "name": "PC (itch.io Linux / Steam Windows 1.10.2)",
+  "gamesPlatformLabel": "PC (itch.io Linux / Steam Windows 1.10.2)",
+  "description": "1 portes de PC (itch.io Linux / Steam Windows 1.10.2) no catálogo."
+ },
+ {
+  "id": "gamecube-wii",
+  "name": "GameCube / Wii",
+  "gamesPlatformLabel": "GameCube / Wii",
+  "description": "1 portes de GameCube / Wii no catálogo."
+ },
+ {
+  "id": "game-boy-game-boy-color-game-boy-advance",
+  "name": "Game Boy / Game Boy Color / Game Boy Advance",
+  "gamesPlatformLabel": "Game Boy / Game Boy Color / Game Boy Advance",
+  "description": "1 portes de Game Boy / Game Boy Color / Game Boy Advance no catálogo."
+ },
+ {
+  "id": "ps-vita-pc-pc",
+  "name": "PS Vita|pc:PC",
+  "gamesPlatformLabel": "PS Vita|pc:PC",
+  "description": "1 portes de PS Vita|pc:PC no catálogo."
+ },
+ {
+  "id": "mac-classico",
+  "name": "Mac clássico",
+  "gamesPlatformLabel": "Mac clássico",
+  "description": "1 portes de Mac clássico no catálogo."
+ },
+ {
+  "id": "gba-homebrew",
+  "name": "GBA (homebrew)",
+  "gamesPlatformLabel": "GBA (homebrew)",
+  "description": "1 portes de GBA (homebrew) no catálogo."
+ },
+ {
+  "id": "ms-dos",
+  "name": "MS-DOS",
+  "gamesPlatformLabel": "MS-DOS",
+  "description": "1 portes de MS-DOS no catálogo."
+ },
+ {
+  "id": "amiga-cd",
+  "name": "Amiga CD",
+  "gamesPlatformLabel": "Amiga CD",
+  "description": "1 portes de Amiga CD no catálogo."
+ },
+ {
+  "id": "atari-st-amiga",
+  "name": "Atari ST/Amiga",
+  "gamesPlatformLabel": "Atari ST/Amiga",
+  "description": "1 portes de Atari ST/Amiga no catálogo."
+ },
+ {
+  "id": "linux",
+  "name": "Linux",
+  "gamesPlatformLabel": "Linux",
+  "description": "1 portes de Linux no catálogo."
+ },
+ {
+  "id": "pc-switch-switch",
+  "name": "PC|switch:Switch",
+  "gamesPlatformLabel": "PC|switch:Switch",
+  "description": "1 portes de PC|switch:Switch no catálogo."
+ },
+ {
+  "id": "arcade-taito-type-x-x2",
+  "name": "Arcade Taito Type X/X2",
+  "gamesPlatformLabel": "Arcade Taito Type X/X2",
+  "description": "1 portes de Arcade Taito Type X/X2 no catálogo."
+ },
+ {
+  "id": "xbox-360-pc-pc-ps-ps4",
+  "name": "Xbox 360|pc:PC|ps:PS4",
+  "gamesPlatformLabel": "Xbox 360|pc:PC|ps:PS4",
+  "description": "1 portes de Xbox 360|pc:PC|ps:PS4 no catálogo."
+ },
+ {
+  "id": "ps2-xbox-xbox-pc-pc",
+  "name": "PS2|xbox:Xbox|pc:PC",
+  "gamesPlatformLabel": "PS2|xbox:Xbox|pc:PC",
+  "description": "1 portes de PS2|xbox:Xbox|pc:PC no catálogo."
+ }
+]

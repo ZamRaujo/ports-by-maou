@@ -1,0 +1,12 @@
+{
+  "id": "exemplo-porte",
+  "name": "Nome do Jogo",
+  "cover": "exemplo-porte/capa.jpg",
+  "summary": "Resumo nosso, escrito por nós.",
+  "genres": ["Ação"],
+  "platforms": ["PC"],
+  "port": {"type": "Unofficial", "readyToRun": false, "requiresGameFiles": ["arquivos do jogo original"]},
+  "pricing": {"price": 0, "isFree": true},
+  "links": {"github": {"owner": "autor", "repo": "porte-android", "url": "https://github.com/autor/porte-android"}},
+  "packageName": null
+}
