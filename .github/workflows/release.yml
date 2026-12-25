@@ -1,0 +1,21 @@
+name: Release
+on: workflow_dispatch
+permissions: { contents: write }
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ports-by-maou-debug-apk
+          run-id: 1
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: apk
+      - run: ls -R apk
+      - run: |
+          APK=$(find apk -name '*.apk' | head -n 1)
+          echo "APK: $APK"
+          gh release create v0.0.0 "$APK" --title "Heavenly Ports By MAOU" --notes "Heavenly Ports By MAOU"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
