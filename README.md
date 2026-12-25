@@ -57,6 +57,22 @@ Atualizações futuras instalam por cima, sem perder seus dados.
 
 - 🎵 **TikTok do MAOU:** [@sraujo_x](https://www.tiktok.com/@sraujo_x)
 
+## Em breve 👀
+
+Uma **mega atualização** está a caminho, com várias novidades. O que vem por aí? Por enquanto, é segredo. 🤫
+
+Só podemos dizer uma coisa: **isso é só o começo.** Fique de olho. 🚀
+
+## Colaboradores especiais ✨
+
+<div align="center">
+
+### 👑 Equipe MAO T.I 👑
+
+*Tecnologia, criatividade e dedicação por trás de cada detalhe deste projeto.*
+
+</div>
+
 ## Origem
 
 O Heavenly Ports é um **fork**: nasceu de **vários projetos open source** e foi reconstruído com identidade, catálogo, servidor e assinatura próprios, mantidos por MAOU.
