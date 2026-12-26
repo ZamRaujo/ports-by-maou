@@ -9,13 +9,13 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: ports-by-maou-debug-apk
-          run-id: 51866656937
+          run-id: 51886425250
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: apk
       - run: ls -R apk
       - run: |
           APK=$(find apk -name '*.apk' | head -n 1)
           echo "APK: $APK"
-          gh release create v0.4.1 "$APK" --title "Heavenly Ports By MAOU v0.4.1" --notes "Heavenly Ports By MAOU v0.4.1 - biblioteca de portes nativos para Android. APK debug assinado para instalacao direta."
+          gh release create v0.4.2 "$APK" --title "Heavenly Ports By MAOU v0.4.2" --notes "Heavenly Ports By MAOU v0.4.2 - biblioteca de portes nativos para Android. APK debug assinado para instalacao direta."
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
