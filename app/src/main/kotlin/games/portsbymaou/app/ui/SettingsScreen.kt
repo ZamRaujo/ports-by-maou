@@ -263,7 +263,6 @@ fun SettingsScreen(
         GroupLabel("Avançado")
         var confirm by remember { mutableStateOf(false) }
         Group(
-            { AnonymousStatsRow() },
             { LinkRow("Compartilhar registros") { runCatching { games.portsbymaou.app.AppLog.share(context) } } },
             { ValueRow("Método de vibração", haptics?.method?.label ?: "—") { sheet = "haptics" } },
             { LinkRow("Apagar dados e mostrar a configuração de novo") { confirm = true } },
