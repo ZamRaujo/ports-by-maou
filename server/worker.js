@@ -29,6 +29,14 @@ export default {
       if (r.ok) await env.RELATOS.put(cacheKey, body, {expirationTtl: 1800});
       return new Response(body,{status:r.status,headers:{...cors,"Content-Type":"application/json"}});
     }
+    if (req.method === "GET" && url.pathname === "/v1/sinais-resumo") {
+      const list = await env.RELATOS.list({prefix:"r:"});
+      const porCodigo = {}; let sinais = 0;
+      for (const k of list.keys) { const v = await env.RELATOS.get(k.name); if (!v) continue; const rec = JSON.parse(v); if (rec.tipo !== "sinal") continue; sinais++; const d = rec.dados || {}; if (!d.codigo) continue; if (!porCodigo[d.codigo] || rec.quando > porCodigo[d.codigo].ultimo) porCodigo[d.codigo] = {modelo:d.modelo||"?", versao:d.versao||"?", android:d.android||"?", ultimo:rec.quando}; }
+      const lista = Object.values(porCodigo).sort((a,b)=>b.ultimo.localeCompare(a.ultimo));
+      const limite = Date.now() - 7*864e5;
+      return Response.json({aparelhos:lista.length, ativos7d:lista.filter(a=>Date.parse(a.ultimo)>limite).length, sinais, lista:lista.slice(0,50)},{headers:cors});
+    }
     if (req.method === "GET" && url.pathname === "/v1/lista") {
       if (url.searchParams.get("chave") !== env.CHAVE) return new Response("negado",{status:403,headers:cors});
       const list = await env.RELATOS.list({prefix:"r:"});

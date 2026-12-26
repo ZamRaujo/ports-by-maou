@@ -788,7 +788,7 @@ internal fun AnonymousStatsRow() {
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
             Text("Estatísticas anônimas", fontWeight = FontWeight.SemiBold, fontSize = 14.sp)
             Text(
-                "Compartilha como cada porte se instala, para o Heavenly Ports reconhecer portes instalados para todos. Nada sobre você ou seu aparelho é enviado.",
+                "Ajuda o Heavenly Ports a reconhecer portes instalados e mostra estatísticas anônimas do aplicativo (modelo do aparelho e versões, uma vez por dia). Nada que identifique você é enviado. Você pode desligar quando quiser.",
                 fontSize = 12.sp, color = Muted,
             )
         }

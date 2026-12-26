@@ -22,6 +22,19 @@ GENRES = {"tiro": "Tiro", "acao": "Ação", "aventura": "Aventura", "rpg": "RPG"
           "estrategia": "Estratégia", "esporte": "Esporte", "luta": "Luta",
           "puzzle": "Puzzle", "simulacao": "Simulação"}
 
+
+TRADUCOES_REQUER = [
+    (r"\bThe two\b", "Os dois"), (r"\bThe\b", "O"), (r"\byour\b", "sua"), (r"\bYour\b", "Sua"),
+    (r"\bfiles\b", "arquivos"), (r"\bfile\b", "arquivo"), (r"\bcopy\b", "cópia"),
+    (r"\bwith\b", "com"), (r"\band its data\b", "e seus dados"), (r"\band\b", "e"),
+    (r"\bor\b", "ou"), (r"\bof\b", "de"), (r"\bfor\b", "para"), (r"\bfrom\b", "de"),
+    (r"\bmobile version\b", "versão mobile"), (r"\bWorld\b", "Mundo"),
+]
+def traduzir_requer(texto):
+    for padrao, troca in TRADUCOES_REQUER:
+        texto = re.sub(padrao, troca, texto)
+    return texto
+
 def clean(s):
     return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
 
@@ -78,7 +91,7 @@ for attrs, body in cards:
         "platforms": [plat] if plat else [],
         "country": country,
         "port": {"type": "Não oficial", "readyToRun": False,
-                 "requiresGameFiles": [facts["Você traz"]] if "Você traz" in facts else []},
+                 "requiresGameFiles": [traduzir_requer(facts["Você traz"])] if "Você traz" in facts else []},
         "pricing": {"price": 0, "isFree": True},
         "installSummary": facts.get("Você traz"),
         "notes": notes or None,

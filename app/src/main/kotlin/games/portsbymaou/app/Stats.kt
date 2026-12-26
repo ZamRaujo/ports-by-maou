@@ -27,7 +27,7 @@ object Stats {
 
     private fun prefs(c: Context) = c.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 
-    fun load(context: Context) { enabled = prefs(context).getBoolean(KEY_ON, false) }
+    fun load(context: Context) { enabled = prefs(context).getBoolean(KEY_ON, true) }
 
     fun set(context: Context, on: Boolean) {
         enabled = on
