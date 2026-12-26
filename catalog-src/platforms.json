@@ -3,7 +3,7 @@
   "id": "pc",
   "name": "PC",
   "gamesPlatformLabel": "PC",
-  "description": "409 portes de PC no catálogo."
+  "description": "410 portes de PC no catálogo."
  },
  {
   "id": "xbox-360",
@@ -42,16 +42,16 @@
   "description": "30 portes de PlayStation no catálogo."
  },
  {
+  "id": "gamecube",
+  "name": "GameCube",
+  "gamesPlatformLabel": "GameCube",
+  "description": "29 portes de GameCube no catálogo."
+ },
+ {
   "id": "android",
   "name": "Android",
   "gamesPlatformLabel": "Android",
   "description": "28 portes de Android no catálogo."
- },
- {
-  "id": "gamecube",
-  "name": "GameCube",
-  "gamesPlatformLabel": "GameCube",
-  "description": "27 portes de GameCube no catálogo."
  },
  {
   "id": "dos",

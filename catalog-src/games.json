@@ -1,5 +1,114 @@
 [
  {
+  "id": "five-nights-at-frickbear-s-3-frickbears3ds",
+  "name": "Five Nights at Frickbear's 3 — Frickbears3DS",
+  "cover": "frickbears3-ds.webp",
+  "summary": "Jogador Android de duas telas para o jogo de fã gratuito Five Nights at Frickbear's 3 (+ Four Layers Down), feito sobre o gmRunner, um executor GameMaker de código aberto: câmeras em cima e planta do local embaixo.",
+  "genres": [
+   "Ação",
+   "Estratégia",
+   "Simulação",
+   "Terror"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "o ZIP gratuito do Windows 2.2.4 do Game Jolt, sem descompactar; no aplicativo, toque em importar o ZIP do jogo e escolha o arquivo em Downloads."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "o ZIP gratuito do Windows 2.2.4 do Game Jolt, sem descompactar; no aplicativo, toque em importar o ZIP do jogo e escolha o arquivo em Downloads.",
+  "notes": "Pede: Android 11 ou superior, arquitetura arm64-v8a e 1 GB de espaço livre. · Estado: porte de código-fonte (source port) de PC, com 3 MB; ainda é versão de teste/debug (v0.3-test).",
+  "links": {
+   "github": {
+    "owner": "Maddex712",
+    "repo": "Frickbears3DS",
+    "url": "https://github.com/Maddex712/Frickbears3DS"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "resident-evil-4-cubeevil4",
+  "name": "Resident Evil 4 — CubeEvil4",
+  "cover": "3c75c7384c.jpg",
+  "summary": "Porte nativo do GameCube, sem emulador: o código original roda compilado para ARM no Android. Aceita as versões europeia (cinco idiomas), americana e japonesa, com imagem em 1080p ou mais, controles de toque ou controle, mira por giroscópio, texturas HD opcionais, conquistas e minimapa. O menu do aplicativo tem português.",
+  "genres": [
+   "Ação",
+   "Tiro",
+   "Terror"
+  ],
+  "platforms": [
+   "GameCube"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "imagens dos dois discos da sua cópia de GameCube — europeia (G4BP08), americana (G4BE08) ou japonesa (G4BJ08), em ISO, GCM ou RVZ; os dois discos da mesma versão."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "imagens dos dois discos da sua cópia de GameCube — europeia (G4BP08), americana (G4BE08) ou japonesa (G4BJ08), em ISO, GCM ou RVZ; os dois discos da mesma versão.",
+  "notes": "Pede: Android 7.0+, ARM de 32 ou 64 bits e OpenGL ES 3.0; recomendado 4 GB de RAM e cerca de 3 GB livres para importar os discos. · Estado: versão 1.3.9, de 24/12/2026, em atualização ativa; 60 quadros por segundo é experimental e o desempenho muda conforme o aparelho.",
+  "links": {
+   "github": {
+    "owner": "Andiweli",
+    "repo": "CubeEvil4-Android",
+    "url": "https://github.com/Andiweli/CubeEvil4-Android"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "resident-evil-4-nightjar",
+  "name": "Resident Evil 4 — Nightjar",
+  "cover": "re4-nightjar.webp",
+  "summary": "Outro porte nativo do GameCube, feito a partir da descompilação do jogo: sem emulador e sem JIT, com controles de toque adaptativos, suporte a controle e imagem panorâmica 16:9. Projeto diferente do CubeEvil4 e ainda em desenvolvimento pesado — a meta é rodar bem até em aparelho antigo.",
+  "genres": [
+   "Ação",
+   "Tiro",
+   "Terror"
+  ],
+  "platforms": [
+   "GameCube"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "seu disco de GameCube americano (G4BE08), europeu (G4BP08) ou o protótipo Debug, em ISO, GCM ou RVZ; deixe cerca de 1,4 GB livres por disco."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "seu disco de GameCube americano (G4BE08), europeu (G4BP08) ou o protótipo Debug, em ISO, GCM ou RVZ; deixe cerca de 1,4 GB livres por disco.",
+  "notes": "Pede: Android 7.0+ e OpenGL ES 3.0; use a versão de 64 bits — a de 32 bits é só para aparelho antigo e não deve ser instalada em celular de 64 bits. · Estado: versão de teste 0.2.3, de 04/12/2026: jogável segundo o projeto, mas o restante do jogo ainda não foi totalmente verificado.",
+  "links": {
+   "github": {
+    "owner": "st4rwhx",
+    "repo": "Resident-Evil-4-Native-Port",
+    "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port"
+   }
+  },
+  "packageName": null
+ },
+ {
   "id": "fallout-2-f2-touch",
   "name": "Fallout 2 — F2 Touch",
   "cover": "b28e20e576.webp",
@@ -153,7 +262,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The two IPF — discos of Goal! v1.1 (Amiga, SPS 1817)"
+    "Os dois IPF — discos de Goal! v1.1 (Amiga, SPS 1817)"
    ]
   },
   "pricing": {
@@ -358,7 +467,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Carnivores: Dinosaur Hunter HD or Carnivores: Ice Age 2.0.1 APK"
+    "Carnivores: Dinosaur Hunter HD ou Carnivores: Ice Age 2.0.1 APK"
    ]
   },
   "pricing": {
@@ -496,7 +605,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Original Final Fantasy Dimensions APK (Google Play, 1.2.0 or 1.1.3)"
+    "Original Final Fantasy Dimensions APK (Google Play, 1.2.0 ou 1.1.3)"
    ]
   },
   "pricing": {
@@ -532,7 +641,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Backup of FF7: The First Soldier v1.0.28"
+    "Backup de FF7: O First Soldier v1.0.28"
    ]
   },
   "pricing": {
@@ -840,7 +949,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Reckless Racing 2 v1.0.4 APK and its data"
+    "Reckless Racing 2 v1.0.4 APK e seus dados"
    ]
   },
   "pricing": {
@@ -909,7 +1018,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Data.rsdk from Sonic 1 or Sonic 2 (Sonic Origins or mobile version)"
+    "Data.rsdk de Sonic 1 ou Sonic 2 (Sonic Origins ou versão mobile)"
    ]
   },
   "pricing": {
@@ -1181,7 +1290,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Dirt Dash ROMs for MAME 0.289 (dirtdash.zip and namcoc71.zip)"
+    "Dirt Dash ROMs para MAME 0.289 (dirtdash.zip e namcoc71.zip)"
    ]
   },
   "pricing": {
@@ -1320,7 +1429,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Scud Race ROM for MAME 0.289 (scud.zip)"
+    "Scud Race ROM para MAME 0.289 (scud.zip)"
    ]
   },
   "pricing": {
@@ -1391,7 +1500,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sega Rally ROMs for MAME 0.289 (srallyc.zip and segabill.zip)"
+    "Sega Rally ROMs para MAME 0.289 (srallyc.zip e segabill.zip)"
    ]
   },
   "pricing": {
@@ -1460,7 +1569,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "`outfxies.zip` for The Outfoxies (arcade, World)"
+    "`outfxies.zip` para O Outfoxies (arcade, Mundo)"
    ]
   },
   "pricing": {
@@ -1529,7 +1638,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Virtua Racing ROMs (Model 1 arcade): vr.zip and model1io.zip"
+    "Virtua Racing ROMs (Model 1 arcade): vr.zip e model1io.zip"
    ]
   },
   "pricing": {
@@ -1704,7 +1813,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Crusader: No Remorse (CD image or game — arquivos)"
+    "Sua cópia de Crusader: No Remorse (CD image ou game — arquivos)"
    ]
   },
   "pricing": {
@@ -1739,7 +1848,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Day of the Viper folder (DOS)"
+    "Day de the Viper folder (DOS)"
    ]
   },
   "pricing": {
@@ -1774,7 +1883,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Descent II — arquivos (DESCENT2.HOG, .HAM, .S22 and GROUPA.PIG)"
+    "Descent II — arquivos (DESCENT2.HOG, .HAM, .S22 e GROUPA.PIG)"
    ]
   },
   "pricing": {
@@ -1809,7 +1918,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Fury of the Furries folder (DOS)"
+    "Sua cópia de Fury de the Furries folder (DOS)"
    ]
   },
   "pricing": {
@@ -1880,7 +1989,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Jill of the Jungle — arquivos (GOG é o melhor)"
+    "Jill de the Jungle — arquivos (GOG é o melhor)"
    ]
   },
   "pricing": {
@@ -1915,7 +2024,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Keen Dreams or Catacomb — arquivos (DOS)"
+    "Keen Dreams ou Catacomb — arquivos (DOS)"
    ]
   },
   "pricing": {
@@ -2158,7 +2267,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Original Stunts folder or ZIP"
+    "Original Stunts folder ou ZIP"
    ]
   },
   "pricing": {
@@ -2192,7 +2301,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The Settlers II: Gold Edition (your copy)"
+    "O Settlers II: Gold Edition (sua cópia)"
    ]
   },
   "pricing": {
@@ -2226,7 +2335,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "SkyNET folder (with GAMEDATA) and, if you want, Future Shock"
+    "SkyNET folder (com GAMEDATA) e, if you want, Future Shock"
    ]
   },
   "pricing": {
@@ -2467,7 +2576,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Army Men: Sarge's Heroes Dreamcast — disco (USA or Europe T9708D V1.001) in CHD"
+    "Army Men: Sarge's Heroes Dreamcast — disco (USA ou Europe T9708D V1.001) in CHD"
    ]
   },
   "pricing": {
@@ -2536,7 +2645,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "GOG Windows version of Gex"
+    "GOG Windows version de Gex"
    ]
   },
   "pricing": {
@@ -2641,7 +2750,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Metroid II (Game Boy) ROM with the EJRTQ Colorization v1.3 patch"
+    "Metroid II (Game Boy) ROM com the EJRTQ Colorization v1.3 patch"
    ]
   },
   "pricing": {
@@ -2675,7 +2784,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Super Mario Land 2 ROM (Game Boy, USA/Europe, version 1.0); Game Boy BIOS (dmg_boot.bin) and Game Boy Color BIOS (cgb_boot.bin)"
+    "Super Mario Land 2 ROM (Game Boy, USA/Europe, version 1.0); Game Boy BIOS (dmg_boot.bin) e Game Boy Color BIOS (cgb_boot.bin)"
    ]
   },
   "pricing": {
@@ -2743,7 +2852,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Wario Land: Super Mario Land 3 ROM (Game Boy, World)"
+    "Wario Land: Super Mario Land 3 ROM (Game Boy, Mundo)"
    ]
   },
   "pricing": {
@@ -2780,7 +2889,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Castlevania: Circle of the Moon ROM (GBA, USA)"
+    "Castlevania: Circle de the Moon ROM (GBA, USA)"
    ]
   },
   "pricing": {
@@ -2814,7 +2923,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Crash Bandicoot XS / The Huge Adventure ROM (GBA)"
+    "Crash Bandicoot XS / O Huge Adventure ROM (GBA)"
    ]
   },
   "pricing": {
@@ -2848,7 +2957,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "European ROMs of The Legacy of Goku I, II and Buu's Fury (GBA)"
+    "European ROMs de O Legacy de Goku I, II e Buu's Fury (GBA)"
    ]
   },
   "pricing": {
@@ -2883,7 +2992,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Final Fantasy Tactics Advance ROM (GBA, USA or Europe)"
+    "Final Fantasy Tactics Advance ROM (GBA, USA ou Europe)"
    ]
   },
   "pricing": {
@@ -2918,7 +3027,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Fire Emblem: The Sacred Stones ROM (GBA, Europe or USA)"
+    "Fire Emblem: O Sacred Stones ROM (GBA, Europe ou USA)"
    ]
   },
   "pricing": {
@@ -2953,7 +3062,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Kingdom Hearts: Chain of Memories ROM (GBA, Europa, EUA ou Japão)"
+    "Kingdom Hearts: Chain de Memories ROM (GBA, Europa, EUA ou Japão)"
    ]
   },
   "pricing": {
@@ -2988,7 +3097,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Kirby & The Amazing Mirror ROM (GBA, USA) and GBA BIOS"
+    "Kirby & O Amazing Mirror ROM (GBA, USA) e GBA BIOS"
    ]
   },
   "pricing": {
@@ -3127,7 +3236,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "MOTHER 3 ROM (GBA) and the GBA BIOS; Game Boy Advance BIOS (gba_bios.bin)"
+    "MOTHER 3 ROM (GBA) e the GBA BIOS; Game Boy Advance BIOS (gba_bios.bin)"
    ]
   },
   "pricing": {
@@ -3162,7 +3271,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Pokémon Emerald ROM (USA or Europe depending on the version)"
+    "Pokémon Emerald ROM (USA ou Europe depending on the version)"
    ]
   },
   "pricing": {
@@ -3232,7 +3341,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Shrek 2 ROM (GBA, USA and Europe)"
+    "Shrek 2 ROM (GBA, USA e Europe)"
    ]
   },
   "pricing": {
@@ -3372,7 +3481,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Tactics Ogre The Knight of Lodis ROM (GBA, EUA ou Japão); GBA BIOS (opcional) (opcional)"
+    "Tactics Ogre O Knight de Lodis ROM (GBA, EUA ou Japão); GBA BIOS (opcional) (opcional)"
    ]
   },
   "pricing": {
@@ -3441,7 +3550,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The Legend of Zelda: The Minish Cap ROM (GBA)"
+    "O Legend de Zelda: O Minish Cap ROM (GBA)"
    ]
   },
   "pricing": {
@@ -3581,7 +3690,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Pokémon ROMs (.gb, .gbc, .gba or .nds)"
+    "Sua cópia de Pokémon ROMs (.gb, .gbc, .gba ou .nds)"
    ]
   },
   "pricing": {
@@ -3824,7 +3933,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Zelda: Oracle of Ages or Oracle of Seasons ROM (USA or Europe)"
+    "Zelda: Oracle de Ages ou Oracle de Seasons ROM (USA ou Europe)"
    ]
   },
   "pricing": {
@@ -3963,7 +4072,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Hot Wheels: Velocity X data (GameCube, PC or PS2)"
+    "Hot Wheels: Velocity X data (GameCube, PC ou PS2)"
    ]
   },
   "pricing": {
@@ -4100,7 +4209,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Mario Party 6 (GameCube, USA): — disco image or folder"
+    "Mario Party 6 (GameCube, USA): — disco image ou folder"
    ]
   },
   "pricing": {
@@ -4136,7 +4245,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Metal Gear Solid The Twin Snakes Disc 1 (GameCube); Metal Gear Solid The Twin Snakes Disc 2 (GameCube)"
+    "Metal Gear Solid O Twin Snakes Disc 1 (GameCube); Metal Gear Solid O Twin Snakes Disc 2 (GameCube)"
    ]
   },
   "pricing": {
@@ -4205,7 +4314,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Pokémon XD Gale of Darkness — disco image (GameCube, USA, GXXE01)"
+    "Sua cópia de Pokémon XD Gale de Darkness — disco image (GameCube, USA, GXXE01)"
    ]
   },
   "pricing": {
@@ -4308,7 +4417,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Dump of your Star Wars Rogue Squadron II Rogue Leader — disco (GameCube)"
+    "Dump de sua Star Wars Rogue Squadron II Rogue Leader — disco (GameCube)"
    ]
   },
   "pricing": {
@@ -4342,7 +4451,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Super Mario Strikers — disco image (GameCube, US or Europe)"
+    "Sua cópia de Super Mario Strikers — disco image (GameCube, US ou Europe)"
    ]
   },
   "pricing": {
@@ -4411,7 +4520,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The SpongeBob SquarePants Movie — disco — arquivos (Xbox, GameCube, or PS2)"
+    "O SpongeBob SquarePants Movie — disco — arquivos (Xbox, GameCube, ou PS2)"
    ]
   },
   "pricing": {
@@ -4650,7 +4759,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    ".jar and .sp — arquivos of Rockman EXE PoN / LoN (i-appli)"
+    ".jar e .sp — arquivos de Rockman EXE PoN / LoN (i-appli)"
    ]
   },
   "pricing": {
@@ -4684,7 +4793,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sonic Unleashed 1.2.9 .jar file (Java, inglês)"
+    "Sonic Unleashed 1.2.9 .jar arquivo (Java, inglês)"
    ]
   },
   "pricing": {
@@ -4719,7 +4828,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Alex Kidd in Miracle World ROM (Master System, USA, Europe, Rev 1)"
+    "Alex Kidd in Miracle Mundo ROM (Master System, USA, Europe, Rev 1)"
    ]
   },
   "pricing": {
@@ -4755,7 +4864,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Master of Darkness ROM (Master System, Europe/Brazil)"
+    "Master de Darkness ROM (Master System, Europe/Brazil)"
    ]
   },
   "pricing": {
@@ -4790,7 +4899,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Aladdin ROMs (Mega Drive, SNES, and Master System)"
+    "Aladdin ROMs (Mega Drive, SNES, e Master System)"
    ]
   },
   "pricing": {
@@ -4824,7 +4933,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "BattleTech: A Game of Armored Combat (USA) Mega Drive/Genesis ROM"
+    "BattleTech: A Game de Armored Combat (USA) Mega Drive/Genesis ROM"
    ]
   },
   "pricing": {
@@ -4893,7 +5002,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Dyna Brothers and Dyna Brothers 2 Special ROMs (Mega Drive)"
+    "Dyna Brothers e Dyna Brothers 2 Special ROMs (Mega Drive)"
    ]
   },
   "pricing": {
@@ -5063,7 +5172,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sonic 3 & Knuckles ROM (Sonic_Knuckles_wSonic3.bin from Steam)"
+    "Sonic 3 & Knuckles ROM (Sonic_Knuckles_wSonic3.bin de Steam)"
    ]
   },
   "pricing": {
@@ -5480,7 +5589,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Decrypted Monster Hunter 3 Ultimate for 3DS (USA), in .3ds or .cci"
+    "Decrypted Monster Hunter 3 Ultimate para 3DS (USA), in .3ds ou .cci"
    ]
   },
   "pricing": {
@@ -5514,7 +5623,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Folder with your copy of Monster Hunter XX (1.4) or Monster Hunter Generations"
+    "Folder com sua cópia de Monster Hunter XX (1.4) ou Monster Hunter Generations"
    ]
   },
   "pricing": {
@@ -5550,7 +5659,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Persona Q2 (3DS, US) decrypted as .cia or .3ds"
+    "Persona Q2 (3DS, US) decrypted as .cia ou .3ds"
    ]
   },
   "pricing": {
@@ -5586,7 +5695,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Pokémon X copy (3DS)"
+    "Pokémon X cópia (3DS)"
    ]
   },
   "pricing": {
@@ -5621,7 +5730,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Decrypted dump of A Link Between Worlds for 3DS (Europe or USA)"
+    "Decrypted dump de A Link Between Worlds para 3DS (Europe ou USA)"
    ]
   },
   "pricing": {
@@ -5655,7 +5764,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Banjo-Kazooie ROM (USA 1.0 or 1.1, Japan or Europe) as .z64"
+    "Banjo-Kazooie ROM (USA 1.0 ou 1.1, Japan ou Europe) as .z64"
    ]
   },
   "pricing": {
@@ -5692,7 +5801,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Unmodified Castlevania: Legacy of Darkness ROM (N64)"
+    "Unmodified Castlevania: Legacy de Darkness ROM (N64)"
    ]
   },
   "pricing": {
@@ -5761,7 +5870,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Diddy Kong Racing ROM (USA, v1.0 or Rev A)"
+    "Diddy Kong Racing ROM (USA, v1.0 ou Rev A)"
    ]
   },
   "pricing": {
@@ -6038,7 +6147,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "NFL Blitz 2000 ROM (N64, USA, v1.0 or v1.1)"
+    "NFL Blitz 2000 ROM (N64, USA, v1.0 ou v1.1)"
    ]
   },
   "pricing": {
@@ -6628,7 +6737,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de DS and GBA Pokémon ROMs"
+    "Sua cópia de DS e GBA Pokémon ROMs"
    ]
   },
   "pricing": {
@@ -6804,7 +6913,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Metroid Prime Hunters ROM (USA, 1.0 or 1.1)"
+    "Metroid Prime Hunters ROM (USA, 1.0 ou 1.1)"
    ]
   },
   "pricing": {
@@ -6911,7 +7020,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Pokémon Black or White ROM (DS)"
+    "Pokémon Black ou White ROM (DS)"
    ]
   },
   "pricing": {
@@ -7050,7 +7159,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The Legend of Zelda Spirit Tracks ROM (USA 1.0, or Europe experimental)"
+    "O Legend de Zelda Spirit Tracks ROM (USA 1.0, ou Europe experimental)"
    ]
   },
   "pricing": {
@@ -7396,7 +7505,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "MGS2 HD from the SHIELD TV (base.apk + 2 OBBs, version 21.21.1219.GM)"
+    "MGS2 HD de the SHIELD TV (base.apk + 2 OBBs, version 21.21.1219.GM)"
    ]
   },
   "pricing": {
@@ -7430,7 +7539,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Metal Gear Solid Mobile for N-Gage 2.0 (Metal.Gear.Solid.n-gage)"
+    "Metal Gear Solid Mobile para N-Gage 2.0 (Metal.Gear.Solid.n-gage)"
    ]
   },
   "pricing": {
@@ -7500,7 +7609,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Pocket Kingdom: Own the World data (N-Gage card)"
+    "Pocket Kingdom: Own the Mundo data (N-Gage card)"
    ]
   },
   "pricing": {
@@ -7706,7 +7815,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "A2 Racer II (PC) CD or ISO"
+    "A2 Racer II (PC) CD ou ISO"
    ]
   },
   "pricing": {
@@ -7809,7 +7918,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Against the Storm (Steam, GOG or a zip)"
+    "Against the Storm (Steam, GOG ou a zip)"
    ]
   },
   "pricing": {
@@ -7843,7 +7952,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Age of Empires II: The Age of Kings — arquivos (CD)"
+    "Age de Empires II: O Age de Kings — arquivos (CD)"
    ]
   },
   "pricing": {
@@ -7912,7 +8021,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Alabaster Dawn or CrossCode folder (PC)"
+    "Alabaster Dawn ou CrossCode folder (PC)"
    ]
   },
   "pricing": {
@@ -7948,7 +8057,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Folder of your Alone in the Dark: The New Nightmare (PC, GOG or CD)"
+    "Folder de sua Alone in the Dark: O New Nightmare (PC, GOG ou CD)"
    ]
   },
   "pricing": {
@@ -7983,7 +8092,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Folder with your copy of Alone in the Dark (GOG/Steam or CD as an image)"
+    "Folder com sua cópia de Alone in the Dark (GOG/Steam ou CD as an image)"
    ]
   },
   "pricing": {
@@ -8227,7 +8336,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Steam Batman: Arkham Asylum folder (with BmGame)"
+    "Steam Batman: Arkham Asylum folder (com BmGame)"
    ]
   },
   "pricing": {
@@ -8262,7 +8371,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Blood II: The Chosen folder (PC) or free demo"
+    "Blood II: O Chosen folder (PC) ou free demo"
    ]
   },
   "pricing": {
@@ -8298,7 +8407,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Blood: One Unit Whole Blood — arquivos (CD, GOG, or Steam)"
+    "Blood: One Unit Whole Blood — arquivos (CD, GOG, ou Steam)"
    ]
   },
   "pricing": {
@@ -8332,7 +8441,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The bof3x installation made on a PC with your copy of Breath of Fire III"
+    "O bof3x installation made on a PC com sua cópia de Breath de Fire III"
    ]
   },
   "pricing": {
@@ -8438,7 +8547,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Original Caligo Chaser APK and `Com2uS` data folder"
+    "Original Caligo Chaser APK e `Com2uS` data folder"
    ]
   },
   "pricing": {
@@ -8473,7 +8582,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Call of Duty: Black Ops folder (Steam, PC)"
+    "Call de Duty: Black Ops folder (Steam, PC)"
    ]
   },
   "pricing": {
@@ -8507,7 +8616,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Steam version of Call of Duty: Black Ops II (Zombies and Multiplayer)"
+    "Steam version de Call de Duty: Black Ops II (Zombies e Multiplayer)"
    ]
   },
   "pricing": {
@@ -8542,7 +8651,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "PC Call of Duty Black Ops folder (Steam)"
+    "PC Call de Duty Black Ops folder (Steam)"
    ]
   },
   "pricing": {
@@ -8644,7 +8753,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Castle of Illusion, QuackShot and World of Illusion Mega Drive ROMs"
+    "Castle de Illusion, QuackShot e Mundo de Illusion Mega Drive ROMs"
    ]
   },
   "pricing": {
@@ -8786,7 +8895,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Folder of your Chris Sawyer's Locomotion (PC) with Data, ObjData, and Scenarios"
+    "Folder de sua Chris Sawyer's Locomotion (PC) com Data, ObjData, e Scenarios"
    ]
   },
   "pricing": {
@@ -8857,7 +8966,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Command & Conquer Red Alert 3 PC folder (1.12 or Steam 1.13)"
+    "Command & Conquer Red Alert 3 PC folder (1.12 ou Steam 1.13)"
    ]
   },
   "pricing": {
@@ -8891,7 +9000,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "C&C Gold ISOs: GDI and Nod — discos"
+    "C&C Gold ISOs: GDI e Nod — discos"
    ]
   },
   "pricing": {
@@ -8925,7 +9034,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Red Alert 2 with Yuri's Revenge .mix and .csf — arquivos (PC)"
+    "Sua cópia de Red Alert 2 com Yuri's Revenge .mix e .csf — arquivos (PC)"
    ]
   },
   "pricing": {
@@ -9031,7 +9140,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "CrossCode (Steam): your Steam account with the game"
+    "CrossCode (Steam): sua Steam account com the game"
    ]
   },
   "pricing": {
@@ -9067,7 +9176,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Cry of Fear (free on Steam), downloaded from the app"
+    "Cry de Fear (free on Steam), downloaded de the app"
    ]
   },
   "pricing": {
@@ -9103,7 +9212,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Cyberpunk 2077 for macOS (your copy)"
+    "Cyberpunk 2077 para macOS (sua cópia)"
    ]
   },
   "pricing": {
@@ -9137,7 +9246,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Full Dark Reign 2 PC installation (folder or .zip)"
+    "Full Dark Reign 2 PC installation (folder ou .zip)"
    ]
   },
   "pricing": {
@@ -9174,7 +9283,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Darkest Dungeon Linux installer (GOG) or a zip of the Steam copy"
+    "Darkest Dungeon Linux installer (GOG) ou a zip de the Steam cópia"
    ]
   },
   "pricing": {
@@ -9278,7 +9387,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Demons with Shotguns game folder (Steam, PC)"
+    "Demons com Shotguns game folder (Steam, PC)"
    ]
   },
   "pricing": {
@@ -9314,7 +9423,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "PC Deus Ex Game of the Year Edition (Steam or GOG, 1112fm)"
+    "PC Deus Ex Game de the Year Edition (Steam ou GOG, 1112fm)"
    ]
   },
   "pricing": {
@@ -9350,7 +9459,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Devil May Cry 3: Special Edition PC folder with dmc3se.exe"
+    "Devil May Cry 3: Special Edition PC folder com dmc3se.exe"
    ]
   },
   "pricing": {
@@ -9385,7 +9494,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Diablo II and Lord of Destruction: your two CD keys (or an installation)"
+    "Diablo II e Lord de Destruction: sua two CD keys (ou an installation)"
    ]
   },
   "pricing": {
@@ -9421,7 +9530,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Diablo II: Resurrected import package from Switch (made on a PC)"
+    "Diablo II: Resurrected import package de Switch (made on a PC)"
    ]
   },
   "pricing": {
@@ -9493,7 +9602,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Installation folder of your Dishonored (PC, DX9)"
+    "Installation folder de sua Dishonored (PC, DX9)"
    ]
   },
   "pricing": {
@@ -9599,7 +9708,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Drunken Goddess Reflux for Windows (Steam, v1.0.1 or 1.0.2): folder or ZIP"
+    "Drunken Goddess Reflux para Windows (Steam, v1.0.1 ou 1.0.2): folder ou ZIP"
    ]
   },
   "pricing": {
@@ -9633,7 +9742,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "DUKE3D.GRP from Duke Nukem 3D"
+    "DUKE3D.GRP de Duke Nukem 3D"
    ]
   },
   "pricing": {
@@ -9667,7 +9776,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Dune 2000 data (your copy)"
+    "Dune 2000 data (sua cópia)"
    ]
   },
   "pricing": {
@@ -9702,7 +9811,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Dungeon Keeper — arquivos (GOG, EA app or — disco)"
+    "Dungeon Keeper — arquivos (GOG, EA app ou — disco)"
    ]
   },
   "pricing": {
@@ -9736,7 +9845,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "ZIP of your installed Cricket 07 folder (PC)"
+    "ZIP de sua installed Cricket 07 folder (PC)"
    ]
   },
   "pricing": {
@@ -9910,7 +10019,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Etherlords or Etherlords II (PC, GOG): installer or .elpack package"
+    "Etherlords ou Etherlords II (PC, GOG): installer ou .elpack package"
    ]
   },
   "pricing": {
@@ -9945,7 +10054,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Evil Islands (PC, GOG): installer or disk images"
+    "Evil Islands (PC, GOG): installer ou disk images"
    ]
   },
   "pricing": {
@@ -9981,7 +10090,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Factorio for Linux ARM64 (.tar.xz from factorio.com)"
+    "Factorio para Linux ARM64 (.tar.xz de factorio.com)"
    ]
   },
   "pricing": {
@@ -10017,7 +10126,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Folder with your Fallout: New Vegas install (PC)"
+    "Folder com sua Fallout: New Vegas install (PC)"
    ]
   },
   "pricing": {
@@ -10051,7 +10160,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "PC Far Cry 2 folder (Fortune's Edition 1.03) with bin and Data_Win32"
+    "PC Far Cry 2 folder (Fortune's Edition 1.03) com bin e Data_Win32"
    ]
   },
   "pricing": {
@@ -10087,7 +10196,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "ftl.dat file from your PC version of FTL Faster Than Light"
+    "ftl.dat arquivo de sua PC version de FTL Faster Than Light"
    ]
   },
   "pricing": {
@@ -10121,7 +10230,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Fate/stay night REMASTERED Steam data and your fsnr.keys"
+    "Sua cópia de Fate/stay night REMASTERED Steam data e sua fsnr.keys"
    ]
   },
   "pricing": {
@@ -10262,7 +10371,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Fight'N Rage — arquivos (PC, GOG or Steam)"
+    "Fight'N Rage — arquivos (PC, GOG ou Steam)"
    ]
   },
   "pricing": {
@@ -10296,7 +10405,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Final Fantasy III (3D Remake, Steam or GOG): game folder"
+    "Final Fantasy III (3D Remake, Steam ou GOG): game folder"
    ]
   },
   "pricing": {
@@ -10438,7 +10547,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Five Nights at Freddy's 3 from Steam (build 1892839)"
+    "Five Nights at Freddy's 3 de Steam (build 1892839)"
    ]
   },
   "pricing": {
@@ -10472,7 +10581,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "FlatOut 2 from GOG or Zoom Platform (v2.1.0.9)"
+    "FlatOut 2 de GOG ou Zoom Platform (v2.1.0.9)"
    ]
   },
   "pricing": {
@@ -10506,7 +10615,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Fun Tracks, Ignition or Bleifuss Fun (PC, CD)"
+    "Fun Tracks, Ignition ou Bleifuss Fun (PC, CD)"
    ]
   },
   "pricing": {
@@ -10610,7 +10719,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Garry's Mod garrysmod, sourceengine and platform folders (Steam, about 7 GB)"
+    "Garry's Mod garrysmod, sourceengine e platform folders (Steam, about 7 GB)"
    ]
   },
   "pricing": {
@@ -10644,7 +10753,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Gates of Skeldal data (CD/DOS, Windows, Steam, or GOG)"
+    "Gates de Skeldal data (CD/DOS, Windows, Steam, ou GOG)"
    ]
   },
   "pricing": {
@@ -10717,7 +10826,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "God of Thunder GOTRES.DAT"
+    "God de Thunder GOTRES.DAT"
    ]
   },
   "pricing": {
@@ -10751,7 +10860,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Gothic II: Night of the Raven installation (PC)"
+    "Gothic II: Night de the Raven installation (PC)"
    ]
   },
   "pricing": {
@@ -10787,7 +10896,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Grand Theft Auto Windows installer (Rockstar Classics, GTAINSTALLER.exe or .zip)"
+    "Grand Theft Auto Windows installer (Rockstar Classics, GTAINSTALLER.exe ou .zip)"
    ]
   },
   "pricing": {
@@ -10927,7 +11036,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Installation folder of your Grim Dawn (PC, Steam or GOG, v1.3)"
+    "Installation folder de sua Grim Dawn (PC, Steam ou GOG, v1.3)"
    ]
   },
   "pricing": {
@@ -10962,7 +11071,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Free installer of GTA 2 (Rockstar, 2004) or its installed folder"
+    "Free installer de GTA 2 (Rockstar, 2004) ou its installed folder"
    ]
   },
   "pricing": {
@@ -10998,7 +11107,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Files of your copy of Happy Wheels (mobile)"
+    "Files de sua cópia de Happy Wheels (mobile)"
    ]
   },
   "pricing": {
@@ -11033,7 +11142,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Hard Reset Redux (PC, Steam 1.1.3.0): hr.Win32.exe and .bin — arquivos"
+    "Hard Reset Redux (PC, Steam 1.1.3.0): hr.Win32.exe e .bin — arquivos"
    ]
   },
   "pricing": {
@@ -11068,7 +11177,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Heroes of Might and Magic IV (GOG)"
+    "Heroes de Might e Magic IV (GOG)"
    ]
   },
   "pricing": {
@@ -11103,7 +11212,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Hollow Knight folder from GOG or Steam (v1.5.12620)"
+    "Hollow Knight folder de GOG ou Steam (v1.5.12620)"
    ]
   },
   "pricing": {
@@ -11138,7 +11247,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Homeworld — arquivos (original CD or Homeworld Classic)"
+    "Sua cópia de Homeworld — arquivos (original CD ou Homeworld Classic)"
    ]
   },
   "pricing": {
@@ -11245,7 +11354,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Data and characters folders of Icy Tower 1.5 (PC)"
+    "Data e characters folders de Icy Tower 1.5 (PC)"
    ]
   },
   "pricing": {
@@ -11420,7 +11529,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "`intravenous.exe` from Intravenous (Steam) or a zip"
+    "`intravenous.exe` de Intravenous (Steam) ou a zip"
    ]
   },
   "pricing": {
@@ -11837,7 +11946,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "LEGO Batman: The Videogame PC folder (2008)"
+    "LEGO Batman: O Videogame PC folder (2008)"
    ]
   },
   "pricing": {
@@ -11940,7 +12049,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "LEGOLAND CD (PC) or its .iso / .bin image"
+    "LEGOLAND CD (PC) ou its .iso / .bin image"
    ]
   },
   "pricing": {
@@ -11976,7 +12085,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Little Big Adventure 2 — arquivos (GOG, Steam or CD)"
+    "Little Big Adventure 2 — arquivos (GOG, Steam ou CD)"
    ]
   },
   "pricing": {
@@ -12011,7 +12120,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Little Fighter 2 v2.0a (installer, folder or ZIP)"
+    "Little Fighter 2 v2.0a (installer, folder ou ZIP)"
    ]
   },
   "pricing": {
@@ -12081,7 +12190,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Machine Party game file (Steam)"
+    "Machine Party game arquivo (Steam)"
    ]
   },
   "pricing": {
@@ -12184,7 +12293,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Manx TT Super Bike (PC): MANXTT.EXE and game data"
+    "Manx TT Super Bike (PC): MANXTT.EXE e game data"
    ]
   },
   "pricing": {
@@ -12253,7 +12362,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Folder of your PC Marvel's Spider-Man Remastered"
+    "Folder de sua PC Marvel's Spider-Man Remastered"
    ]
   },
   "pricing": {
@@ -12288,7 +12397,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "MDK installation (GOG, Steam or CD) with MDKD3D.EXE"
+    "MDK installation (GOG, Steam ou CD) com MDKD3D.EXE"
    ]
   },
   "pricing": {
@@ -12356,7 +12465,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "PC Medal of Honor Allied Assault (GOG installer, folder or .zip)"
+    "PC Medal de Honor Allied Assault (GOG installer, folder ou .zip)"
    ]
   },
   "pricing": {
@@ -12426,7 +12535,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "ZIP with the Megabonk_Data folder from your Steam Megabonk"
+    "ZIP com the Megabonk_Data folder de sua Steam Megabonk"
    ]
   },
   "pricing": {
@@ -12461,7 +12570,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Mega Man Legends PC folder (with MEGAMAN.EXE)"
+    "Mega Man Legends PC folder (com MEGAMAN.EXE)"
    ]
   },
   "pricing": {
@@ -12565,7 +12674,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Might and Magic VII — arquivos (GOG or CD)"
+    "Might e Magic VII — arquivos (GOG ou CD)"
    ]
   },
   "pricing": {
@@ -12600,7 +12709,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Encarta Disc (2006 or 95 to 98)"
+    "Encarta Disc (2006 ou 95 to 98)"
    ]
   },
   "pricing": {
@@ -12635,7 +12744,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Microsoft account with Minecraft: Java Edition"
+    "Microsoft account com Minecraft: Java Edition"
    ]
   },
   "pricing": {
@@ -12740,7 +12849,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Steam MOUSE P.I. For Hire (download in-app or copied folder)"
+    "Steam MOUSE P.I. For Hire (download in-app ou copied folder)"
    ]
   },
   "pricing": {
@@ -12845,7 +12954,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "ZIP with your Big Fish game — arquivos (PC)"
+    "ZIP com sua Big Fish game — arquivos (PC)"
    ]
   },
   "pricing": {
@@ -12914,7 +13023,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Need for Speed III: Hot Pursuit (PC): FEDATA and GAMEDATA folders or CD image"
+    "Need para Speed III: Hot Pursuit (PC): FEDATA e GAMEDATA folders ou CD image"
    ]
   },
   "pricing": {
@@ -12948,7 +13057,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Arquivos da sua cópia de copy of NFS Most Wanted (depends on port version)"
+    "Arquivos da sua cópia de cópia de NFS Most Wanted (depends on port version)"
    ]
   },
   "pricing": {
@@ -13019,7 +13128,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Not a Hero for Linux (Steam) in `/sdcard/NotAHero/`"
+    "Not a Hero para Linux (Steam) in `/sdcard/NotAHero/`"
    ]
   },
   "pricing": {
@@ -13090,7 +13199,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "OMSI 2 folder (Steam or retail)"
+    "OMSI 2 folder (Steam ou retail)"
    ]
   },
   "pricing": {
@@ -13159,7 +13268,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Ori and the Blind Forest: Definitive Edition folder (PC, Steam)"
+    "Ori e the Blind Forest: Definitive Edition folder (PC, Steam)"
    ]
   },
   "pricing": {
@@ -13194,7 +13303,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Linux version — arquivos of Outlast"
+    "Linux version — arquivos de Outlast"
    ]
   },
   "pricing": {
@@ -13264,7 +13373,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Oxygen Not Included (Steam, GOG, or a zip)"
+    "Oxygen Not Included (Steam, GOG, ou a zip)"
    ]
   },
   "pricing": {
@@ -13298,7 +13407,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    ".swf file for each Papa Louie game"
+    ".swf arquivo para each Papa Louie game"
    ]
   },
   "pricing": {
@@ -13435,7 +13544,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Plants vs. Zombies GOTY main.pak and properties folder"
+    "Plants vs. Zombies GOTY main.pak e properties folder"
    ]
   },
   "pricing": {
@@ -13609,7 +13718,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Pokémon Reloaded game (.zip from F3R's blog)"
+    "Pokémon Reloaded game (.zip de F3R's blog)"
    ]
   },
   "pricing": {
@@ -13679,7 +13788,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Post Void from Steam (data.win, version 1.4C)"
+    "Post Void de Steam (data.win, version 1.4C)"
    ]
   },
   "pricing": {
@@ -13750,7 +13859,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Prehistorik 2 .SQZ and .TRK — arquivos (DOS)"
+    "Prehistorik 2 .SQZ e .TRK — arquivos (DOS)"
    ]
   },
   "pricing": {
@@ -13786,7 +13895,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Prince of Persia: The Sands of Time folder (PC)"
+    "Prince de Persia: O Sands de Time folder (PC)"
    ]
   },
   "pricing": {
@@ -13821,7 +13930,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Prince of Persia: The Two Thrones folder (PC)"
+    "Prince de Persia: O Two Thrones folder (PC)"
    ]
   },
   "pricing": {
@@ -13856,7 +13965,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de PC Prince of Persia (The Sands of Time, Warrior Within or The Two Thrones)"
+    "Sua cópia de PC Prince de Persia (O Sands de Time, Warrior Within ou O Two Thrones)"
    ]
   },
   "pricing": {
@@ -13890,7 +13999,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Prince of Persia: Warrior Within folder (PC, GOG)"
+    "Prince de Persia: Warrior Within folder (PC, GOG)"
    ]
   },
   "pricing": {
@@ -13960,7 +14069,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Prison Architect from GOG (DRM-free Linux version)"
+    "Prison Architect de GOG (DRM-free Linux version)"
    ]
   },
   "pricing": {
@@ -14030,7 +14139,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Project Zomboid for Linux (Build 41 or 42)"
+    "Project Zomboid para Linux (Build 41 ou 42)"
    ]
   },
   "pricing": {
@@ -14135,7 +14244,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Quake 4 game — arquivos (Steam or GOG)"
+    "Quake 4 game — arquivos (Steam ou GOG)"
    ]
   },
   "pricing": {
@@ -14206,7 +14315,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Race Driver: GRID (PC): your installation"
+    "Race Driver: GRID (PC): sua installation"
    ]
   },
   "pricing": {
@@ -14242,7 +14351,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Ragnarok Battle Offline Expansion 3 (PC) game folder with RBO_Ex3.exe and DATA"
+    "Ragnarok Battle Offline Expansion 3 (PC) game folder com RBO_Ex3.exe e DATA"
    ]
   },
   "pricing": {
@@ -14277,7 +14386,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Ragnarok Online client (kRO 2025-07-16) with official_data.grf"
+    "Ragnarok Online client (kRO 2025-07-16) com official_data.grf"
    ]
   },
   "pricing": {
@@ -14313,7 +14422,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Rain World `StreamingAssets` folder (Steam)"
+    "Rain Mundo `StreamingAssets` folder (Steam)"
    ]
   },
   "pricing": {
@@ -14347,7 +14456,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Raptor: Call of the Shadows GLB — arquivos (shareware or full 1.2+)"
+    "Raptor: Call de the Shadows GLB — arquivos (shareware ou full 1.2+)"
    ]
   },
   "pricing": {
@@ -14416,7 +14525,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de PC Rayman Origins folder (Rayman Origins.exe and GameData)"
+    "Sua cópia de PC Rayman Origins folder (Rayman Origins.exe e GameData)"
    ]
   },
   "pricing": {
@@ -14451,7 +14560,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Resident Evil (1996) folder from GOG, US version"
+    "Resident Evil (1996) folder de GOG, US version"
    ]
   },
   "pricing": {
@@ -14594,7 +14703,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "RimWorld for Linux (Steam or GOG) and your DLC"
+    "RimWorld para Linux (Steam ou GOG) e sua DLC"
    ]
   },
   "pricing": {
@@ -14630,7 +14739,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Rise of the Tomb Raider (PC, Steam) installation folder"
+    "Sua cópia de Rise de the Tomb Raider (PC, Steam) installation folder"
    ]
   },
   "pricing": {
@@ -14733,7 +14842,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Installation folder of your Rune Factory 3 Special (PC, Steam)"
+    "Installation folder de sua Rune Factory 3 Special (PC, Steam)"
    ]
   },
   "pricing": {
@@ -14768,7 +14877,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Installation folder of your Rune Factory 4 Special (PC, Steam)"
+    "Installation folder de sua Rune Factory 4 Special (PC, Steam)"
    ]
   },
   "pricing": {
@@ -14804,7 +14913,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "S.T.A.L.K.E.R.: Shadow of Chernobyl installation"
+    "S.T.A.L.K.E.R.: Shadow de Chernobyl installation"
    ]
   },
   "pricing": {
@@ -14838,7 +14947,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de School Tycoon — disco (or its .iso/.bin+.cue image, an installation or a .zip)"
+    "Sua cópia de School Tycoon — disco (ou its .iso/.bin+.cue image, an installation ou a .zip)"
    ]
   },
   "pricing": {
@@ -14906,7 +15015,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sea Dogs: To Each His Own 1.7.3 or Caribbean Legend 2.0 (PC)"
+    "Sea Dogs: To Each His Own 1.7.3 ou Caribbean Legend 2.0 (PC)"
    ]
   },
   "pricing": {
@@ -14975,7 +15084,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    ".gro — arquivos and Levels folder from Serious Sam Classic The First Encounter (PC, Steam)"
+    ".gro — arquivos e Levels folder de Serious Sam Classic O First Encounter (PC, Steam)"
    ]
   },
   "pricing": {
@@ -15009,7 +15118,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    ".gro — arquivos from your Serious Sam: The Second Encounter (PC)"
+    ".gro — arquivos de sua Serious Sam: O Second Encounter (PC)"
    ]
   },
   "pricing": {
@@ -15185,7 +15294,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Silent Hunter 1.31 (Commander's Edition): installed game, CD — arquivos, or .iso"
+    "Silent Hunter 1.31 (Commander's Edition): installed game, CD — arquivos, ou .iso"
    ]
   },
   "pricing": {
@@ -15253,7 +15362,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "SimEarth folder for Windows 3.x (with WGAIA.EXE), or a ZIP of it"
+    "SimEarth folder para Windows 3.x (com WGAIA.EXE), ou a ZIP de it"
    ]
   },
   "pricing": {
@@ -15322,7 +15431,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Skipper & Skeeto in Pretpark CD (PC) or its image"
+    "Skipper & Skeeto in Pretpark CD (PC) ou its image"
    ]
   },
   "pricing": {
@@ -15359,7 +15468,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "desktop-1.0.jar from your Slay the Spire (PC)"
+    "desktop-1.0.jar de sua Slay the Spire (PC)"
    ]
   },
   "pricing": {
@@ -15394,7 +15503,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Slay the Spire 2 from Steam"
+    "Slay the Spire 2 de Steam"
    ]
   },
   "pricing": {
@@ -15428,7 +15537,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "SmashSet v2.3 (PC): SmashSet.zip or smash23.zip"
+    "SmashSet v2.3 (PC): SmashSet.zip ou smash23.zip"
    ]
   },
   "pricing": {
@@ -15463,7 +15572,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Songs of Syx (Steam or a zip)"
+    "Songs de Syx (Steam ou a zip)"
    ]
   },
   "pricing": {
@@ -15498,7 +15607,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sonic Adventure 2 for PC (2012)"
+    "Sonic Adventure 2 para PC (2012)"
    ]
   },
   "pricing": {
@@ -15636,7 +15745,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "`Data.bin` from the Sonic Nexus demo (2008)"
+    "`Data.bin` de the Sonic Nexus demo (2008)"
    ]
   },
   "pricing": {
@@ -15671,7 +15780,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sonic R folder for PC"
+    "Sonic R folder para PC"
    ]
   },
   "pricing": {
@@ -15847,7 +15956,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Spider-Man 2 (2004, PC, your copy)"
+    "Spider-Man 2 (2004, PC, sua cópia)"
    ]
   },
   "pricing": {
@@ -15881,7 +15990,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "SpongeBob: Employee of the Month CD ISO (PC)"
+    "SpongeBob: Employee de the Month CD ISO (PC)"
    ]
   },
   "pricing": {
@@ -15915,7 +16024,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Spore Data, DataEP1, SporebinEP1 and bp1content folders (GOG, 3.1.0.22)"
+    "Sua cópia de Spore Data, DataEP1, SporebinEP1 e bp1content folders (GOG, 3.1.0.22)"
    ]
   },
   "pricing": {
@@ -15984,7 +16093,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Elite Force II .pk3 — arquivos and game DLL (PC)"
+    "Elite Force II .pk3 — arquivos e game DLL (PC)"
    ]
   },
   "pricing": {
@@ -16052,7 +16161,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Elite Force pak0.pk3 to pak3.pk3 and its efgamex86.dll"
+    "Elite Force pak0.pk3 to pak3.pk3 e its efgamex86.dll"
    ]
   },
   "pricing": {
@@ -16086,7 +16195,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    ".bfepack file created from your Star Wars: Battlefront or Battlefront II (PC, Steam or GOG)"
+    ".bfepack arquivo created de sua Star Wars: Battlefront ou Battlefront II (PC, Steam ou GOG)"
    ]
   },
   "pricing": {
@@ -16120,7 +16229,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The folder of your Star Wars: Empire at War - Gold Pack"
+    "O folder de sua Star Wars: Empire at War - Gold Pack"
    ]
   },
   "pricing": {
@@ -16154,7 +16263,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Star Wars Jedi Knight: Dark Forces II — arquivos (GOG, Steam or CD)"
+    "Star Wars Jedi Knight: Dark Forces II — arquivos (GOG, Steam ou CD)"
    ]
   },
   "pricing": {
@@ -16191,7 +16300,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Starbound packed.pak (from your PC installation)"
+    "Starbound packed.pak (de sua PC installation)"
    ]
   },
   "pricing": {
@@ -16225,7 +16334,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "StarCraft and Brood War — arquivos (classic or Remastered)"
+    "StarCraft e Brood War — arquivos (classic ou Remastered)"
    ]
   },
   "pricing": {
@@ -16260,7 +16369,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Installation folder of your STORY OF SEASONS: A Wonderful Life (PC, Steam)"
+    "Installation folder de sua STORY OF SEASONS: A Wonderful Life (PC, Steam)"
    ]
   },
   "pricing": {
@@ -16294,7 +16403,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Streets of Rage Remake v5.2 folder (PC)"
+    "Streets de Rage Remake v5.2 folder (PC)"
    ]
   },
   "pricing": {
@@ -16329,7 +16438,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Stronghold HD or Stronghold Crusader HD / Extreme HD (GOG)"
+    "Stronghold HD ou Stronghold Crusader HD / Extreme HD (GOG)"
    ]
   },
   "pricing": {
@@ -16506,7 +16615,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "System Shock res folder (with data and sound)"
+    "System Shock res folder (com data e sound)"
    ]
   },
   "pricing": {
@@ -16581,7 +16690,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de copy of Terraria (Steam, GOG, or Android Terraria PE)"
+    "Sua cópia de cópia de Terraria (Steam, GOG, ou Android Terraria PE)"
    ]
   },
   "pricing": {
@@ -16653,7 +16762,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Isaac.exe from your Steam copy of The Binding of Isaac"
+    "Isaac.exe de sua Steam cópia de O Binding de Isaac"
    ]
   },
   "pricing": {
@@ -16721,7 +16830,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The Settlers data (DOS SPAE.PA or Amiga — arquivos)"
+    "O Settlers data (DOS SPAE.PA ou Amiga — arquivos)"
    ]
   },
   "pricing": {
@@ -16756,7 +16865,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The Settlers III GFX, SND and MAP folders (or its demo)"
+    "O Settlers III GFX, SND e MAP folders (ou its demo)"
    ]
   },
   "pricing": {
@@ -16790,7 +16899,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "GOG offline installer or folder of your The Settlers IV Gold"
+    "GOG offline installer ou folder de sua O Settlers IV Gold"
    ]
   },
   "pricing": {
@@ -16826,7 +16935,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The Simpsons: Hit & Run PC — arquivos (original CD version)"
+    "O Simpsons: Hit & Run PC — arquivos (original CD version)"
    ]
   },
   "pricing": {
@@ -16860,7 +16969,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de The Sims: Legacy Collection (PC, Steam) installation folder"
+    "Sua cópia de O Sims: Legacy Collection (PC, Steam) installation folder"
    ]
   },
   "pricing": {
@@ -16895,7 +17004,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The Typing of the Dead — arquivos (PC)"
+    "O Typing de the Dead — arquivos (PC)"
    ]
   },
   "pricing": {
@@ -16967,7 +17076,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Folder or ZIP of your PC install of The Void or Tension"
+    "Folder ou ZIP de sua PC install de O Void ou Tension"
    ]
   },
   "pricing": {
@@ -17001,7 +17110,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Arquivos da sua cópia de installation of The X-Files Game (PC)"
+    "Arquivos da sua cópia de installation de O X-Files Game (PC)"
    ]
   },
   "pricing": {
@@ -17070,7 +17179,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Thief / Thief II data (PC, your copy)"
+    "Thief / Thief II data (PC, sua cópia)"
    ]
   },
   "pricing": {
@@ -17105,7 +17214,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Time Gate: Knight's Chase — arquivos (GOG or original CD)"
+    "Time Gate: Knight's Chase — arquivos (GOG ou original CD)"
    ]
   },
   "pricing": {
@@ -17142,7 +17251,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Titanic: Adventure Out of Time (both ISOs or GOG/Steam)"
+    "Titanic: Adventure Out de Time (both ISOs ou GOG/Steam)"
    ]
   },
   "pricing": {
@@ -17212,7 +17321,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "th08.dat and thbgm.dat from your Touhou 8"
+    "th08.dat e thbgm.dat de sua Touhou 8"
    ]
   },
   "pricing": {
@@ -17318,7 +17427,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Folder with your copy of Transformers: The Game (PC)"
+    "Folder com sua cópia de Transformers: O Game (PC)"
    ]
   },
   "pricing": {
@@ -17352,7 +17461,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Ultima Online classic client — arquivos for your shard"
+    "Ultima Online classic client — arquivos para sua shard"
    ]
   },
   "pricing": {
@@ -17527,7 +17636,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Undertale PC — arquivos (data.win and mus_*.ogg)"
+    "Sua cópia de Undertale PC — arquivos (data.win e mus_*.ogg)"
    ]
   },
   "pricing": {
@@ -17665,7 +17774,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The data folder of your Urban Assault"
+    "O data folder de sua Urban Assault"
    ]
   },
   "pricing": {
@@ -17699,7 +17808,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Vakantie Racer ISO or CD contents"
+    "Vakantie Racer ISO ou CD contents"
    ]
   },
   "pricing": {
@@ -17735,7 +17844,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Valheim for Linux (from Steam in the app or as .zip)"
+    "Valheim para Linux (de Steam in the app ou as .zip)"
    ]
   },
   "pricing": {
@@ -17770,7 +17879,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The game data (data.win); Audio group 1 (audiogroup1.dat); Audio group 2 (audiogroup2.dat); Game table (voidstranger_data.csv); Options file (options.ini)"
+    "O game data (data.win); Audio group 1 (audiogroup1.dat); Audio group 2 (audiogroup2.dat); Game table (voidstranger_data.csv); Options arquivo (options.ini)"
    ]
   },
   "pricing": {
@@ -17872,7 +17981,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "W3 folder (1.31 or later, Reforged included)"
+    "W3 folder (1.31 ou later, Reforged included)"
    ]
   },
   "pricing": {
@@ -17906,7 +18015,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Warcraft II: Remastered folder (with Data)"
+    "Warcraft II: Remastered folder (com Data)"
    ]
   },
   "pricing": {
@@ -17941,7 +18050,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "`data.bin` from Warning Forever 1.08"
+    "`data.bin` de Warning Forever 1.08"
    ]
   },
   "pricing": {
@@ -18013,7 +18122,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Wildermyth (Steam, GOG or Epic)"
+    "Wildermyth (Steam, GOG ou Epic)"
    ]
   },
   "pricing": {
@@ -18081,7 +18190,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Wolfenstein 3D or Spear of Destiny data — arquivos"
+    "Wolfenstein 3D ou Spear de Destiny data — arquivos"
    ]
   },
   "pricing": {
@@ -18150,7 +18259,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Woody Woodpecker: Escape from Buzz Buzzard Park CD — arquivos (PC)"
+    "Woody Woodpecker: Escape de Buzz Buzzard Park CD — arquivos (PC)"
    ]
   },
   "pricing": {
@@ -18185,7 +18294,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Battle.net account with WoW Forever (the game installs from the app)"
+    "Battle.net account com WoW Forever (the game installs de the app)"
    ]
   },
   "pricing": {
@@ -18255,7 +18364,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "XIII (PC, Steam or GOG)"
+    "XIII (PC, Steam ou GOG)"
    ]
   },
   "pricing": {
@@ -18290,7 +18399,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The .pck pack created on a PC from your Power of Chaos games"
+    "O .pck pack created on a PC de sua Power de Chaos games"
    ]
   },
   "pricing": {
@@ -18393,7 +18502,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The game data (data.win); Options file (options.ini)"
+    "O game data (data.win); Options arquivo (options.ini)"
    ]
   },
   "pricing": {
@@ -18427,7 +18536,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Zeus: Master of Olympus with Poseidon PC installation folder (e.g. GOG)"
+    "Zeus: Master de Olympus com Poseidon PC installation folder (e.g. GOG)"
    ]
   },
   "pricing": {
@@ -18532,7 +18641,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "God of War Collection PKG (PS Vita, US, PCSA00126); work.bin license from your PS Vita account"
+    "God de War Collection PKG (PS Vita, US, PCSA00126); work.bin license de sua PS Vita account"
    ]
   },
   "pricing": {
@@ -18566,7 +18675,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "PS Vita dump of J-Stars Victory VS+ (PCSE00595) with update 1.02"
+    "PS Vita dump de J-Stars Victory VS+ (PCSE00595) com update 1.02"
    ]
   },
   "pricing": {
@@ -18601,7 +18710,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Phantasy Star Nova (PS Vita, PCSG00351) with update 1.05"
+    "Sua cópia de Phantasy Star Nova (PS Vita, PCSG00351) com update 1.05"
    ]
   },
   "pricing": {
@@ -18635,7 +18744,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Shinobido 2: Revenge of Zen — arquivos (PS Vita)"
+    "Shinobido 2: Revenge de Zen — arquivos (PS Vita)"
    ]
   },
   "pricing": {
@@ -18671,7 +18780,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "PS Vita dump of Soul Sacrifice Delta with update 1.30"
+    "PS Vita dump de Soul Sacrifice Delta com update 1.30"
    ]
   },
   "pricing": {
@@ -18706,7 +18815,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Street Fighter X Tekken PKG (PS Vita, PCSE00005) and its work.bin"
+    "Street Fighter X Tekken PKG (PS Vita, PCSE00005) e its work.bin"
    ]
   },
   "pricing": {
@@ -18776,7 +18885,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Castlevania: The Dracula X Chronicles (PSP): UMD or PSN image"
+    "Castlevania: O Dracula X Chronicles (PSP): UMD ou PSN image"
    ]
   },
   "pricing": {
@@ -18811,7 +18920,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Digimon World Re:Digitize (PSP, Japan, NPJH-50588) ISO"
+    "Digimon Mundo Re:Digitize (PSP, Japan, NPJH-50588) ISO"
    ]
   },
   "pricing": {
@@ -18847,7 +18956,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Dissidia 012 Duodecim ISO (PSP, USA ULUS10566 or Europe ULES01505)"
+    "Dissidia 012 Duodecim ISO (PSP, USA ULUS10566 ou Europe ULES01505)"
    ]
   },
   "pricing": {
@@ -18913,7 +19022,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "DJMAX Portable Clazziquai Edition or Black Square ISO (PSP, Korea)"
+    "DJMAX Portable Clazziquai Edition ou Black Square ISO (PSP, Korea)"
    ]
   },
   "pricing": {
@@ -18981,7 +19090,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "God of War: Chains of Olympus (PSP, Europe, UCES-00842 1.00) as .iso"
+    "God de War: Chains de Olympus (PSP, Europe, UCES-00842 1.00) as .iso"
    ]
   },
   "pricing": {
@@ -19015,7 +19124,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "God of War: Ghost of Sparta (PSP, Europe, UCES-01401) as .iso"
+    "God de War: Ghost de Sparta (PSP, Europe, UCES-01401) as .iso"
    ]
   },
   "pricing": {
@@ -19085,7 +19194,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "GTA: Vice City Stories (PSP, USA, ULUS10160) prepared with setup_vcs.ps1"
+    "GTA: Vice City Stories (PSP, USA, ULUS10160) prepared com setup_vcs.ps1"
    ]
   },
   "pricing": {
@@ -19120,7 +19229,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Holy Invasion of Privacy, Badman! ISO (PSP, USA, ULUS10456 v1.01)"
+    "Holy Invasion de Privacy, Badman! ISO (PSP, USA, ULUS10456 v1.01)"
    ]
   },
   "pricing": {
@@ -19224,7 +19333,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "ISO of your UMD of Metal Gear Solid: Portable Ops (ULUS-10202, ULES-00645 or ULJM-05193)"
+    "ISO de sua UMD de Metal Gear Solid: Portable Ops (ULUS-10202, ULES-00645 ou ULJM-05193)"
    ]
   },
   "pricing": {
@@ -19260,7 +19369,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "ISO of your UMD of Metal Gear Solid: Portable Ops+ (ULUS-10290, ULES-01003 or ULJM-05261)"
+    "ISO de sua UMD de Metal Gear Solid: Portable Ops+ (ULUS-10290, ULES-01003 ou ULJM-05261)"
    ]
   },
   "pricing": {
@@ -19294,7 +19403,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Monster Hunter Freedom Unite (PSP) as .iso: Europe, USA or FUComplete"
+    "Monster Hunter Freedom Unite (PSP) as .iso: Europe, USA ou FUComplete"
    ]
   },
   "pricing": {
@@ -19430,7 +19539,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Files of your copy of Phantasy Star Portable 2 Infinity (PSP)"
+    "Files de sua cópia de Phantasy Star Portable 2 Infinity (PSP)"
    ]
   },
   "pricing": {
@@ -19536,7 +19645,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The 3rd Birthday ISO (PSP, US ULUS10567)"
+    "O 3rd Birthday ISO (PSP, US ULUS10567)"
    ]
   },
   "pricing": {
@@ -19606,7 +19715,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Bloody Roar 2 Disc (PS1, Europe or USA)"
+    "Bloody Roar 2 Disc (PS1, Europe ou USA)"
    ]
   },
   "pricing": {
@@ -19672,7 +19781,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Contra: Legacy of War — disco (PS1, US) in `.cue`/`.bin`"
+    "Contra: Legacy de War — disco (PS1, US) in `.cue`/`.bin`"
    ]
   },
   "pricing": {
@@ -19777,7 +19886,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Digimon World — disco image (PS1, USA SLUS-01032: .bin/.cue or .chd)"
+    "Digimon Mundo — disco image (PS1, USA SLUS-01032: .bin/.cue ou .chd)"
    ]
   },
   "pricing": {
@@ -19813,7 +19922,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Digimon World 2003 / Digimon World 3 — disco (PS1)"
+    "Digimon Mundo 2003 / Digimon Mundo 3 — disco (PS1)"
    ]
   },
   "pricing": {
@@ -19847,7 +19956,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Disney's Hercules — disco image (PS1, PAL: .cue/.bin, .chd or .iso)"
+    "Disney's Hercules — disco image (PS1, PAL: .cue/.bin, .chd ou .iso)"
    ]
   },
   "pricing": {
@@ -19882,7 +19991,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Gran Turismo 2 data prepared with the port's Windows tool"
+    "Gran Turismo 2 data prepared com the port's Windows tool"
    ]
   },
   "pricing": {
@@ -19916,7 +20025,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Harry Potter 1, 2 or 3 PC folder"
+    "Harry Potter 1, 2 ou 3 PC folder"
    ]
   },
   "pricing": {
@@ -19952,7 +20061,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Jackie Chan Stuntmaster — disco (PS1, USA, SLUS-00684) as .bin or .iso"
+    "Jackie Chan Stuntmaster — disco (PS1, USA, SLUS-00684) as .bin ou .iso"
    ]
   },
   "pricing": {
@@ -20055,7 +20164,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The 4 The Legend of Dragoon — disco images (PS1)"
+    "O 4 O Legend de Dragoon — disco images (PS1)"
    ]
   },
   "pricing": {
@@ -20089,7 +20198,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    ".bin image of your Legend of Legaia — disco (US, SCUS-94254)"
+    ".bin image de sua Legend de Legaia — disco (US, SCUS-94254)"
    ]
   },
   "pricing": {
@@ -20125,7 +20234,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    ".mgs file created on a PC with your Metal Gear Solid — discos (PS1, USA)"
+    ".mgs arquivo created on a PC com sua Metal Gear Solid — discos (PS1, USA)"
    ]
   },
   "pricing": {
@@ -20159,7 +20268,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Need for Speed II SE PC — arquivos"
+    "Need para Speed II SE PC — arquivos"
    ]
   },
   "pricing": {
@@ -20230,7 +20339,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Parasite Eve — discos (PS1, EUA ou Japão: .cue/.bin or .chd)"
+    "Parasite Eve — discos (PS1, EUA ou Japão: .cue/.bin ou .chd)"
    ]
   },
   "pricing": {
@@ -20264,7 +20373,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Rugrats: Search for Reptar — disco (PS1, USA, SLUS-00650)"
+    "Rugrats: Search para Reptar — disco (PS1, USA, SLUS-00650)"
    ]
   },
   "pricing": {
@@ -20298,7 +20407,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Serial Experiments Lain — discos 1 and 2 (PS1, Japão)"
+    "Serial Experiments Lain — discos 1 e 2 (PS1, Japão)"
    ]
   },
   "pricing": {
@@ -20475,7 +20584,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Vagrant Story (PS1) — disco in .cue/.bin or .iso"
+    "Vagrant Story (PS1) — disco in .cue/.bin ou .iso"
    ]
   },
   "pricing": {
@@ -20885,7 +20994,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "ISOs of both Grandia III — discos (PS2, US)"
+    "ISOs de both Grandia III — discos (PS2, US)"
    ]
   },
   "pricing": {
@@ -20919,7 +21028,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "PC Hitman: Blood Money (folder or zip) or English Xbox 360 ISO"
+    "PC Hitman: Blood Money (folder ou zip) ou English Xbox 360 ISO"
    ]
   },
   "pricing": {
@@ -21272,7 +21381,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Shadow Hearts — disco image (PS2, USA SLUS-20347: .chd or .iso)"
+    "Shadow Hearts — disco image (PS2, USA SLUS-20347: .chd ou .iso)"
    ]
   },
   "pricing": {
@@ -21377,7 +21486,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    ".iso image of your Persona 3 FES — disco (PS2, USA, SLUS-21621)"
+    ".iso image de sua Persona 3 FES — disco (PS2, USA, SLUS-21621)"
    ]
   },
   "pricing": {
@@ -21412,7 +21521,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sly Cooper and the Thievius Raccoonus ISO (PS2, NTSC)"
+    "Sly Cooper e the Thievius Raccoonus ISO (PS2, NTSC)"
    ]
   },
   "pricing": {
@@ -21447,7 +21556,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Sly Cooper and the Thievius Raccoonus (PS2) — disco image; Sua cópia de Sly 2 Band of Thieves (PS2) — disco image (opcional); Bentley's Hackpack for PS3 (US, NPUA80882) (opcional)"
+    "Sua cópia de Sly Cooper e the Thievius Raccoonus (PS2) — disco image; Sua cópia de Sly 2 Band de Thieves (PS2) — disco image (opcional); Bentley's Hackpack para PS3 (US, NPUA80882) (opcional)"
    ]
   },
   "pricing": {
@@ -21482,7 +21591,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The Getaway (PS2) — disco image"
+    "O Getaway (PS2) — disco image"
    ]
   },
   "pricing": {
@@ -21587,7 +21696,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Buzz! Quiz World (PS3, EU or US 1.00) ISO and PS3UPDAT.PUP firmware"
+    "Sua cópia de Buzz! Quiz Mundo (PS3, EU ou US 1.00) ISO e PS3UPDAT.PUP firmware"
    ]
   },
   "pricing": {
@@ -21726,7 +21835,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "CTR Nitro-Fueled (PS4) with update 1.21 and boot — arquivos"
+    "CTR Nitro-Fueled (PS4) com update 1.21 e boot — arquivos"
    ]
   },
   "pricing": {
@@ -21761,7 +21870,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Decrypted Dragon's Crown PS Vita dump (PCSE00019) with 1.09"
+    "Decrypted Dragon's Crown PS Vita dump (PCSE00019) com 1.09"
    ]
   },
   "pricing": {
@@ -21795,7 +21904,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Folder of your Driveclub (PS4, version 1.28)"
+    "Folder de sua Driveclub (PS4, version 1.28)"
    ]
   },
   "pricing": {
@@ -21865,7 +21974,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Killzone: Shadow Fall — arquivos (PS4, CUSA00190 with 1.81)"
+    "Killzone: Shadow Fall — arquivos (PS4, CUSA00190 com 1.81)"
    ]
   },
   "pricing": {
@@ -21936,7 +22045,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "P.T. for PS4 (CUSA01127): PKG ou os três dumps"
+    "P.T. para PS4 (CUSA01127): PKG ou os três dumps"
    ]
   },
   "pricing": {
@@ -21972,7 +22081,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The Last of Us Remastered dump (PS4, version 01.00) or its PKG"
+    "O Last de Us Remastered dump (PS4, version 01.00) ou its PKG"
    ]
   },
   "pricing": {
@@ -22009,7 +22118,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Decrypted dump of Uncharted: The Nathan Drake Collection (PS4)"
+    "Decrypted dump de Uncharted: O Nathan Drake Collection (PS4)"
    ]
   },
   "pricing": {
@@ -22044,7 +22153,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Unicorn Overlord (PS4, CUSA36381): base game and 01.04 update, or the HK 1.05 package"
+    "Unicorn Overlord (PS4, CUSA36381): base game e 01.04 update, ou the HK 1.05 package"
    ]
   },
   "pricing": {
@@ -22113,7 +22222,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Fighting Vipers — disco (Saturn, USA) in .chd or .cue/.bin"
+    "Fighting Vipers — disco (Saturn, USA) in .chd ou .cue/.bin"
    ]
   },
   "pricing": {
@@ -22147,7 +22256,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "CUE/BIN image of your Rayman for Sega Saturn (USA, T-17701G)"
+    "CUE/BIN image de sua Rayman para Sega Saturn (USA, T-17701G)"
    ]
   },
   "pricing": {
@@ -22251,7 +22360,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Breath of Fire II ROM (SNES, USA)"
+    "Breath de Fire II ROM (SNES, USA)"
    ]
   },
   "pricing": {
@@ -22389,7 +22498,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Illusion of Gaia ROM (SNES, USA)"
+    "Illusion de Gaia ROM (SNES, USA)"
    ]
   },
   "pricing": {
@@ -22492,7 +22601,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Secret of Evermore ROM (SNES, USA)"
+    "Secret de Evermore ROM (SNES, USA)"
    ]
   },
   "pricing": {
@@ -22699,7 +22808,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Super Mario All-Stars ROM (USA) as .sfc or .smc"
+    "Super Mario All-Stars ROM (USA) as .sfc ou .smc"
    ]
   },
   "pricing": {
@@ -22733,7 +22842,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Original Super Mario World ROM (SNES)"
+    "Original Super Mario Mundo ROM (SNES)"
    ]
   },
   "pricing": {
@@ -22976,7 +23085,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Alex Kidd in Miracle World DX dump (Switch, NSP) and your prod.keys"
+    "Alex Kidd in Miracle Mundo DX dump (Switch, NSP) e sua prod.keys"
    ]
   },
   "pricing": {
@@ -23011,7 +23120,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Bayonetta 3 ExeFS and RomFS (Switch, version 1.2.0)"
+    "Bayonetta 3 ExeFS e RomFS (Switch, version 1.2.0)"
    ]
   },
   "pricing": {
@@ -23046,7 +23155,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The RomFS folder of your Burnout Paradise Remastered (Switch)"
+    "O RomFS folder de sua Burnout Paradise Remastered (Switch)"
    ]
   },
   "pricing": {
@@ -23085,7 +23194,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Catherine: Full Body (Switch): dumped ExeFS and RomFS folders"
+    "Catherine: Full Body (Switch): dumped ExeFS e RomFS folders"
    ]
   },
   "pricing": {
@@ -23120,7 +23229,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Dark Souls: Remastered for Switch: extracted romfs and exefs"
+    "Dark Souls: Remastered para Switch: extracted romfs e exefs"
    ]
   },
   "pricing": {
@@ -23191,7 +23300,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Diablo III dump (Switch) with update v1441792 and your prod.keys"
+    "Diablo III dump (Switch) com update v1441792 e sua prod.keys"
    ]
   },
   "pricing": {
@@ -23226,7 +23335,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Disco Elysium (Switch): dumped ExeFS and RomFS folders"
+    "Disco Elysium (Switch): dumped ExeFS e RomFS folders"
    ]
   },
   "pricing": {
@@ -23262,7 +23371,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "DivinityOriginalSin2Mobile folder prepared on a PC from your Switch Divinity Original Sin 2"
+    "DivinityOriginalSin2Mobile folder prepared on a PC de sua Switch Divinity Original Sin 2"
    ]
   },
   "pricing": {
@@ -23297,7 +23406,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "DNF Duel (Switch): base game, update 1.8.1 or 1.0.1, and prod.keys"
+    "DNF Duel (Switch): base game, update 1.8.1 ou 1.0.1, e prod.keys"
    ]
   },
   "pricing": {
@@ -23332,7 +23441,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "DOOM Eternal dump (Switch) + update v983040 and your prod.keys"
+    "DOOM Eternal dump (Switch) + update v983040 e sua prod.keys"
    ]
   },
   "pricing": {
@@ -23403,7 +23512,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Fire Emblem Engage (base and update 2.0.0) and prod.keys"
+    "Fire Emblem Engage (base e update 2.0.0) e prod.keys"
    ]
   },
   "pricing": {
@@ -23438,7 +23547,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "God Eater 3 (Switch): ExeFS and RomFS from your copy, with the update applied"
+    "God Eater 3 (Switch): ExeFS e RomFS de sua cópia, com the update applied"
    ]
   },
   "pricing": {
@@ -23474,7 +23583,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Graveyard Keeper (Switch, v1.010.1) dump: ExeFS and RomFS"
+    "Graveyard Keeper (Switch, v1.010.1) dump: ExeFS e RomFS"
    ]
   },
   "pricing": {
@@ -23508,7 +23617,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Project DIVA Mega Mix (Switch, USA): base game, update 1.0.6 and prod.keys"
+    "Project DIVA Mega Mix (Switch, USA): base game, update 1.0.6 e prod.keys"
    ]
   },
   "pricing": {
@@ -23546,7 +23655,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Heaven Dust dump (Switch, NSP) and your prod.keys"
+    "Heaven Dust dump (Switch, NSP) e sua prod.keys"
    ]
   },
   "pricing": {
@@ -23581,7 +23690,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The game folder prepared on a PC from your Age of Calamity 1.3.0 dump"
+    "O game folder prepared on a PC de sua Age de Calamity 1.3.0 dump"
    ]
   },
   "pricing": {
@@ -23616,7 +23725,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "I am Setsuna dump (Switch, NSP, update 1.1.0) and your keys"
+    "I am Setsuna dump (Switch, NSP, update 1.1.0) e sua keys"
    ]
   },
   "pricing": {
@@ -23651,7 +23760,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Switch Kingdom Come: Deliverance (base game 1.0 + update) and your prod.keys"
+    "Switch Kingdom Come: Deliverance (base game 1.0 + update) e sua prod.keys"
    ]
   },
   "pricing": {
@@ -23686,7 +23795,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Mario Kart 8 Deluxe 3.0.5 data package (or .nsp + prod.keys)"
+    "Mario Kart 8 Deluxe 3.0.5 data package (ou .nsp + prod.keys)"
    ]
   },
   "pricing": {
@@ -23722,7 +23831,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Metroid Dread 1.0.0 (`.nsp` or `.xci`) and your `prod.keys`"
+    "Metroid Dread 1.0.0 (`.nsp` ou `.xci`) e sua `prod.keys`"
    ]
   },
   "pricing": {
@@ -23758,7 +23867,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Metroid Prime Remastered exefs and romfs folders (Switch, 1.0.0)"
+    "Metroid Prime Remastered exefs e romfs folders (Switch, 1.0.0)"
    ]
   },
   "pricing": {
@@ -23794,7 +23903,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Monster Hunter Rise ExeFS and RomFS (Switch, version 16.0.1); DLC RomFS (Sunbreak, optional) (opcional)"
+    "Monster Hunter Rise ExeFS e RomFS (Switch, version 16.0.1); DLC RomFS (Sunbreak, optional) (opcional)"
    ]
   },
   "pricing": {
@@ -23829,7 +23938,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Monster Hunter Stories 2 ExeFS and RomFS (Switch), extracted in folders"
+    "Monster Hunter Stories 2 ExeFS e RomFS (Switch), extracted in folders"
    ]
   },
   "pricing": {
@@ -23864,7 +23973,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "NieR:Automata The End of YoRHa Edition (Switch): base game and update 1.0.3"
+    "NieR:Automata O End de YoRHa Edition (Switch): base game e update 1.0.3"
    ]
   },
   "pricing": {
@@ -23898,7 +24007,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Ninja Gaiden Sigma 2 for Switch (.nsp) and your keys"
+    "Ninja Gaiden Sigma 2 para Switch (.nsp) e sua keys"
    ]
   },
   "pricing": {
@@ -23933,7 +24042,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Octopath Traveler II dump (Switch, .nsp or .xci, v1.0.0)"
+    "Octopath Traveler II dump (Switch, .nsp ou .xci, v1.0.0)"
    ]
   },
   "pricing": {
@@ -23969,7 +24078,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Persona 3 Portable (Switch, version 1.0.0) as NSP or XCI; Sua cópia de Switch prod.keys"
+    "Persona 3 Portable (Switch, version 1.0.0) as NSP ou XCI; Sua cópia de Switch prod.keys"
    ]
   },
   "pricing": {
@@ -24005,7 +24114,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Persona 4 Arena Ultimax (Switch, 1.0.0) as .nsp or .xci and your prod.keys"
+    "Persona 4 Arena Ultimax (Switch, 1.0.0) as .nsp ou .xci e sua prod.keys"
    ]
   },
   "pricing": {
@@ -24040,7 +24149,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Persona 4 Golden for Switch (.nsp or .xci); Sua cópia de prod.keys (and title.keys if your dump needs it)"
+    "Persona 4 Golden para Switch (.nsp ou .xci); Sua cópia de prod.keys (e title.keys if sua dump needs it)"
    ]
   },
   "pricing": {
@@ -24075,7 +24184,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Persona 5 Royal for Switch, version 1.0.0 (.nsp or .xci); Sua cópia de prod.keys file"
+    "Persona 5 Royal para Switch, version 1.0.0 (.nsp ou .xci); Sua cópia de prod.keys arquivo"
    ]
   },
   "pricing": {
@@ -24109,7 +24218,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Decrypted Persona Q (3DS, USA) as .cia or .3ds"
+    "Decrypted Persona Q (3DS, USA) as .cia ou .3ds"
    ]
   },
   "pricing": {
@@ -24143,7 +24252,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "PillarsOfEternityMobile folder prepared on a PC from your Switch dump"
+    "PillarsOfEternityMobile folder prepared on a PC de sua Switch dump"
    ]
   },
   "pricing": {
@@ -24178,7 +24287,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Pokémon Legends: Arceus dump (.nsp or .xci) and prod.keys"
+    "Pokémon Legends: Arceus dump (.nsp ou .xci) e prod.keys"
    ]
   },
   "pricing": {
@@ -24212,7 +24321,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Pokémon: Let's Go, Eevee! for Switch (.nsp) with prod.keys and title.keys"
+    "Pokémon: Let's Go, Eevee! para Switch (.nsp) com prod.keys e title.keys"
    ]
   },
   "pricing": {
@@ -24248,7 +24357,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Pokémon Sword or Shield dump (Switch) and prod.keys"
+    "Pokémon Sword ou Shield dump (Switch) e prod.keys"
    ]
   },
   "pricing": {
@@ -24284,7 +24393,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "ExeFS and RomFS of Resident Evil 6 (Switch, 1.0.0 or 1.0.2)"
+    "ExeFS e RomFS de Resident Evil 6 (Switch, 1.0.0 ou 1.0.2)"
    ]
   },
   "pricing": {
@@ -24319,7 +24428,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "PC Shrek 2 folder (2004), English or Russian version"
+    "PC Shrek 2 folder (2004), English ou Russian version"
    ]
   },
   "pricing": {
@@ -24354,7 +24463,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Sonic Origins dump (.nsp or .xci), your prod.keys, and optionally updates and DLCs"
+    "Sua cópia de Sonic Origins dump (.nsp ou .xci), sua prod.keys, e optionally updates e DLCs"
    ]
   },
   "pricing": {
@@ -24389,7 +24498,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Sonic X Shadow Generations 1.00 dump (.nsp or .xci) and your prod.keys"
+    "Sua cópia de Sonic X Shadow Generations 1.00 dump (.nsp ou .xci) e sua prod.keys"
    ]
   },
   "pricing": {
@@ -24458,7 +24567,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Super Smash Bros. Ultimate 13.0.4 or 13.0.5 (.nsp) and your keys"
+    "Super Smash Bros. Ultimate 13.0.4 ou 13.0.5 (.nsp) e sua keys"
    ]
   },
   "pricing": {
@@ -24493,7 +24602,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Zelda: Echoes of Wisdom v1.0.0 (.nsp or .xci) and prod.keys"
+    "Zelda: Echoes de Wisdom v1.0.0 (.nsp ou .xci) e prod.keys"
    ]
   },
   "pricing": {
@@ -24528,7 +24637,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Torchlight2Mobile folder prepared on a PC from your Switch dump"
+    "Torchlight2Mobile folder prepared on a PC de sua Switch dump"
    ]
   },
   "pricing": {
@@ -24563,7 +24672,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Dump of Tsukihime -A piece of blue glass moon- (Switch, `.xci`/`.nsp`)"
+    "Dump de Tsukihime -A piece de blue glass moon- (Switch, `.xci`/`.nsp`)"
    ]
   },
   "pricing": {
@@ -24597,7 +24706,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Umineko no Naku Koro ni Saku (Switch): NSP, XCI or .nup"
+    "Umineko no Naku Koro ni Saku (Switch): NSP, XCI ou .nup"
    ]
   },
   "pricing": {
@@ -24736,7 +24845,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    ".fastpack package of your FAST Fusion (Switch 2, update 1.4)"
+    ".fastpack package de sua FAST Fusion (Switch 2, update 1.4)"
    ]
   },
   "pricing": {
@@ -24771,7 +24880,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Dump of Zelda: Ocarina of Time (Switch 2) with its update"
+    "Dump de Zelda: Ocarina de Time (Switch 2) com its update"
    ]
   },
   "pricing": {
@@ -24806,7 +24915,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Mario Kart World dump (Switch 2, 1.9.0)"
+    "Mario Kart Mundo dump (Switch 2, 1.9.0)"
    ]
   },
   "pricing": {
@@ -24842,7 +24951,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Switch 2 copy of Persona 3 Reload (v262144 update) in a .nup file"
+    "Sua cópia de Switch 2 cópia de Persona 3 Reload (v262144 update) in a .nup arquivo"
    ]
   },
   "pricing": {
@@ -24913,7 +25022,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Monster Hunter Tri — disco (Wii) as .iso or .rvz (European RMHP08 is best)"
+    "Monster Hunter Tri — disco (Wii) as .iso ou .rvz (European RMHP08 is best)"
    ]
   },
   "pricing": {
@@ -25088,7 +25197,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Files of your copy of Minecraft (Wii U)"
+    "Files de sua cópia de Minecraft (Wii U)"
    ]
   },
   "pricing": {
@@ -25123,7 +25232,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Monster Hunter 3 Ultimate (Wii U, USA) with v32 update"
+    "Monster Hunter 3 Ultimate (Wii U, USA) com v32 update"
    ]
   },
   "pricing": {
@@ -25158,7 +25267,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "New Super Mario Bros. U (Wii U): image, Cemu file or extracted folder"
+    "New Super Mario Bros. U (Wii U): image, Cemu arquivo ou extracted folder"
    ]
   },
   "pricing": {
@@ -25193,7 +25302,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Paper Mario: Color Splash (Wii U): decrypted .wua file"
+    "Paper Mario: Color Splash (Wii U): decrypted .wua arquivo"
    ]
   },
   "pricing": {
@@ -25227,7 +25336,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Super Mario 3D World Wii U dump (Europe, Rev 1)"
+    "Super Mario 3D Mundo Wii U dump (Europe, Rev 1)"
    ]
   },
   "pricing": {
@@ -25261,7 +25370,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Twilight Princess HD for Wii U (USA), as a Cemu archive (.wua)"
+    "Twilight Princess HD para Wii U (USA), as a Cemu archive (.wua)"
    ]
   },
   "pricing": {
@@ -25295,7 +25404,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Game ZIP built with the 007 Remastered launcher (PC)"
+    "Game ZIP built com the 007 Remastered launcher (PC)"
    ]
   },
   "pricing": {
@@ -25330,7 +25439,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Xbox — disco of Barbie Horse Adventures: Wild Horse Rescue (USA, VU-042), extracted to a folder"
+    "Xbox — disco de Barbie Horse Adventures: Wild Horse Rescue (USA, VU-042), extracted to a folder"
    ]
   },
   "pricing": {
@@ -25365,7 +25474,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "BMX XXX (Xbox, USA): ISO, zip, or `default.xbe` with data"
+    "BMX XXX (Xbox, USA): ISO, zip, ou `default.xbe` com data"
    ]
   },
   "pricing": {
@@ -25400,7 +25509,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Buffy the Vampire Slayer: Chaos Bleeds — disco (Xbox, PAL or NTSC) as .iso"
+    "Buffy the Vampire Slayer: Chaos Bleeds — disco (Xbox, PAL ou NTSC) as .iso"
    ]
   },
   "pricing": {
@@ -25435,7 +25544,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Conflict Global Terror — disco (Xbox, USA) as .iso or extracted"
+    "Conflict Global Terror — disco (Xbox, USA) as .iso ou extracted"
    ]
   },
   "pricing": {
@@ -25469,7 +25578,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Crash Twinsanity (Xbox): — disco — arquivos with default.xbe"
+    "Crash Twinsanity (Xbox): — disco — arquivos com default.xbe"
    ]
   },
   "pricing": {
@@ -25538,7 +25647,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Dead or Alive 3 ISO (Xbox, USA)"
+    "Dead ou Alive 3 ISO (Xbox, USA)"
    ]
   },
   "pricing": {
@@ -25572,7 +25681,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Dead or Alive Xtreme Beach Volleyball ISO (Xbox, USA)"
+    "Dead ou Alive Xtreme Beach Volleyball ISO (Xbox, USA)"
    ]
   },
   "pricing": {
@@ -25607,7 +25716,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Extracted Def Jam: Fight for NY (Xbox) — disco"
+    "Extracted Def Jam: Fight para NY (Xbox) — disco"
    ]
   },
   "pricing": {
@@ -25642,7 +25751,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Digimon World 4 — disco — arquivos (Xbox, USA)"
+    "Digimon Mundo 4 — disco — arquivos (Xbox, USA)"
    ]
   },
   "pricing": {
@@ -25677,7 +25786,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Dynasty Warriors 5 (Xbox, USA) as .iso or default.xbe with its — arquivos"
+    "Dynasty Warriors 5 (Xbox, USA) as .iso ou default.xbe com its — arquivos"
    ]
   },
   "pricing": {
@@ -25711,7 +25820,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Fatal Frame / Fatal Frame II (Xbox, .iso or extracted — arquivos)"
+    "Fatal Frame / Fatal Frame II (Xbox, .iso ou extracted — arquivos)"
    ]
   },
   "pricing": {
@@ -25781,7 +25890,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "GunValkyrie (Xbox, USA): — disco image (.iso/.xiso) or extracted folder"
+    "GunValkyrie (Xbox, USA): — disco image (.iso/.xiso) ou extracted folder"
    ]
   },
   "pricing": {
@@ -25815,7 +25924,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Halo 2 (Xbox) — disco as .iso or .xiso"
+    "Halo 2 (Xbox) — disco as .iso ou .xiso"
    ]
   },
   "pricing": {
@@ -25885,7 +25994,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Jet Set Radio Future (Xbox): folder with default.xbe or .iso"
+    "Jet Set Radio Future (Xbox): folder com default.xbe ou .iso"
    ]
   },
   "pricing": {
@@ -25955,7 +26064,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de copy of Manhunt (depends on port version)"
+    "Sua cópia de cópia de Manhunt (depends on port version)"
    ]
   },
   "pricing": {
@@ -25990,7 +26099,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Mega Man Anniversary Collection (Xbox, NTSC-U): .iso or — disco folder"
+    "Mega Man Anniversary Collection (Xbox, NTSC-U): .iso ou — disco folder"
    ]
   },
   "pricing": {
@@ -26060,7 +26169,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Mortal Kombat: Armageddon (Xbox): — disco — arquivos with default.xbe"
+    "Mortal Kombat: Armageddon (Xbox): — disco — arquivos com default.xbe"
    ]
   },
   "pricing": {
@@ -26130,7 +26239,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "NBA Street V3 (Xbox, NTSC-U): — disco folder with default.xbe"
+    "NBA Street V3 (Xbox, NTSC-U): — disco folder com default.xbe"
    ]
   },
   "pricing": {
@@ -26234,7 +26343,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Prince of Persia: The Sands of Time (Xbox): E3 2003 demo or — disco"
+    "Prince de Persia: O Sands de Time (Xbox): E3 2003 demo ou — disco"
    ]
   },
   "pricing": {
@@ -26303,7 +26412,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Pro Evolution Soccer 5 (Xbox) as .iso or default.xbe with its — arquivos"
+    "Pro Evolution Soccer 5 (Xbox) as .iso ou default.xbe com its — arquivos"
    ]
   },
   "pricing": {
@@ -26339,7 +26448,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "ISO image of your North American Shadow the Hedgehog — disco (Xbox)"
+    "ISO image de sua North American Shadow the Hedgehog — disco (Xbox)"
    ]
   },
   "pricing": {
@@ -26373,7 +26482,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Soulcalibur II — disco (Xbox, USA or Europe)"
+    "Soulcalibur II — disco (Xbox, USA ou Europe)"
    ]
   },
   "pricing": {
@@ -26476,7 +26585,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Xbox — disco .iso/.xiso image of The Incredible Hulk: Ultimate Destruction (EU or US)"
+    "Sua cópia de Xbox — disco .iso/.xiso image de O Incredible Hulk: Ultimate Destruction (EU ou US)"
    ]
   },
   "pricing": {
@@ -26510,7 +26619,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Xbox The Two Towers (USA), as .iso or game_files folder"
+    "Xbox O Two Towers (USA), as .iso ou game_files folder"
    ]
   },
   "pricing": {
@@ -26545,7 +26654,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The Punisher Xbox — disco (USA): punisher.iso and default.xbe"
+    "O Punisher Xbox — disco (USA): punisher.iso e default.xbe"
    ]
   },
   "pricing": {
@@ -26580,7 +26689,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The Warriors (Xbox, USA) as .iso or default.xbe with its — arquivos"
+    "O Warriors (Xbox, USA) as .iso ou default.xbe com its — arquivos"
    ]
   },
   "pricing": {
@@ -26649,7 +26758,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "TimeSplitters 2 — disco (Xbox, PAL or USA) as .iso or .xiso"
+    "TimeSplitters 2 — disco (Xbox, PAL ou USA) as .iso ou .xiso"
    ]
   },
   "pricing": {
@@ -26719,7 +26828,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Tom Clancy's Rainbow Six 3 — disco (Xbox) as .iso or .xiso"
+    "Tom Clancy's Rainbow Six 3 — disco (Xbox) as .iso ou .xiso"
    ]
   },
   "pricing": {
@@ -26754,7 +26863,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Tony Hawk's Pro Skater 4 — arquivos or ISO (Xbox) in the `THPS4` folder"
+    "Tony Hawk's Pro Skater 4 — arquivos ou ISO (Xbox) in the `THPS4` folder"
    ]
   },
   "pricing": {
@@ -26824,7 +26933,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Turok: Evolution — disco (Xbox, PAL) as .iso or .xiso"
+    "Turok: Evolution — disco (Xbox, PAL) as .iso ou .xiso"
    ]
   },
   "pricing": {
@@ -26859,7 +26968,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "2010 FIFA World Cup South Africa ISO (Xbox 360, Europe)"
+    "2010 FIFA Mundo Cup South Africa ISO (Xbox 360, Europe)"
    ]
   },
   "pricing": {
@@ -26893,7 +27002,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "2014 FIFA World Cup Brazil ISO (Xbox 360)"
+    "2014 FIFA Mundo Cup Brazil ISO (Xbox 360)"
    ]
   },
   "pricing": {
@@ -26930,7 +27039,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Alice: Madness Returns (Xbox 360, .iso or folder with Default.xex)"
+    "Alice: Madness Returns (Xbox 360, .iso ou folder com Default.xex)"
    ]
   },
   "pricing": {
@@ -27039,7 +27148,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "BioShock .iso image (Xbox 360, World Release)"
+    "BioShock .iso image (Xbox 360, Mundo Release)"
    ]
   },
   "pricing": {
@@ -27073,7 +27182,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Burnout Revenge — disco (Xbox 360, Europe or USA)"
+    "Burnout Revenge — disco (Xbox 360, Europe ou USA)"
    ]
   },
   "pricing": {
@@ -27107,7 +27216,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    ".iso image of your Call of Duty 4 Modern Warfare — disco (Xbox 360)"
+    ".iso image de sua Call de Duty 4 Modern Warfare — disco (Xbox 360)"
    ]
   },
   "pricing": {
@@ -27141,7 +27250,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    ".iso image of the game — disco (disc 1) of Advanced Warfare (Xbox 360, USA/Europe); .iso image of the install — disco (disc 2) of Advanced Warfare (Xbox 360)"
+    ".iso image de the game — disco (disc 1) de Advanced Warfare (Xbox 360, USA/Europe); .iso image de the install — disco (disc 2) de Advanced Warfare (Xbox 360)"
    ]
   },
   "pricing": {
@@ -27209,7 +27318,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Black Ops III — disco image (Xbox 360): .iso or .zar; Black Ops III Title Update 8 (from your Xbox 360); Black Ops III Compatibility Pack 1 and 2 (free DLC); Other Black Ops III DLCs (opcional) (opcional)"
+    "Black Ops III — disco image (Xbox 360): .iso ou .zar; Black Ops III Title Update 8 (de sua Xbox 360); Black Ops III Compatibility Pack 1 e 2 (free DLC); Other Black Ops III DLCs (opcional) (opcional)"
    ]
   },
   "pricing": {
@@ -27244,7 +27353,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Call of Duty Ghosts (Xbox 360) Disc 1 (game) .iso image; Call of Duty Ghosts (Xbox 360) Disc 2 (installation) .iso image"
+    "Call de Duty Ghosts (Xbox 360) Disc 1 (game) .iso image; Call de Duty Ghosts (Xbox 360) Disc 2 (installation) .iso image"
    ]
   },
   "pricing": {
@@ -27280,7 +27389,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    ".iso image of your Call of Duty: World at War (Xbox 360) — disco"
+    ".iso image de sua Call de Duty: Mundo at War (Xbox 360) — disco"
    ]
   },
   "pricing": {
@@ -27315,7 +27424,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Crash of the Titans (Xbox 360)"
+    "Crash de the Titans (Xbox 360)"
    ]
   },
   "pricing": {
@@ -27350,7 +27459,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Dark Souls II: Scholar of the First Sin — disco 1 .iso image (Xbox 360); Dark Souls II: Scholar of the First Sin — disco 2 .iso image (Xbox 360)"
+    "Dark Souls II: Scholar de the First Sin — disco 1 .iso image (Xbox 360); Dark Souls II: Scholar de the First Sin — disco 2 .iso image (Xbox 360)"
    ]
   },
   "pricing": {
@@ -27384,7 +27493,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "DBZ3 folder from Dragon Ball Z Budokai HD Collection (Xbox 360, USA)"
+    "DBZ3 folder de Dragon Ball Z Budokai HD Collection (Xbox 360, USA)"
    ]
   },
   "pricing": {
@@ -27419,7 +27528,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Destroy All Humans! Path of the Furon (Xbox 360, USA), extracted"
+    "Destroy All Humans! Path de the Furon (Xbox 360, USA), extracted"
    ]
   },
   "pricing": {
@@ -27487,7 +27596,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Dragon Ball Z: Burst Limit (Xbox 360, USA) as .iso or folder"
+    "Dragon Ball Z: Burst Limit (Xbox 360, USA) as .iso ou folder"
    ]
   },
   "pricing": {
@@ -27523,7 +27632,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Earthworm Jim HD XBLA package (Xbox 360, 584109E2), prepared with the PC launcher"
+    "Earthworm Jim HD XBLA package (Xbox 360, 584109E2), prepared com the PC launcher"
    ]
   },
   "pricing": {
@@ -27557,7 +27666,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Eternal Sonata (Xbox 360 or PS3, any region)"
+    "Eternal Sonata (Xbox 360 ou PS3, any region)"
    ]
   },
   "pricing": {
@@ -27594,7 +27703,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Extracted F1 2012 (Xbox 360), with default.xex"
+    "Extracted F1 2012 (Xbox 360), com default.xex"
    ]
   },
   "pricing": {
@@ -27731,7 +27840,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Forza Horizon ISO (Xbox 360, USA) or its extracted folder"
+    "Forza Horizon ISO (Xbox 360, USA) ou its extracted folder"
    ]
   },
   "pricing": {
@@ -27835,7 +27944,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Extracted Geometry Wars: Retro Evolved 2 folder (Xbox 360, with `default.xex`)"
+    "Extracted Geometry Wars: Retro Evolved 2 folder (Xbox 360, com `default.xex`)"
    ]
   },
   "pricing": {
@@ -27869,7 +27978,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "GoldenEye 007 — arquivos for Xbox 360 (XBLA)"
+    "GoldenEye 007 — arquivos para Xbox 360 (XBLA)"
    ]
   },
   "pricing": {
@@ -28011,7 +28120,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de copy of GTA V (depends on the port version)"
+    "Sua cópia de cópia de GTA V (depends on the port version)"
    ]
   },
   "pricing": {
@@ -28043,7 +28152,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Guitar Hero (or Rock Band) — discos"
+    "Sua cópia de Guitar Hero (ou Rock Band) — discos"
    ]
   },
   "pricing": {
@@ -28077,7 +28186,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Halo 3: ODST (Xbox 360) Disc 1 (Campaign) as ISO or extracted folder"
+    "Halo 3: ODST (Xbox 360) Disc 1 (Campaign) as ISO ou extracted folder"
    ]
   },
   "pricing": {
@@ -28183,7 +28292,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Extracted folder of your Marvel: Ultimate Alliance (Xbox 360, USA)"
+    "Extracted folder de sua Marvel: Ultimate Alliance (Xbox 360, USA)"
    ]
   },
   "pricing": {
@@ -28254,7 +28363,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "The 13 game — arquivos from Midnight Club Los Angeles Complete Edition (Xbox 360)"
+    "O 13 game — arquivos de Midnight Club Los Angeles Complete Edition (Xbox 360)"
    ]
   },
   "pricing": {
@@ -28324,7 +28433,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Naruto: Rise of a Ninja (Xbox 360, USA): folder with default.xex"
+    "Naruto: Rise de a Ninja (Xbox 360, USA): folder com default.xex"
    ]
   },
   "pricing": {
@@ -28359,7 +28468,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "default.xex from Naruto Storm 3 Full Burst (Xbox 360, USA)"
+    "default.xex de Naruto Storm 3 Full Burst (Xbox 360, USA)"
    ]
   },
   "pricing": {
@@ -28394,7 +28503,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Game folder (Revolution NTSC-U, Modpack V8 or Storm 4 MOD)"
+    "Game folder (Revolution NTSC-U, Modpack V8 ou Storm 4 MOD)"
    ]
   },
   "pricing": {
@@ -28428,7 +28537,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "default.xex from Naruto Shippuden: Ultimate Ninja Storm Generations (Xbox 360)"
+    "default.xex de Naruto Shippuden: Ultimate Ninja Storm Generations (Xbox 360)"
    ]
   },
   "pricing": {
@@ -28499,7 +28608,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "default.xex from Naruto Shippuden: Ultimate Ninja Storm 2 (Xbox 360)"
+    "default.xex de Naruto Shippuden: Ultimate Ninja Storm 2 (Xbox 360)"
    ]
   },
   "pricing": {
@@ -28534,7 +28643,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Naruto: The Broken Bond ISO (Xbox 360)"
+    "Naruto: O Broken Bond ISO (Xbox 360)"
    ]
   },
   "pricing": {
@@ -28569,7 +28678,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "default.xex from Naruto x Boruto: Storm Connections (Xbox 360)"
+    "default.xex de Naruto x Boruto: Storm Connections (Xbox 360)"
    ]
   },
   "pricing": {
@@ -28643,7 +28752,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "NieR Gestalt ISO (Xbox 360) or folder with `default.xex`"
+    "NieR Gestalt ISO (Xbox 360) ou folder com `default.xex`"
    ]
   },
   "pricing": {
@@ -28713,7 +28822,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Extracted Prince of Persia — arquivos (2008, Xbox 360)"
+    "Extracted Prince de Persia — arquivos (2008, Xbox 360)"
    ]
   },
   "pricing": {
@@ -28747,7 +28856,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Prince of Persia: The Forgotten Sands — disco image (Xbox 360, .iso)"
+    "Prince de Persia: O Forgotten Sands — disco image (Xbox 360, .iso)"
    ]
   },
   "pricing": {
@@ -28816,7 +28925,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Pro Evolution Soccer 2018 (Xbox 360, Europe) — disco: .iso or extracted folder"
+    "Pro Evolution Soccer 2018 (Xbox 360, Europe) — disco: .iso ou extracted folder"
    ]
   },
   "pricing": {
@@ -28851,7 +28960,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Rayman Legends folder (Xbox 360) with the .xex"
+    "Rayman Legends folder (Xbox 360) com the .xex"
    ]
   },
   "pricing": {
@@ -28886,7 +28995,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Rayman Origins — arquivos (Xbox 360) with the .xex"
+    "Rayman Origins — arquivos (Xbox 360) com the .xex"
    ]
   },
   "pricing": {
@@ -28921,7 +29030,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Real Steel (Xbox 360 Xbox Live Arcade) with its update"
+    "Real Steel (Xbox 360 Xbox Live Arcade) com its update"
    ]
   },
   "pricing": {
@@ -28955,7 +29064,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Extracted — arquivos from The Simpsons Game (with default.xex)"
+    "Extracted — arquivos de O Simpsons Game (com default.xex)"
    ]
   },
   "pricing": {
@@ -29161,7 +29270,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Unpacked Xbox 360 (XBLA) Sonic the Fighters, with default.xex"
+    "Unpacked Xbox 360 (XBLA) Sonic the Fighters, com default.xex"
    ]
   },
   "pricing": {
@@ -29196,7 +29305,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sonic the Hedgehog (2006) for Xbox 360 (game folder or .zip)"
+    "Sonic the Hedgehog (2006) para Xbox 360 (game folder ou .zip)"
    ]
   },
   "pricing": {
@@ -29232,7 +29341,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Xbox 360 Sonic Unleashed dump (game, update, and optional dlc)"
+    "Xbox 360 Sonic Unleashed dump (game, update, e optional dlc)"
    ]
   },
   "pricing": {
@@ -29301,7 +29410,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Spider-Man: Edge of Time (Xbox 360): ISO, ZIP or folder"
+    "Spider-Man: Edge de Time (Xbox 360): ISO, ZIP ou folder"
    ]
   },
   "pricing": {
@@ -29335,7 +29444,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "'Splosion Man (Xbox 360): XBLA package or folder with default.xex"
+    "'Splosion Man (Xbox 360): XBLA package ou folder com default.xex"
    ]
   },
   "pricing": {
@@ -29405,7 +29514,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Splinter Cell: Double Agent for the original Xbox"
+    "Splinter Cell: Double Agent para the original Xbox"
    ]
   },
   "pricing": {
@@ -29474,7 +29583,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Torchlight pak.zip (PC or Xbox 360) and the music folder"
+    "Torchlight pak.zip (PC ou Xbox 360) e the music folder"
    ]
   },
   "pricing": {
@@ -29510,7 +29619,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Turok folder (2008, Xbox 360) with `default.xex`"
+    "Turok folder (2008, Xbox 360) com `default.xex`"
    ]
   },
   "pricing": {
@@ -29544,7 +29653,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "UNO (Xbox 360, XBLA): .stfs package and Title Update #5"
+    "UNO (Xbox 360, XBLA): .stfs package e Title Update #5"
    ]
   },
   "pricing": {
@@ -29787,7 +29896,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Chaos Rings (iPad HD 1.0.1, Android 1.1.1, or PS Vita)"
+    "Chaos Rings (iPad HD 1.0.1, Android 1.1.1, ou PS Vita)"
    ]
   },
   "pricing": {
@@ -29821,7 +29930,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Chaos Rings II (Android 2.1.2, iOS, or PS Vita)"
+    "Chaos Rings II (Android 2.1.2, iOS, ou PS Vita)"
    ]
   },
   "pricing": {
@@ -29855,7 +29964,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Chaos Rings III (Android 1.1.3, iOS, or PS Vita)"
+    "Chaos Rings III (Android 1.1.3, iOS, ou PS Vita)"
    ]
   },
   "pricing": {
@@ -29889,7 +29998,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Chaos Rings Ω (Android 1.1.6, iPad, or PS Vita)"
+    "Chaos Rings Ω (Android 1.1.6, iPad, ou PS Vita)"
    ]
   },
   "pricing": {
@@ -29924,7 +30033,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia de Driver.ipa (iOS, version 1.1.1 or 2.2.1)"
+    "Sua cópia de Driver.ipa (iOS, version 1.1.1 ou 2.2.1)"
    ]
   },
   "pricing": {
@@ -30059,7 +30168,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Mirror's Edge for iPad (your copy of the .ipa)"
+    "Mirror's Edge para iPad (sua cópia de the .ipa)"
    ]
   },
   "pricing": {
@@ -30162,7 +30271,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Prince of Persia: Time Run for iOS (.ipa)"
+    "Prince de Persia: Time Run para iOS (.ipa)"
    ]
   },
   "pricing": {
@@ -30326,7 +30435,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Pasta inteira própria de The Binding of Isaac Rebirth com Repentance+ (Steam)"
+    "Pasta inteira própria de O Binding de Isaac Rebirth com Repentance+ (Steam)"
    ]
   },
   "pricing": {
@@ -30807,7 +30916,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua ROM USA de Breath of Fire de SNES (.sfc/.smc); a interface de batalha do GBA é opcional e pede também sua ROM de GBA"
+    "Sua ROM USA de Breath de Fire de SNES (.sfc/.smc); a interface de batalha do GBA é opcional e pede também sua ROM de GBA"
    ]
   },
   "pricing": {
@@ -30947,7 +31056,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Sua cópia completa de Kingdoms of Amalur: Re-Reckoning de PC (pasta com koa.exe e data/; testado na build Steam cs:15032)"
+    "Sua cópia completa de Kingdoms de Amalur: Re-Reckoning de PC (pasta com koa.exe e data/; testado na build Steam cs:15032)"
    ]
   },
   "pricing": {
@@ -31384,7 +31493,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Seus arquivos USA dos cartuchos GBA (Four Swords/A Link to the Past AZLE01 e The Minish Cap BZME01)"
+    "Seus arquivos USA dos cartuchos GBA (Four Swords/A Link to the Past AZLE01 e O Minish Cap BZME01)"
    ]
   },
   "pricing": {
@@ -32409,7 +32518,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Cópia própria de cada jogo da trilogia que for jogar"
+    "Cópia própria de cada jogo da trilogia que para jogar"
    ]
   },
   "pricing": {
@@ -32444,7 +32553,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Cópias próprias em .iso/.chd: Ratchet & Clank PAL/NTSC e Going Commando USA v1.01, USA v2.00 Greatest Hits ou Europa Locked and Loaded"
+    "Cópias próprias em .iso/.chd: Ratchet & Clank PAL/NTSC e Going Commando USA v1.01, USA v2.00 Greatest Hits ou Europa Locked e Loaded"
    ]
   },
   "pricing": {
@@ -32546,7 +32655,7 @@
    "type": "Não oficial",
    "readyToRun": false,
    "requiresGameFiles": [
-    "Cópias próprias dos 3 — discoos de Blue Dragon (Xbox 360); DLC próprio se for usar"
+    "Cópias próprias dos 3 — discoos de Blue Dragon (Xbox 360); DLC próprio se para usar"
    ]
   },
   "pricing": {
