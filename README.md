@@ -6,7 +6,7 @@
 
 **Biblioteca e instalador de portes nativos de jogos de console e PC para Android, mantido por MAOU.**
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-v0.4.3-39FF14)
+![Versão](branding/badge-versao.svg)
 ![Portes](https://img.shields.io/badge/portes-1.162-00C853)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-00E676)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-22C55E)
