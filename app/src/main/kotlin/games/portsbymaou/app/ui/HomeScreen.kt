@@ -23,6 +23,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.Box
 import games.portsbymaou.core.bestCompatibility
+import games.portsbymaou.core.shuffledForYou
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.collectAsState
@@ -105,19 +106,24 @@ fun HomeScreen(
     val favSystems = state.settings.favoriteSystems
     val favGenres = state.settings.favoriteGenres
     val favPersp = state.settings.favoritePerspectives
-    val forYou = remember(catalog, favSystems, favGenres, favPersp, installed) {
-        if (favSystems.isEmpty() && favGenres.isEmpty() && favPersp.isEmpty()) {
+    // Shuffled for real on every app open (and catalog update): a wide ranked pool, minus the featured
+    // carousel and the recent rail when possible, so the same ports don't repeat on top.
+    val forYou = remember(catalog, favSystems, favGenres, favPersp, installed, featured, newest) {
+        val seed = games.portsbymaou.core.AppOpenSeed.value xor catalog.version.hashCode().toLong()
+        val exclude = (featured.map { it.id } + newest.map { it.id }).toSet()
+        val ranked = if (favSystems.isEmpty() && favGenres.isEmpty() && favPersp.isEmpty()) {
             // No interests picked yet: popular ports that run well (Great/Perfect reports first).
             val runsWell = catalog.reports.filter { it.rating == "Perfeito" || it.rating == "Ótimo" }.map { it.gameId }.toSet()
             catalog.games.asSequence().filter { !it.flags.delisted && it.id !in installed }
                 .sortedWith(compareByDescending<Game> { it.id in runsWell }.thenByDescending { it.stats.downloads })
-                .take(25).toList()
+                .toList()
         } else catalog.games.asSequence()
             .filter { !it.flags.delisted && it.id !in installed }
             .map { g -> g to (2 * g.systems().count { it in favSystems } + g.genres.count { it in favGenres } + g.perspectives.count { it in favPersp }) }
             .filter { it.second > 0 }
             .sortedWith(compareByDescending<Pair<Game, Int>> { it.second }.thenByDescending { it.first.stats.downloads }.thenByDescending { it.first.stats.popularity })
-            .map { it.first }.take(25).toList()
+            .map { it.first }.toList()
+        ranked.shuffledForYou(seed, 25, exclude)
     }
     // "Hot": the (at most) 4 ports with the most downloads over the past week.
     val hot = remember(catalog) {

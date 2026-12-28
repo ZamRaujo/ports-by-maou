@@ -109,6 +109,7 @@ import androidx.compose.material.icons.filled.Close
 import games.portsbymaou.app.driverTip
 import games.portsbymaou.app.UiState
 import games.portsbymaou.core.CompatFilter
+import games.portsbymaou.core.shuffledForYou
 import games.portsbymaou.core.filtered
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.setValue
@@ -184,7 +185,8 @@ fun UserScreen(
             .map { g -> g to (2 * g.systems().count { it in favSystems } + g.genres.count { it in favGenres } + g.perspectives.count { it in favPersp }) }
             .filter { it.second > 0 }
             .sortedWith(compareByDescending<Pair<games.portsbymaou.core.Game, Int>> { it.second }.thenByDescending { it.first.stats.downloads }.thenByDescending { it.first.stats.popularity })
-            .map { it.first }.take(20).toList()
+            .map { it.first }.toList()
+            .shuffledForYou(games.portsbymaou.core.AppOpenSeed.value xor catalog.version.hashCode().toLong() xor 0x5EEDL, 20)
     }
     val accent = SiteCyan
     var pickingDevice by remember { androidx.compose.runtime.mutableStateOf(false) }

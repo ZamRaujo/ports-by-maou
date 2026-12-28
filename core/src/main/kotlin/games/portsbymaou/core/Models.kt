@@ -57,6 +57,9 @@ data class PortRequirements(
 @Serializable
 data class Pricing(val price: Double = 0.0, val isGrátis: Boolean = true, val freeDemo: Boolean? = null)
 
+/** Random once per app process: reshuffles "Para você" on every app open. */
+object AppOpenSeed { val value: Long = kotlin.random.Random.nextLong() }
+
 /** Radar MAOU subcategories, in display order: projects that are not (yet) playable Android ports. */
 val RADAR_CATEGORIES: Map<String, String> = linkedMapOf(
     "outra-plataforma" to "Jogável em outra plataforma",

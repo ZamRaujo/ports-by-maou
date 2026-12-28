@@ -142,6 +142,17 @@ fun List<Game>.filtered(f: GameFilter): List<Game> {
     return if (f.descending()) asc.reversed() else asc
 }
 
+/**
+ * "Para você" shuffle: [this] is the ranked pool (best first); take a wide slice of it, drop [exclude]
+ * (featured/recent rails) when enough remain, then shuffle for real so the same ports don't sit on top
+ * every open. A new [seed] per app process (plus the catalog version) reshuffles each open/update.
+ */
+fun List<Game>.shuffledForYou(seed: Long, take: Int, exclude: Set<String> = emptySet()): List<Game> {
+    val pool = take(maxOf(take * 6, take))
+    val fresh = pool.filter { it.id !in exclude }
+    return (if (fresh.size >= take) fresh else pool).shuffled(kotlin.random.Random(seed)).take(take)
+}
+
 /** Systems present in the catalog, most common first. */
 fun List<Game>.systemCounts(): List<Pair<String, Int>> =
     filter { !it.flags.delisted }.flatMap { it.systems() }.groupingBy { it }.eachCount().toList()

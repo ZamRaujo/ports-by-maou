@@ -70,6 +70,16 @@ class SearchTest {
         assertEquals(0, all.filtered(GameFilter(radarCategories = setOf("arquivado"))).size)
     }
 
+    @Test fun `para voce shuffles a wide pool and avoids excluded rails`() {
+        val pool = (1..100).map { Game(id = "g$it", name = "G$it") }
+        val a = pool.shuffledForYou(seed = 1, take = 25, exclude = setOf("g1", "g2", "g3"))
+        val b = pool.shuffledForYou(seed = 2, take = 25, exclude = setOf("g1", "g2", "g3"))
+        assertEquals(25, a.size)
+        assertEquals(true, a.none { it.id in setOf("g1", "g2", "g3") })
+        assertEquals(true, a.map { it.id } != b.map { it.id }) // different open, different order
+        assertEquals(true, a.map { it.id } != pool.take(25).map { it.id }) // not the fixed top
+    }
+
     @Test fun `recent sort is newest added first, no-date last, ties keep catalog order`() {
         fun g(id: String, added: String?) = Game(id = id, name = id, dates = GameDates(added = added))
         val list = listOf(g("old-alpha", null), g("dec25-a", "2026-12-25"), g("dec28-a", "2026-12-28"),
