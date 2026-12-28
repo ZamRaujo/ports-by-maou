@@ -9,13 +9,13 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: ports-by-maou-debug-apk
-          run-id: 52321635243
+          run-id: 52378940791
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: apk
       - run: ls -R apk
       - run: |
           APK=$(find apk -name '*.apk' | head -n 1)
           echo "APK: $APK"
-          gh release create v0.4.4 "$APK" --title "Heavenly Ports By MAOU v0.4.4" --notes "Heavenly Ports By MAOU v0.4.4 - Radar MAOU no aplicativo (busca acha os 9, categoria separada), correção dos Adicionados recentemente, Para você mais aleatório, catálogo 1.175 portes + 9 no Radar. Baixe o APK abaixo."
+          gh release create v0.4.5 "$APK" --title "Heavenly Ports v0.4.5" --notes "Correções dos prints do MAOU: banner de destaques com altura fixa sem cobrir o nome verde, destaques sorteados do catálogo inteiro a cada abertura sem repetir, Para você aleatório de verdade, português 100%, fileiras alinhadas sem corte, aviso de atualização sem cobrir capas, contador inteiro e rótulos na barra inferior. Catálogo: 1.155 portes + 29 no Radar MAOU, sincronização automática com o site."
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
