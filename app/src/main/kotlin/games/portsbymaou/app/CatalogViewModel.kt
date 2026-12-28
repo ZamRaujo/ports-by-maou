@@ -58,7 +58,7 @@ class CatalogViewModel(
     private var lastSync = 0L
 
     /** Checks for a newer catalog if the last check is more than [maxAgeMs] old (the app coming back to the front). */
-    fun refreshIfStale(maxAgeMs: Long = 3 * 60 * 60_000L) {
+    fun refreshIfStale(maxAgeMs: Long = 5 * 60_000L) {
         if (lastSync != 0L && android.os.SystemClock.elapsedRealtime() - lastSync < maxAgeMs) return
         refresh()
     }

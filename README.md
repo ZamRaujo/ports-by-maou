@@ -23,7 +23,7 @@ O **Heavenly Ports** reúne os portes nativos em um só lugar: você navega pelo
 
 ## Recursos
 
-- **Catálogo com 1.184 portes**, atualizado automaticamente de hora em hora, sem precisar atualizar o APK.
+- **Catálogo com 1.184 portes**, atualizado automaticamente a cada poucos minutos, sem precisar atualizar o APK.
 - **Filtros clicáveis** por país (Brasil, China e Rússia primeiro), plataforma (PS2, PS1, PSP, PS Vita, SNES, Xbox, Atari e mais), gênero, sistema e controle.
 - **Instalador próprio**: o porte instala pelo Heavenly Ports, sem seletor de arquivos do Android.
 - **Relatos da comunidade**: avaliação, aparelho, processador e RAM de quem testou cada porte.
