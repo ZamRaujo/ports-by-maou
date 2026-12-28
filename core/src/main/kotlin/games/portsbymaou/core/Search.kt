@@ -80,12 +80,13 @@ data class GameFilter(
 
 fun <T> Set<T>.toggle(v: T): Set<T> = if (v in this) this - v else this + v
 
-/** Lowercase + strip accents so "pokemon" finds "Pokémon". */
+/** Lowercase + strip accents and punctuation so "pokemon" finds "Pokémon" and "nova" finds "N.O.V.A HD". */
 private val MARKS = Regex("\\p{M}+")
 private val SPACES = Regex("\\s+")
+private val PUNCT = Regex("[^\\p{L}\\p{N} ]+")
 
 fun foldForSearch(s: String): String =
-    Normalizer.normalize(s, Normalizer.Form.NFD).replace(MARKS, "").lowercase()
+    Normalizer.normalize(s, Normalizer.Form.NFD).replace(MARKS, "").lowercase().replace(PUNCT, "")
 
 /** Search words from a query, folded the same way as the text they're matched against. */
 fun searchTokens(query: String): List<String> = foldForSearch(query).split(SPACES).filter { it.isNotBlank() }
