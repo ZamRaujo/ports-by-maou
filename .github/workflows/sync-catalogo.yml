@@ -2,7 +2,12 @@ name: Sincronizar catalogo
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 * * * *'
+    # Quase instantâneo: confere o site a cada 5 minutos (mínimo do GitHub Actions).
+    # Se nada mudou, não commita nem republica — zero impacto no site e no app.
+    - cron: '*/5 * * * *'
+concurrency:
+  group: sync-catalogo
+  cancel-in-progress: false
 permissions:
   contents: write
   pages: write
@@ -21,20 +26,35 @@ jobs:
         run: |
           curl -s "$FONTE_CATALOGO" -o /tmp/fonte.html
           python3 tools/importar_catalogo.py /tmp/fonte.html
+      - name: Verificar mudancas
+        id: check
+        run: |
+          if git diff --quiet -- catalog-src; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Catalogo igual ao publicado; nada a fazer."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "Catalogo mudou; sincronizando."
+          fi
       - name: Commit se houver mudancas
+        if: steps.check.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git diff --cached --quiet || git commit -m "Catalogo sincronizado"
+          git add catalog-src
+          git commit -m "Catalogo sincronizado"
           git push || true
       - name: Gerar catalogo
+        if: steps.check.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         run: python3 tools/gerar_catalogo.py
       - uses: actions/configure-pages@v5
+        if: steps.check.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         with:
           enablement: true
       - uses: actions/upload-pages-artifact@v4
+        if: steps.check.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         with:
           path: catalog-dist
       - id: deployment
+        if: steps.check.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         uses: actions/deploy-pages@v4
