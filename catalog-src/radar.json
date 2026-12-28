@@ -313,5 +313,693 @@
   "badges": [
    "🧭 Radar MAOU"
   ]
+ },
+ {
+  "id": "motorstorm-arctic-edge",
+  "name": "MotorStorm: Arctic Edge",
+  "cover": "8470f3d890.webp",
+  "summary": "Recompilação de MotorStorm: Arctic Edge (PSP) com perfil Windows nativo (D3D12) — o README do perfil não menciona Android nem APK. Fica no Radar até existir porte Android jogável.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "EBOOT descifrado + árvore do disco extraída da sua cópia de PSP"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "EBOOT descifrado + árvore do disco extraída da sua cópia de PSP",
+  "dates": {},
+  "notes": "Pede: Windows (perfil nativo) — sem Android · Estado: Jogável em outra plataforma (Windows), sem Android · v0.2.0 de 2026-10-09",
+  "links": {
+   "github": {
+    "owner": "coole42-pixel",
+    "repo": "PSPRecomp-MSAE",
+    "url": "https://github.com/coole42-pixel/PSPRecomp-MSAE"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "outra-plataforma",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "jade-cocoon-story-of-the-tamamayu-jade-cocoon-on-bevy",
+  "name": "Jade Cocoon: Story of the Tamamayu — Jade Cocoon on Bevy",
+  "cover": "7f50c2ad19.webp",
+  "summary": "Reimplementação de engine em Rust/Bevy de Jade Cocoon: Story of the Tamamayu (PS1), com a história até o fim — mas só há build Windows x64, sem menção a Android/APK. Fica no Radar até existir porte Android jogável.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Disco europeu de Jade Cocoon (PS1, SLES-02201) em .bin MODE2/2352"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Disco europeu de Jade Cocoon (PS1, SLES-02201) em .bin MODE2/2352",
+  "dates": {},
+  "notes": "Pede: Windows x64 — sem Android · Estado: Jogável em outra plataforma (Windows), sem Android",
+  "links": {
+   "github": {
+    "owner": "ufodriverr",
+    "repo": "jade-cocoon-bevy-public-v1",
+    "url": "https://github.com/ufodriverr/jade-cocoon-bevy-public-v1"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "outra-plataforma",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "saru-get-you-saru-saru-daisakusen-ape-escape",
+  "name": "Saru Get You: Saru Saru Daisakusen (Ape Escape)",
+  "cover": "e912613578.webp",
+  "summary": "Recompilação de Saru Get You: Saru Saru Daisakusen (Ape Escape, PSP) ainda em desenvolvimento: segundo os requisitos do perfil, o APK tem só o launcher e ainda não instala o jogo. Fica no Radar até o APK jogar de verdade.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Sua ISO de PSP de Saru Get You: Saru Saru Daisakusen"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Sua ISO de PSP de Saru Get You: Saru Saru Daisakusen",
+  "dates": {},
+  "notes": "Pede: Android (versão mínima não declarada no projeto) — APK ainda só launcher · Estado: Em desenvolvimento — APK só launcher, ainda não instala o jogo · v0.3.1 de 2026-11-12",
+  "links": {
+   "github": {
+    "owner": "jackgllghr",
+    "repo": "bigmission-recomp",
+    "url": "https://github.com/jackgllghr/bigmission-recomp"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "em-desenvolvimento",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "drakengard",
+  "name": "Drakengard",
+  "cover": "b667ac0ae4.webp",
+  "summary": "Recompilação estática de Drakengard (PS2) em alpha de teste: builds anteriores rodaram a ~2–3 VSync/s com áudio falhando muito — na prática ainda não jogável em velocidade normal. Fica no Radar até rodar jogável.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "ISO USA 1.00 de Drakengard (PS2, SLUS-20732); importar pede ~4,1 GiB livres"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "ISO USA 1.00 de Drakengard (PS2, SLUS-20732); importar pede ~4,1 GiB livres",
+  "dates": {},
+  "notes": "Pede: Android 9+, ARM64 · Estado: Em desenvolvimento — alpha ainda não jogável em velocidade normal · v0.1.0-alpha.2 de 2026-12-03",
+  "links": {
+   "github": {
+    "owner": "malvino11-28",
+    "repo": "ANGRecompAndroid",
+    "url": "https://github.com/malvino11-28/ANGRecompAndroid"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "em-desenvolvimento",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "super-mario-world",
+  "name": "Super Mario World",
+  "cover": "8389ce4070.webp",
+  "summary": "Fork do SMW Remastered Plus (remaster de fã de Super Mario World) só para Windows/Linux (macOS não testado) — o README não menciona Android nem APK. Fica no Radar até existir porte Android jogável.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Sua ROM original de Super Mario Mundo (SNES)"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Sua ROM original de Super Mario World (SNES)",
+  "dates": {},
+  "notes": "Pede: Windows/Linux — sem Android · Estado: Jogável em outra plataforma (Windows/Linux), sem Android · v1.1 de 2026-03-22",
+  "links": {
+   "github": {
+    "owner": "BTFighter",
+    "repo": "Super-Mario-World-Remastered-Plus",
+    "url": "https://github.com/BTFighter/Super-Mario-World-Remastered-Plus"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "outra-plataforma",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "madagascar",
+  "name": "Madagascar",
+  "cover": "ec0200d726.webp",
+  "summary": "Madagascar (Xbox) recompilado para Nintendo Switch (kit de port) — não é porte Android. Fica no Radar até existir porte Android jogável.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Sua imagem de disco de Madagascar (Xbox)"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Sua imagem de disco de Madagascar (Xbox)",
+  "dates": {},
+  "notes": "Pede: Nintendo Switch — sem Android · Estado: Jogável em outra plataforma (Switch), sem Android · v0.1.8",
+  "links": {
+   "github": {
+    "owner": "Player124413",
+    "repo": "MADAGASCAR-ANDROID-PORT",
+    "url": "https://github.com/Player124413/MADAGASCAR-ANDROID-PORT"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "outra-plataforma",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "hyrule-warriors-age-of-calamity-aoc-native",
+  "name": "Hyrule Warriors: Age of Calamity — AoC Native",
+  "cover": "35d3f18163.webp",
+  "summary": "AoC Native: porte nativo de Hyrule Warriors: Age of Calamity (Switch 1.3.0) ainda em rota de desenvolvedor — \"developer route only\", o setup do app ainda não importa o jogo, então usuário comum não instala/joga pelo caminho normal. Fica no Radar até o setup funcionar.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Pasta do jogo preparada no PC a partir do seu dump 1.3.0"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Pasta do jogo preparada no PC a partir do seu dump 1.3.0",
+  "dates": {},
+  "notes": "Pede: Android 13+, ARM64, GPU Vulkan, só Snapdragon/Adreno — setup ainda não importa · Estado: Em desenvolvimento — beta só para desenvolvedores · hwaoc-v0.1.0-beta.2 de 2026-11-26",
+  "links": {
+   "github": {
+    "owner": "P1R4N351",
+    "repo": "hwaoc-android",
+    "url": "https://github.com/P1R4N351/hwaoc-android"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "em-desenvolvimento",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "tom-clancy-s-rainbow-six-3",
+  "name": "Tom Clancy's Rainbow Six 3",
+  "cover": "c5f773b31a.webp",
+  "summary": "Tom Clancy's Rainbow Six 3 (Xbox) recompilado só para Windows, macOS e Linux (Steam Deck incluído) — nenhuma menção a Android/APK na fonte. Fica no Radar até existir porte Android jogável.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Sua imagem .iso/.xiso, pasta do disco ou cópia de HD de console (releases por SHA-1)"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Sua imagem .iso/.xiso, pasta do disco ou cópia de HD de console (releases por SHA-1)",
+  "dates": {},
+  "notes": "Pede: Windows/macOS/Linux — sem Android · Estado: Jogável em outra plataforma, sem Android · v0.2 de 2026-10-27",
+  "links": {
+   "github": {
+    "owner": "phobos665",
+    "repo": "Rainbow-six-three-recomp",
+    "url": "https://github.com/phobos665/Rainbow-six-three-recomp"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "outra-plataforma",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "turok-evolution",
+  "name": "Turok: Evolution",
+  "cover": "833b191075.webp",
+  "summary": "Turok: Evolution (Xbox) recompilado só para Windows, macOS e Linux — sem Android na fonte. Fica no Radar até existir porte Android jogável.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Sua imagem .iso/.xiso do disco de Xbox"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Sua imagem .iso/.xiso do disco de Xbox",
+  "dates": {},
+  "notes": "Pede: Windows/macOS/Linux — sem Android · Estado: Jogável em outra plataforma, sem Android · v0.3.1 de 2026-10-27",
+  "links": {
+   "github": {
+    "owner": "phobos665",
+    "repo": "turok-evolution-recomp",
+    "url": "https://github.com/phobos665/turok-evolution-recomp"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "outra-plataforma",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "crash-of-the-titans",
+  "name": "Crash of the Titans",
+  "cover": "64d6141d14.webp",
+  "summary": "CrashRecomp: Crash of the Titans, Definitive Edition (PC) — recompilação para Windows 10/11 x64 com Vulkan 1.3 (Linux/Steam Deck em teste), zero menções a Android. Fica no Radar até existir porte Android jogável.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Sua cópia de Crash de the Titans (Xbox 360)"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Sua cópia de Crash of the Titans (Xbox 360)",
+  "dates": {},
+  "notes": "Pede: Windows 10/11 x64, Vulkan 1.3 — sem Android · Estado: Jogável em outra plataforma (PC), sem Android · v1.10.1 de 2026-10-31",
+  "links": {
+   "github": {
+    "owner": "VitoMiguelF",
+    "repo": "crashott-pc",
+    "url": "https://github.com/VitoMiguelF/crashott-pc"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "outra-plataforma",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "gta-v",
+  "name": "GTA V",
+  "cover": "91e96cd4cc.webp",
+  "summary": "GTA V: repositório sem código-fonte e README de promessas (engine nativa, downloader de assets, requisito contraditório), sem prova de porte jogável na fonte primária. Fica no Radar até existir prova de porte Android jogável.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Não confirmado na fonte (o projeto não pede arquivos do usuário no README)"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Não confirmado na fonte (o projeto não pede arquivos do usuário no README)",
+  "dates": {},
+  "notes": "Pede: Não confirmado na fonte · Estado: Em desenvolvimento/não confirmado — sem prova de porte jogável · Grand-V de 2026-11-08",
+  "links": {
+   "github": {
+    "owner": "WALID1618Y",
+    "repo": "GTA-V-android-PORT",
+    "url": "https://github.com/WALID1618Y/GTA-V-android-PORT"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "em-desenvolvimento",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "kung-fu-panda-recompiled",
+  "name": "Kung Fu Panda Recompiled",
+  "cover": "659d24d6bb.webp",
+  "summary": "Kung Fu Panda Recompiled: o marco atual é no PC (logos, título e attract loop via Vulkan) e a build Android é o próximo passo declarado — ainda não é porte Android jogável lançado. Alvo: AYN Thor Pro (Snapdragon 8 Gen 2, Android 13, Vulkan).",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Seu dump .iso de Kung Fu Panda (Xbox 360) na revisão suportada"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Seu dump .iso de Kung Fu Panda (Xbox 360) na revisão suportada",
+  "dates": {},
+  "notes": "Pede: Android ainda é o próximo passo (alvo AYN Thor Pro/Android 13/Vulkan) · Estado: Em desenvolvimento — build Android é o próximo passo · v0.0.1 de 2026-12-16",
+  "links": {
+   "github": {
+    "owner": "zapiltar",
+    "repo": "KungFuPandaRecomp",
+    "url": "https://github.com/zapiltar/KungFuPandaRecomp"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "em-desenvolvimento",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "spider-man-3",
+  "name": "Spider-Man 3",
+  "cover": "e0119e3d3e.webp",
+  "summary": "Spider-Man 3 (Xbox 360): build inicial Android que apenas inicia — renderiza título/menu, áudio e touch, passa do \"Press Start\"; gameplay não confirmado. Fica no Radar até o jogo ser jogável.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Arquivos extraídos do disco/ISO: default.xex, amalga.toc, packs/, movies/, sound/"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Arquivos extraídos do disco/ISO: default.xex, amalga.toc, packs/, movies/, sound/",
+  "dates": {},
+  "notes": "Pede: Android 10+ (minSdk 29), ARM64 ARMv8.2-A, Vulkan (testado num aparelho de topo) · Estado: Em desenvolvimento — só menu confirmado, gameplay não · v0.1.0 (build inicial)",
+  "links": {
+   "github": {
+    "owner": "davydovdaniil4406-prog",
+    "repo": "sm3-android-staticrecomp",
+    "url": "https://github.com/davydovdaniil4406-prog/sm3-android-staticrecomp"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "em-desenvolvimento",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "turok",
+  "name": "Turok",
+  "cover": "21cc4edfe7.webp",
+  "summary": "Turok (Xbox 360): o repositório do projeto e a conta do autor retornam 404 — link morto confirmado em 28/12/2026, sem fonte para confirmar nome, versão ou requisito. Fica no Radar como registro; se o projeto voltar, sobe pra lista principal.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Pasta de Turok (2008, Xbox 360) com default.xex (registro do card original)"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Pasta de Turok (2008, Xbox 360) com default.xex (registro do card original)",
+  "dates": {},
+  "notes": "Pede: Sem requisitos confirmados — projeto fora do ar · Estado: Arquivado — link não disponível (repo e conta 404)",
+  "links": {},
+  "packageName": null,
+  "radarCategory": "arquivado",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "grand-theft-auto-v",
+  "name": "Grand Theft Auto V",
+  "cover": "64c27055e3.webp",
+  "summary": "Grand Theft Auto V (PC/PS3/Xbox 360): ainda não há porte legítimo para Android. Os vídeos que circulam são de APK pirata com o jogo embutido — jogo embutido é pirataria, sem link de projeto aqui. Não baixe APK de GTA V de terceiros: risco de vírus e roubo de conta. Se surgir porte legítimo, este card sobe pra lista principal com o link do projeto.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Ainda não há o que trazer: nenhum porte legítimo pede sua cópia original por enquanto"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Ainda não há o que trazer: nenhum porte legítimo pede sua cópia original por enquanto",
+  "dates": {},
+  "notes": "Pede: Sem requisitos oficiais de porte · Estado: Em desenvolvimento/sem porte — nenhum porte legítimo até aqui; alerta anti-APK pirata mantido",
+  "links": {},
+  "packageName": null,
+  "radarCategory": "em-desenvolvimento",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "descent",
+  "name": "Descent",
+  "cover": "80ec65a176.jpg",
+  "summary": "Descent (DOS): o Descent-Mobile é um source port do Descent de DOS para Android/iOS, mas sem nenhuma release — não há APK pronto, só compilar o código no Android Studio com os seus arquivos. Fica no Radar até sair APK jogável; aí sobe pra lista principal.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Os arquivos DESCENT.HOG e DESCENT.PIG da sua cópia de DOS"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Os arquivos DESCENT.HOG e DESCENT.PIG da sua cópia de DOS",
+  "dates": {},
+  "notes": "Pede: Compilar por conta própria no Android Studio (testado em Android 6.0.1); sem APK pronto · Estado: Em desenvolvimento — 0 releases, só código-fonte",
+  "links": {
+   "github": {
+    "owner": "devint1",
+    "repo": "Descent-Mobile",
+    "url": "https://github.com/devint1/Descent-Mobile"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "em-desenvolvimento",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "3d-pinball-space-cadet",
+  "name": "3D Pinball: Space Cadet",
+  "cover": "1ca4cdf815.jpg",
+  "summary": "3D Pinball: Space Cadet (Windows): o projeto iscle/SpaceCadetPinball lista o Android como WIP e não tem nenhuma release publicada — ainda não é porte jogável no celular. Fica no Radar até sair APK/release Android.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Os recursos originais do seu Windows ou da versão Full Tilt"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Os recursos originais do seu Windows ou da versão Full Tilt",
+  "dates": {},
+  "notes": "Pede: Compilar o projeto por conta própria; Android em andamento (WIP), sem APK pronto · Estado: Em desenvolvimento — Android WIP, nenhuma release",
+  "links": {
+   "github": {
+    "owner": "iscle",
+    "repo": "SpaceCadetPinball",
+    "url": "https://github.com/iscle/SpaceCadetPinball"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "em-desenvolvimento",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "dungeon-master-firestaff",
+  "name": "Dungeon Master — Firestaff",
+  "cover": "d6c5c88a44.webp",
+  "summary": "Dungeon Master — Firestaff: motor novo para Dungeon Master, Chaos Strikes Back, Dungeon Master II e Nexus (edições DOS, Atari ST, Amiga, FM Towns, Mac e Saturn), mas só com builds de computador (CMake/SDL3, Linux e macOS) — o README não menciona Android nem APK, e a campanha do DM1 ainda não fecha sem assistência. Versão atual v3.0.603 (23/12/2026). Fica no Radar até existir versão Android.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Sua mídia original do jogo; nada do jogo vem embutido"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Sua mídia original do jogo; nada do jogo vem embutido",
+  "dates": {},
+  "notes": "Pede: Computador (Linux/macOS) — sem Android · Estado: Jogável em outra plataforma (computador), sem Android; campanha DM1 parcial",
+  "links": {
+   "github": {
+    "owner": "yeager",
+    "repo": "firestaff",
+    "url": "https://github.com/yeager/firestaff"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "outra-plataforma",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "lightning-returns-final-fantasy-xiii-weissrecomp-pc",
+  "name": "Lightning Returns: Final Fantasy XIII — WeissRecomp (PC)",
+  "cover": "aa1181cab3.webp",
+  "summary": "Lightning Returns: Final Fantasy XIII — WeissRecomp: recompilação da versão de PC só para Windows, Linux e macOS. O README diz literalmente que não há build Android (\"There is no Android build of WeissRecomp\"), diferente dos irmãos WhiteRecomp e AlbaRecomp. Versão atual v13 (dez/2026). Fica no Radar até existir versão Android.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Sua cópia da Steam do jogo"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Sua cópia da Steam do jogo",
+  "dates": {},
+  "notes": "Pede: Computador (Windows/Linux/macOS) — sem Android · Estado: Jogável em outra plataforma (computador), sem Android",
+  "links": {
+   "github": {
+    "owner": "ps4star",
+    "repo": "WeissRecomp",
+    "url": "https://github.com/ps4star/WeissRecomp"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "outra-plataforma",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "dante-s-inferno-hell-s-gate",
+  "name": "Dante's Inferno — Hell's Gate",
+  "cover": "f8bf07bf24.webp",
+  "summary": "Dante's Inferno — Hell's Gate: porte de PC (Windows/Linux) recompilado do Xbox 360, jogável do início ao fim com saves e DLC, em qualquer resolução. O README do projeto não menciona Android nem APK — as afirmações de Android do card antigo não têm fonte primária. Fica no Radar até existir versão Android confirmada; aí sobe pra lista principal.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Seu ISO do Xbox 360 (o instalador extrai)"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Seu ISO do Xbox 360 (o instalador extrai)",
+  "dates": {},
+  "notes": "Pede: Computador (Windows/Linux) — sem Android confirmado · Estado: Jogável em outra plataforma (computador), sem Android confirmado",
+  "links": {
+   "github": {
+    "owner": "florinp93",
+    "repo": "hells-gate-recomp",
+    "url": "https://github.com/florinp93/hells-gate-recomp"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "outra-plataforma",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
  }
 ]

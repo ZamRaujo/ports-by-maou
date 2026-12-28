@@ -3,13 +3,13 @@
   "id": "pc",
   "name": "PC",
   "gamesPlatformLabel": "PC",
-  "description": "386 portes de PC no catálogo."
+  "description": "384 portes de PC no catálogo."
  },
  {
   "id": "xbox-360",
   "name": "Xbox 360",
   "gamesPlatformLabel": "Xbox 360",
-  "description": "107 portes de Xbox 360 no catálogo."
+  "description": "100 portes de Xbox 360 no catálogo."
  },
  {
   "id": "switch",
@@ -21,13 +21,13 @@
   "id": "xbox",
   "name": "Xbox",
   "gamesPlatformLabel": "Xbox",
-  "description": "47 portes de Xbox no catálogo."
+  "description": "45 portes de Xbox no catálogo."
  },
  {
   "id": "playstation-2",
   "name": "PlayStation 2",
   "gamesPlatformLabel": "PlayStation 2",
-  "description": "37 portes de PlayStation 2 no catálogo."
+  "description": "35 portes de PlayStation 2 no catálogo."
  },
  {
   "id": "nintendo-64",
@@ -42,16 +42,16 @@
   "description": "35 portes de DOS no catálogo."
  },
  {
-  "id": "playstation",
-  "name": "PlayStation",
-  "gamesPlatformLabel": "PlayStation",
-  "description": "31 portes de PlayStation no catálogo."
- },
- {
   "id": "gamecube",
   "name": "GameCube",
   "gamesPlatformLabel": "GameCube",
   "description": "29 portes de GameCube no catálogo."
+ },
+ {
+  "id": "playstation",
+  "name": "PlayStation",
+  "gamesPlatformLabel": "PlayStation",
+  "description": "28 portes de PlayStation no catálogo."
  },
  {
   "id": "android",
@@ -66,16 +66,16 @@
   "description": "27 portes de Game Boy Advance no catálogo."
  },
  {
-  "id": "psp",
-  "name": "PSP",
-  "gamesPlatformLabel": "PSP",
-  "description": "25 portes de PSP no catálogo."
- },
- {
   "id": "super-nintendo",
   "name": "Super Nintendo",
   "gamesPlatformLabel": "Super Nintendo",
-  "description": "23 portes de Super Nintendo no catálogo."
+  "description": "22 portes de Super Nintendo no catálogo."
+ },
+ {
+  "id": "psp",
+  "name": "PSP",
+  "gamesPlatformLabel": "PSP",
+  "description": "21 portes de PSP no catálogo."
  },
  {
   "id": "outra",
@@ -120,22 +120,22 @@
   "description": "13 portes de Wii no catálogo."
  },
  {
-  "id": "playstation-4",
-  "name": "PlayStation 4",
-  "gamesPlatformLabel": "PlayStation 4",
-  "description": "12 portes de PlayStation 4 no catálogo."
- },
- {
   "id": "mega-drive",
   "name": "Mega Drive",
   "gamesPlatformLabel": "Mega Drive",
   "description": "12 portes de Mega Drive no catálogo."
  },
  {
+  "id": "playstation-4",
+  "name": "PlayStation 4",
+  "gamesPlatformLabel": "PlayStation 4",
+  "description": "11 portes de PlayStation 4 no catálogo."
+ },
+ {
   "id": "nintendo-3ds",
   "name": "Nintendo 3DS",
   "gamesPlatformLabel": "Nintendo 3DS",
-  "description": "10 portes de Nintendo 3DS no catálogo."
+  "description": "11 portes de Nintendo 3DS no catálogo."
  },
  {
   "id": "game-boy-color",
@@ -150,16 +150,16 @@
   "description": "9 portes de Java ME (J2ME) no catálogo."
  },
  {
+  "id": "ps-vita",
+  "name": "PS Vita",
+  "gamesPlatformLabel": "PS Vita",
+  "description": "9 portes de PS Vita no catálogo."
+ },
+ {
   "id": "wii-u",
   "name": "Wii U",
   "gamesPlatformLabel": "Wii U",
   "description": "9 portes de Wii U no catálogo."
- },
- {
-  "id": "ps-vita",
-  "name": "PS Vita",
-  "gamesPlatformLabel": "PS Vita",
-  "description": "8 portes de PS Vita no catálogo."
  },
  {
   "id": "switch-2",
@@ -234,6 +234,12 @@
   "description": "4 portes de Game Boy no catálogo."
  },
  {
+  "id": "ps3",
+  "name": "PS3",
+  "gamesPlatformLabel": "PS3",
+  "description": "4 portes de PS3 no catálogo."
+ },
+ {
   "id": "snes",
   "name": "SNES",
   "gamesPlatformLabel": "SNES",
@@ -262,12 +268,6 @@
   "name": "Web",
   "gamesPlatformLabel": "Web",
   "description": "3 portes de Web no catálogo."
- },
- {
-  "id": "ps3",
-  "name": "PS3",
-  "gamesPlatformLabel": "PS3",
-  "description": "3 portes de PS3 no catálogo."
  },
  {
   "id": "macos",
@@ -334,6 +334,12 @@
   "name": "Game Gear",
   "gamesPlatformLabel": "Game Gear",
   "description": "1 portes de Game Gear no catálogo."
+ },
+ {
+  "id": "pc-xbox-360",
+  "name": "PC / Xbox 360",
+  "gamesPlatformLabel": "PC / Xbox 360",
+  "description": "1 portes de PC / Xbox 360 no catálogo."
  },
  {
   "id": "xbox-360-xbox-live-arcade",
@@ -420,10 +426,10 @@
   "description": "1 portes de Game Boy / Game Boy Color / Game Boy Advance no catálogo."
  },
  {
-  "id": "ps-vita-pc-pc",
-  "name": "PS Vita|pc:PC",
-  "gamesPlatformLabel": "PS Vita|pc:PC",
-  "description": "1 portes de PS Vita|pc:PC no catálogo."
+  "id": "pc-dos",
+  "name": "PC (DOS)",
+  "gamesPlatformLabel": "PC (DOS)",
+  "description": "1 portes de PC (DOS) no catálogo."
  },
  {
   "id": "gba-homebrew",
@@ -444,10 +450,10 @@
   "description": "1 portes de Amiga CD no catálogo."
  },
  {
-  "id": "atari-st-amiga",
-  "name": "Atari ST/Amiga",
-  "gamesPlatformLabel": "Atari ST/Amiga",
-  "description": "1 portes de Atari ST/Amiga no catálogo."
+  "id": "psp-ps2-retro-3ds",
+  "name": "PSP/PS2|retro:3DS",
+  "gamesPlatformLabel": "PSP/PS2|retro:3DS",
+  "description": "1 portes de PSP/PS2|retro:3DS no catálogo."
  },
  {
   "id": "linux",
@@ -456,22 +462,10 @@
   "description": "1 portes de Linux no catálogo."
  },
  {
-  "id": "pc-switch-switch",
-  "name": "PC|switch:Switch",
-  "gamesPlatformLabel": "PC|switch:Switch",
-  "description": "1 portes de PC|switch:Switch no catálogo."
- },
- {
   "id": "arcade-taito-type-x-x2",
   "name": "Arcade Taito Type X/X2",
   "gamesPlatformLabel": "Arcade Taito Type X/X2",
   "description": "1 portes de Arcade Taito Type X/X2 no catálogo."
- },
- {
-  "id": "xbox-360-pc-pc-ps-ps4",
-  "name": "Xbox 360|pc:PC|ps:PS4",
-  "gamesPlatformLabel": "Xbox 360|pc:PC|ps:PS4",
-  "description": "1 portes de Xbox 360|pc:PC|ps:PS4 no catálogo."
  },
  {
   "id": "ps2-xbox-xbox-pc-pc",
