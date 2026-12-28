@@ -1,6 +1,8 @@
 package games.portsbymaou.app.ui
 
 import games.portsbymaou.core.isPremium
+import games.portsbymaou.core.isRadar
+import games.portsbymaou.core.radarLabel
 import games.portsbymaou.app.Potato
 import androidx.compose.ui.graphics.graphicsLayer
 import kotlinx.coroutines.launch
@@ -78,6 +80,7 @@ val CardShape = RoundedCornerShape(12.dp)
 /** Wording matches the website's labels. */
 @Composable
 fun statusLabel(g: Game): Pair<String, Color>? = when {
+    g.isRadar -> g.radarLabel() to SiteAmber
     g.flags.delisted -> "Removido" to Muted
     g.isPremium -> "Premium" to SiteAmber
     g.port.readyToRun == true -> "Pronto para jogar" to Good

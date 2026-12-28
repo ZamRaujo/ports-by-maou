@@ -1,6 +1,8 @@
 package games.portsbymaou.app.ui
 
 import games.portsbymaou.core.isPremium
+import games.portsbymaou.core.isRadar
+import games.portsbymaou.core.radarLabel
 import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.PaddingValues
@@ -209,10 +211,12 @@ fun GameDetailScreen(
                 horizontalArrangement = if (centred) Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally) else Arrangement.spacedBy(6.dp),
                 verticalArrangement = Arrangement.spacedBy(6.dp),
             ) {
+                if (game.isRadar) StatusPill(game.radarLabel(), SiteAmber, onClick = { onFilterGames { it.copy(radarCategories = setOf(game.radarCategory!!)) } })
                 if (game.flags.delisted) StatusPill("Removido", Muted)
                 if (premium) StatusPill("Premium", SiteAmber)
                 // Tags open the Games tab filtered by them (tap, or A with a controller).
                 when {
+                    game.isRadar -> Unit // not an Android port: no ready/files pill
                     game.port.readyToRun == false -> StatusPill("Precisa dos arquivos do jogo", Pink, onClick = { onFilterGames { it.copy(requiresFilesOnly = true) } })
                     game.port.readyToRun == true && !premium -> StatusPill("Pronto para jogar", Good, onClick = { onFilterGames { it.copy(readyToRunOnly = true) } })
                 }
@@ -245,7 +249,7 @@ fun GameDetailScreen(
                         game.developer?.let { Text("por $it", color = Muted, fontSize = 13.sp, maxLines = 1, overflow = TextOverflow.Ellipsis) }
                         chips(false)
                         Spacer(Modifier.height(12.dp))
-                        HeaderStats(game, gameReports.size, reportAverage, onCompat = toCompat, onFiles = toFiles)
+                        if (!game.isRadar) HeaderStats(game, gameReports.size, reportAverage, onCompat = toCompat, onFiles = toFiles)
                     }
                 }
             } else {
@@ -267,20 +271,28 @@ fun GameDetailScreen(
         Column(Modifier.padding(horizontal = if (landscape) 24.dp else 16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
             // ---- Stats (portrait; landscape has them beside the cover): community rating, how it runs (tap for the
             // reports), and game files or the Android version.
-            if (!landscape) Box(fadeIn) { HeaderStats(game, gameReports.size, reportAverage, onCompat = toCompat, onFiles = toFiles) }
+            if (!landscape && !game.isRadar) Box(fadeIn) { HeaderStats(game, gameReports.size, reportAverage, onCompat = toCompat, onFiles = toFiles) }
 
             // ---- Outro versions of this port (e.g. two developers' ports of the same game): a toggle to jump between them.
-            VersionToggle(game, catalog, onOpenGame, onCompare = { toCompare(false) })
+            if (!game.isRadar) VersionToggle(game, catalog, onOpenGame, onCompare = { toCompare(false) })
 
             Column(fadeIn, verticalArrangement = Arrangement.spacedBy(14.dp)) {
             // ---- Get it
             Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(CardBg).padding(14.dp), verticalArrangement = Arrangement.spacedBy(10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                if (game.isRadar) {
+                    Text("🧭 Radar MAOU — ainda não é porte Android jogável. Fica guardado aqui como no site; se virar porte de verdade, sobe pra lista principal.",
+                        fontSize = 13.sp, color = Muted, textAlign = TextAlign.Center)
+                }
                 FlowRow(
                     Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
                     verticalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
-                    if (installedLabel != null && installedPackage != null) {
+                    if (game.isRadar) {
+                        // Not an Android port: no install button, just the project link (same as the site).
+                        val projectUrl = game.links.github?.url ?: game.links.source
+                        if (projectUrl != null) GradientButton("Link do projeto", { context.openUrl(projectUrl) })
+                    } else if (installedLabel != null && installedPackage != null) {
                         // Already neste aparelho: the main button plays it.
                         GradientButton("Jogar", { if (!context.launchApp(installedPackage)) onLinkInstalled(null) })
                         // A newer release of the installed port: update it right here (between Play and Source). The
@@ -322,7 +334,7 @@ fun GameDetailScreen(
                     }
                     // Uninstall (installed ports): last in the row, after Source and Obtainium, as a quiet outlined
                     // button. It asks first (with a tick box) before Android's own uninstaller.
-                    if (installedLabel != null && installedPackage != null) {
+                    if (!game.isRadar && installedLabel != null && installedPackage != null) {
                         var uninstalling by remember(game.id) { mutableStateOf(false) }
                         val unShape = RoundedCornerShape(12.dp)
                         Box(
@@ -345,7 +357,7 @@ fun GameDetailScreen(
                             modifier = Modifier.clip(RoundedCornerShape(50)).padFocus(RoundedCornerShape(50)).clickable(onClick = onUndoReject).padding(horizontal = 8.dp, vertical = 4.dp))
                     }
                 }
-                if (game.links.download != null || playUrl != null || installedLabel != null) {
+                if (!game.isRadar && (game.links.download != null || playUrl != null || installedLabel != null)) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         if (installedLabel != null) {
                             Text("Instalado como $installedLabel", fontSize = 13.sp, color = Good)
@@ -391,30 +403,33 @@ fun GameDetailScreen(
             // port is installed) the game files wizard.
             val filesHere = game.needsGameFiles()
             val markFiles = Modifier.onGloballyPositioned { filesTop[0] = it.positionInRoot().y + pageScroll.value.toFloat() }
-            Box(if (filesHere) Modifier else markFiles) { RequirementsCard(game, device) }
+            if (!game.isRadar) Box(if (filesHere) Modifier else markFiles) { RequirementsCard(game, device) }
             val mentionsDriver = listOfNotNull(game.installSummary, game.notes).any { it.contains("driver", true) || it.contains("turnip", true) } ||
                 game.port.methods.any { it.contains("wrapper", true) || it.contains("emulat", true) }
             val tip = remember(device, games.portsbymaou.app.TurnipDrivers.picks) { device?.driverTip() }
-            if (mentionsDriver && tip != null) DriverCard(tip.headline, tip.body, tip.linkLabel, tip.url, tip.altLabel, tip.altUrl)
+            if (!game.isRadar && mentionsDriver && tip != null) DriverCard(tip.headline, tip.body, tip.linkLabel, tip.url, tip.altLabel, tip.altUrl)
             // Shown before installing too, so you know whether you have the game files first.
-            if (filesHere) Box(markFiles) { GameFilesCard(game, installedPackage?.takeIf { installedLabel != null }) }
+            if (!game.isRadar && filesHere) Box(markFiles) { GameFilesCard(game, installedPackage?.takeIf { installedLabel != null }) }
 
             game.installSummary?.let {
-                InfoCard("Como instalar") { MarkdownText(it) }
+                InfoCard(if (game.isRadar) "Você traz" else "Como instalar") { MarkdownText(it) }
+            }
+            if (game.isRadar) game.notes?.let {
+                InfoCard("Estado") { MarkdownText(it) }
             }
 
             Deferred {
             Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
             // ---- Releases from GitHub
-            game.links.github?.let { ReleasesCard(it, game, installedPackage?.takeIf { installedLabel != null }) }
+            if (!game.isRadar) game.links.github?.let { ReleasesCard(it, game, installedPackage?.takeIf { installedLabel != null }) }
 
             // ---- Compatibility
-            Box(Modifier.onGloballyPositioned { compatTop[0] = it.positionInRoot().y + pageScroll.value.toFloat() }) {
+            if (!game.isRadar) Box(Modifier.onGloballyPositioned { compatTop[0] = it.positionInRoot().y + pageScroll.value.toFloat() }) {
                 CompatibilityCard(game, catalog, onReport, compatFocus, device)
             }
 
             // ---- Outro ports of the same game
-            Box(Modifier.onGloballyPositioned { compareTop[0] = it.positionInRoot().y + pageScroll.value.toFloat() }) {
+            if (!game.isRadar) Box(Modifier.onGloballyPositioned { compareTop[0] = it.positionInRoot().y + pageScroll.value.toFloat() }) {
                 CompareCard(game, catalog, onOpenGame)
             }
 

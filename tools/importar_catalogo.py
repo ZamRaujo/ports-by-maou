@@ -52,9 +52,15 @@ if _old.exists():
             if _gh:
                 _old_pkg[f"gh:{_gh.get('owner','').lower()}/{_gh.get('repo','').lower()}"] = _g["packageName"]
 
-cards = re.findall(r'<article class="card"([^>]*)>(.*?)</article>', t, re.S)
-games, seen = [], set()
-for attrs, body in cards:
+# Cards principais e cards do Radar MAOU (class="card radar", data-cat="radar <subcategoria>"):
+# o Radar vai pra catalog-src/radar.json, fora da contagem principal de portes.
+cards = re.findall(r'<article class="card( radar)?"([^>]*)>(.*?)</article>', t, re.S)
+games, radar, seen = [], [], set()
+for is_radar, attrs, body in cards:
+    radar_cat = None
+    if is_radar:
+        m = re.search(r'data-cat="radar ([^"]+)"', attrs)
+        radar_cat = m.group(1) if m else "arquivado"
     name = clean((re.search(r"<h3>(.*?)</h3>", body, re.S) or [None, ""])[1])
     if not name:
         continue
@@ -69,6 +75,14 @@ for attrs, body in cards:
     genres = [GENRES[g] for g in re.split(r"[-_ ]+", genre.lower()) if g in GENRES]
     plat = (re.search(r'data-plat-detail="[^:"]+:([^"]+)"', attrs) or [None, ""])[1]
     country = COUNTRIES.get((re.search(r'data-country="([^"]+)"', attrs) or [None, ""])[1])
+    # Selo do card: "NOVO · na lista em 28 dez 2026 · v1.2.0 — 2026-12-24" -> dates.added/lastRelease.
+    # Sem isso o app ordenava "Adicionados recentemente" pelo nome (todas as datas vazias).
+    _meses = {"jan":1,"fev":2,"mar":3,"abr":4,"mai":5,"jun":6,"jul":7,"ago":8,"set":9,"out":10,"nov":11,"dez":12}
+    _badge = clean((re.search(r'class="badge[^"]*">(.*?)</span>', body, re.S) or [None,""])[1])
+    _m = re.search(r"na lista em (\d{1,2}) (\w{3}) (\d{4})", _badge)
+    _added = f"{_m.group(3)}-{_meses.get(_m.group(2).lower(),1):02d}-{int(_m.group(1)):02d}" if _m else None
+    _rel = re.search(r"—\s*(\d{4}-\d{2}-\d{2})", _badge)
+    dates = {k:v for k,v in (("added",_added),("lastRelease",_rel.group(1) if _rel else None)) if v}
     facts = {}
     for label, val in re.findall(r"<li><strong>([^<]+)</strong>\s*(.*?)</li>", body, re.S):
         facts[clean(label).rstrip(":")] = clean(val)
@@ -83,26 +97,36 @@ for attrs, body in cards:
         if ext:
             links["source"] = ext.group(1)
     notes = " · ".join(f"{k}: {v}" for k, v in facts.items() if k in ("Pede", "Estado", "⚠️ Alerta"))
-    games.append({
+    item = {
         "id": gid, "name": name,
         "cover": img.group(1) if img else None,
         "summary": summary or None,
         "genres": genres,
         "platforms": [plat] if plat else [],
         "country": country,
-        "port": {"type": "Não oficial", "readyToRun": False,
+        "port": {"type": "Não oficial", "readyToRun": None if radar_cat else False,
                  "requiresGameFiles": [traduzir_requer(facts["Você traz"])] if "Você traz" in facts else []},
         "pricing": {"price": 0, "isFree": True},
         "installSummary": facts.get("Você traz"),
+        "dates": dates,
         "notes": notes or None,
         "links": links,
         "packageName": _old_pkg.get(gid) or (_old_pkg.get(f"gh:{links['github']['owner'].lower()}/{links['github']['repo'].lower()}") if links.get("github") else None),
-    })
+    }
+    if radar_cat:
+        item["radarCategory"] = radar_cat
+        item["badges"] = ["🧭 Radar MAOU"]
+        radar.append(item)
+    else:
+        games.append(item)
 
 out = root / "catalog-src" / "games.json"
 out.write_text(json.dumps(games, ensure_ascii=False, indent=1))
+(root / "catalog-src" / "radar.json").write_text(json.dumps(radar, ensure_ascii=False, indent=1))
 com_gh = sum(1 for g in games if g["links"].get("github"))
 print(f"{len(games)} portes importados, {com_gh} com GitHub, {len(games)-com_gh} só com link do projeto")
+from collections import Counter as _Counter
+print(f"{len(radar)} no Radar MAOU: {dict(_Counter(g['radarCategory'] for g in radar))}")
 
 
 # Plataformas e coleções sempre a partir da lista atual (não ficam presas numa lista antiga).

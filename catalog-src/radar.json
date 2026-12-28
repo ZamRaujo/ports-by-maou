@@ -1,0 +1,317 @@
+[
+ {
+  "id": "adventure-time-card-wars-kingdom",
+  "name": "Adventure Time: Card Wars Kingdom",
+  "cover": "1667ae5e25.webp",
+  "summary": "Porte de Adventure Time: Card Wars Kingdom para PC (Windows, Mac e Linux, com online) — não tem versão Android. Fica no Radar até existir porte Android jogável.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Confira os arquivos necessários na página do projeto"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Confira os arquivos necessários na página do projeto",
+  "dates": {},
+  "notes": "Pede: PC (Windows/Mac/Linux) — sem Android · Estado: Jogável em outra plataforma (PC), sem Android",
+  "links": {
+   "github": {
+    "owner": "shishkabob27",
+    "repo": "CardWarsKingdom",
+    "url": "https://github.com/shishkabob27/CardWarsKingdom"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "outra-plataforma",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "virtua-racing-linked",
+  "name": "Virtua Racing Linked",
+  "cover": "66ea8ea5a9.webp",
+  "summary": "Recompilação de Virtua Racing (arcade Model 1) para PS Vita, com corridas em rede para 2–8 jogadores. No Android só existe o Race Room, que hospeda a sala — não é o jogo jogável no celular.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Seus dumps de arcade: vr.zip e model1io.zip"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Seus dumps de arcade: vr.zip e model1io.zip",
+  "dates": {},
+  "notes": "Pede: PS Vita (você compila o VPK no PC a partir dos dumps) · Estado: Jogável no PS Vita; Android só hospeda sala (Race Room)",
+  "links": {
+   "github": {
+    "owner": "caderbyshire",
+    "repo": "virtua-racing-vita",
+    "url": "https://github.com/caderbyshire/virtua-racing-vita"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "outra-plataforma",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "star-wars-empire-at-war-browser-edition-navegador-windows",
+  "name": "Star Wars: Empire at War — Browser Edition (navegador/Windows)",
+  "cover": "6aea489777.webp",
+  "summary": "Engine nova de Star Wars: Empire at War e Forces of Corruption que roda no navegador (recomendado Chrome/Edge/Firefox no computador) e em app Windows, lendo a sua cópia Gold Pack. Android não é canal de distribuição citado — APK não confirmado como lançamento.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Pasta da sua cópia Gold Pack de Empire at War"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Pasta da sua cópia Gold Pack de Empire at War",
+  "dates": {},
+  "notes": "Pede: Navegador no computador ou Windows — APK Android não confirmado · Estado: Jogável no navegador/Windows; sem lançamento Android confirmado · v0.1.50 de 2026-12-17",
+  "links": {
+   "github": {
+    "owner": "Glenn332",
+    "repo": "Empire-At-War-Browser-Edition",
+    "url": "https://github.com/Glenn332/Empire-At-War-Browser-Edition"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "outra-plataforma",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "n-o-v-a-hd",
+  "name": "N.O.V.A HD",
+  "cover": "4cdf7519d6.webp",
+  "summary": "Ferramentas de recompilação estática do executável iPad de N.O.V.A. HD. O próprio projeto marca o APK Android como “not started” — ainda não é porte jogável.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Sua cópia .ipa do jogo (iPad)"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Sua cópia .ipa do jogo (iPad)",
+  "dates": {},
+  "notes": "Pede: Sem APK Android por ora (requisito não existe ainda) · Estado: Em desenvolvimento — APK Android “not started”, sem lançamento jogável",
+  "links": {
+   "github": {
+    "owner": "Noamcelermajer",
+    "repo": "NOVAHD_sc",
+    "url": "https://github.com/Noamcelermajer/NOVAHD_sc"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "em-desenvolvimento",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "far-cry-2",
+  "name": "Far Cry 2",
+  "cover": "6b11427b1e.webp",
+  "summary": "Projeto experimental de Far Cry 2 no Android. O README avisa: “not a playable release yet” — os APKs completos são privados e não há release pública pra baixar e jogar.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Sua pasta de PC do Far Cry 2 (Fortune's Edition 1.03, com bin e Data_Win32)"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Sua pasta de PC do Far Cry 2 (Fortune's Edition 1.03, com bin e Data_Win32)",
+  "dates": {},
+  "notes": "Pede: Android ARM64 (versão mínima não declarada no projeto) · Estado: Em desenvolvimento — sem release pública jogável",
+  "links": {
+   "github": {
+    "owner": "deivid22srk",
+    "repo": "FarCry2_Android",
+    "url": "https://github.com/deivid22srk/FarCry2_Android"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "em-desenvolvimento",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "ultimate-spider-man-2005",
+  "name": "Ultimate Spider-Man (2005)",
+  "cover": "dac447ffa2.webp",
+  "summary": "Projeto de Ultimate Spider-Man (2005) no Android que o próprio README descreve como “not a working port yet” — ainda não é jogável.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Seus arquivos de PC do jogo (2005, v1.0.0.1)"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Seus arquivos de PC do jogo (2005, v1.0.0.1)",
+  "dates": {},
+  "notes": "Pede: Android 9+, Vulkan 1.1, 3 GB de RAM, ~7 GB livres · Estado: Em desenvolvimento — porte ainda não funcional",
+  "links": {
+   "github": {
+    "owner": "deivid22srk",
+    "repo": "Ultimate_Spider_Man_Android",
+    "url": "https://github.com/deivid22srk/Ultimate_Spider_Man_Android"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "em-desenvolvimento",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "star-wars-battlefront-battlefront-eternal",
+  "name": "Star Wars: Battlefront — Battlefront Eternal",
+  "cover": "a123b2efbc.webp",
+  "summary": "Motor Rust de código aberto para Star Wars: Battlefront (2004) e Battlefront II (2005), hoje com previews para Windows/Linux e o Battlefront II ainda planejado. O README não menciona Android.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Sua cópia Steam/GOG do Battlefront ou Battlefront II"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Sua cópia Steam/GOG do Battlefront ou Battlefront II",
+  "dates": {},
+  "notes": "Pede: Windows/Linux (preview) — sem Android no README · Estado: Em desenvolvimento — sem versão Android anunciada · já em v0.1.2R",
+  "links": {
+   "github": {
+    "owner": "KameradIngvarr",
+    "repo": "battlefront-android-eternal",
+    "url": "https://github.com/KameradIngvarr/battlefront-android-eternal"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "em-desenvolvimento",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "the-ur-quan-masters",
+  "name": "The Ur-Quan Masters",
+  "cover": "558d3c877b.webp",
+  "summary": "MegaMod de The Ur-Quan Masters em repositório arquivado, sem menção a Android ou APK. Guardado no Radar como registro, fora da lista de portes Android.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Confira os arquivos necessários na página do projeto"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Confira os arquivos necessários na página do projeto",
+  "dates": {},
+  "notes": "Pede: Sem Android (projeto arquivado) · Estado: Arquivado — sem porte Android",
+  "links": {
+   "github": {
+    "owner": "JHGuitarFreak",
+    "repo": "UQM-MegaMod-Archived",
+    "url": "https://github.com/JHGuitarFreak/UQM-MegaMod-Archived"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "arquivado",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ },
+ {
+  "id": "sonic-mania-engine-retro-engine-v5-rsdkv5-decompilacao",
+  "name": "Sonic Mania — engine Retro Engine v5 (RSDKv5, decompilação)",
+  "cover": "93df9640d8.webp",
+  "summary": "Decompilação da engine Retro Engine v5/v5U — não é um porte jogável do Sonic Mania (o próprio projeto manda quem quer o jogo ao repo Sonic Mania Decompilation). Sem releases no repo.",
+  "genres": [],
+  "platforms": [],
+  "country": null,
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": null,
+   "requiresGameFiles": [
+    "Nada jogável por este repo (é só a engine decompilada)"
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "Nada jogável por este repo (é só a engine decompilada)",
+  "dates": {},
+  "notes": "Pede: Versão mínima não declarada no projeto · Estado: Engine decompilada, sem lançamento jogável (selo v1.1.1 não confirmado na fonte)",
+  "links": {
+   "github": {
+    "owner": "RSDKModding",
+    "repo": "RSDKv5-Decompilation",
+    "url": "https://github.com/RSDKModding/RSDKv5-Decompilation"
+   }
+  },
+  "packageName": null,
+  "radarCategory": "arquivado",
+  "badges": [
+   "🧭 Radar MAOU"
+  ]
+ }
+]

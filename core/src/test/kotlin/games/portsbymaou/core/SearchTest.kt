@@ -58,4 +58,23 @@ class SearchTest {
         assertEquals(0, GameFilter(query = "x", sort = GameSort.Name).activeCount())
         assertEquals(2, GameFilter(readyToRunOnly = true, freeOnly = true, platforms = setOf("PC")).activeCount())
     }
+
+    @Test fun `radar entries stay out of the main list and show under their subcategory`() {
+        val radar = Game(id = "nova-hd", name = "N.O.V.A HD", radarCategory = "em-desenvolvimento")
+        val all = games + radar
+        assertEquals(0, all.filtered(GameFilter(query = "nova")).size) // main list only by default
+        assertEquals(listOf("N.O.V.A HD"),
+            all.filtered(GameFilter(query = "nova", radarCategories = RADAR_CATEGORIES.keys)).map { it.name })
+        assertEquals(listOf("N.O.V.A HD"),
+            all.filtered(GameFilter(radarCategories = setOf("em-desenvolvimento"))).map { it.name })
+        assertEquals(0, all.filtered(GameFilter(radarCategories = setOf("arquivado"))).size)
+    }
+
+    @Test fun `recent sort is newest added first, no-date last, ties keep catalog order`() {
+        fun g(id: String, added: String?) = Game(id = id, name = id, dates = GameDates(added = added))
+        val list = listOf(g("old-alpha", null), g("dec25-a", "2026-12-25"), g("dec28-a", "2026-12-28"),
+            g("dec25-b", "2026-12-25"), g("dec28-b", "2026-12-28"), g("no-date", null))
+        assertEquals(listOf("dec28-a", "dec28-b", "dec25-a", "dec25-b", "old-alpha", "no-date"),
+            list.filtered(GameFilter(sort = GameSort.Recent)).map { it.id })
+    }
 }

@@ -57,6 +57,19 @@ data class PortRequirements(
 @Serializable
 data class Pricing(val price: Double = 0.0, val isGrátis: Boolean = true, val freeDemo: Boolean? = null)
 
+/** Radar MAOU subcategories, in display order: projects that are not (yet) playable Android ports. */
+val RADAR_CATEGORIES: Map<String, String> = linkedMapOf(
+    "outra-plataforma" to "Jogável em outra plataforma",
+    "em-desenvolvimento" to "Em desenvolvimento pro Android",
+    "arquivado" to "Arquivado / sem Android",
+)
+
+/** True for Radar MAOU entries: kept and searchable like on the site, but outside the main port counts. */
+val Game.isRadar: Boolean get() = radarCategory != null
+
+/** Short badge for a Radar entry, e.g. "🧭 Radar MAOU · Em desenvolvimento pro Android". */
+fun Game.radarLabel(): String = "🧭 Radar MAOU · " + (RADAR_CATEGORIES[radarCategory] ?: radarCategory.orEmpty())
+
 /** A Premium port: one marked as an Official port (Port Type in the Games table), whatever its price. */
 val Game.isPremium: Boolean get() = port.type?.trim()?.equals("official", ignoreCase = true) == true
 
@@ -146,6 +159,8 @@ data class Game(
     val recommendedHandheldIds: List<String> = emptyList(),
     val searchText: String = "",
     val compat: CompatSummary? = null,
+    /** Radar MAOU subcategory ("outra-plataforma" | "em-desenvolvimento" | "arquivado"); null = a real Android port. */
+    val radarCategory: String? = null,
     /** Arquivos do jogo wizard recipe (approved in Softr), or null. */
     val gameFiles: GameFilesRecipe? = null,
 )
@@ -334,11 +349,15 @@ data class Catalog(
     val collections: List<GameCollection>,
     val platforms: List<Platform>,
     val reports: List<Report>,
+    /** Radar MAOU entries (not Android ports yet); empty on catalogs published before the Radar existed. */
+    val radar: List<Game> = emptyList(),
 ) {
     private val gamesById = games.associateBy { it.id }
+    private val radarById = radar.associateBy { it.id }
     private val handheldsById = handhelds.associateBy { it.id }
 
-    fun game(id: String): Game? = gamesById[id]
+    /** A main-list port or a Radar entry, by id (detail/favorites links work for both). */
+    fun game(id: String): Game? = gamesById[id] ?: radarById[id]
     fun handheld(id: String): Handheld? = handheldsById[id]
     private val reportsByGame by lazy { reports.groupBy { it.gameId } }
     private val handheldsByName by lazy { handhelds.associateBy { it.name.lowercase() } }

@@ -60,6 +60,7 @@ import games.portsbymaou.core.Catalog
 import games.portsbymaou.core.Game
 import games.portsbymaou.core.GameFilter
 import games.portsbymaou.core.GameSort
+import games.portsbymaou.core.RADAR_CATEGORIES
 import games.portsbymaou.core.filtered
 import games.portsbymaou.core.optionCounts
 import games.portsbymaou.core.systemCounts
@@ -97,7 +98,16 @@ fun GamesScreen(
     val catalog = state.catalog ?: return
     val filter = state.filter
     val listView = state.settings.gamesView == ViewMode.List
-    val games = remember(catalog, filter) { catalog.games.filtered(filter) }
+    // Radar MAOU parity with the site: a name search finds Radar entries too (appended after the main
+    // ports), the Radar filter shows only them, and plain browsing/counts stay main-list only.
+    val games = remember(catalog, filter) {
+        when {
+            filter.radarCategories.isNotEmpty() -> catalog.radar.filtered(filter)
+            filter.query.isNotBlank() && filter.activeCount() == 0 && !filter.readyToRunOnly && !filter.requiresFilesOnly ->
+                catalog.games.filtered(filter) + catalog.radar.filtered(filter.copy(radarCategories = RADAR_CATEGORIES.keys))
+            else -> catalog.games.filtered(filter)
+        }
+    }
     val systems = remember(catalog) { catalog.games.systemCounts() }
     val width = LocalConfiguration.current.screenWidthDp
     val compact = width < 600
@@ -264,8 +274,10 @@ fun GamesScreen(
         FilterDialog(
             title = "Filtros",
             // The first four are always shown; the rest sit under Mais filtros.
-            keyCount = 4,
+            keyCount = 5,
             groups = listOf(
+                FilterGroup.Chips("🧭 Radar MAOU — ainda não é porte Android", RADAR_CATEGORIES.keys.toList(), filter.radarCategories,
+                    { v -> change { f -> f.copy(radarCategories = filter.radarCategories.toggle(v)) } }, { RADAR_CATEGORIES[it] ?: it }),
                 chips("Tipo", opts.types, filter.types, { f, s -> f.copy(types = s) }),
                 FilterGroup.Chips("País", opts.countries, filter.countries, { v -> change { f -> f.copy(countries = filter.countries.toggle(v)) } }, { it }, dropdown = true),
                 FilterGroup.Chips("Plataforma", opts.platforms, filter.platforms, { v -> change { f -> f.copy(platforms = filter.platforms.toggle(v)) } }, { p ->

@@ -3,19 +3,19 @@
   "id": "pc",
   "name": "PC",
   "gamesPlatformLabel": "PC",
-  "description": "415 portes de PC no catálogo."
+  "description": "386 portes de PC no catálogo."
  },
  {
   "id": "xbox-360",
   "name": "Xbox 360",
   "gamesPlatformLabel": "Xbox 360",
-  "description": "105 portes de Xbox 360 no catálogo."
+  "description": "107 portes de Xbox 360 no catálogo."
  },
  {
   "id": "switch",
   "name": "Switch",
   "gamesPlatformLabel": "Switch",
-  "description": "65 portes de Switch no catálogo."
+  "description": "66 portes de Switch no catálogo."
  },
  {
   "id": "xbox",
@@ -33,7 +33,13 @@
   "id": "nintendo-64",
   "name": "Nintendo 64",
   "gamesPlatformLabel": "Nintendo 64",
-  "description": "37 portes de Nintendo 64 no catálogo."
+  "description": "35 portes de Nintendo 64 no catálogo."
+ },
+ {
+  "id": "dos",
+  "name": "DOS",
+  "gamesPlatformLabel": "DOS",
+  "description": "35 portes de DOS no catálogo."
  },
  {
   "id": "playstation",
@@ -57,13 +63,7 @@
   "id": "game-boy-advance",
   "name": "Game Boy Advance",
   "gamesPlatformLabel": "Game Boy Advance",
-  "description": "26 portes de Game Boy Advance no catálogo."
- },
- {
-  "id": "dos",
-  "name": "DOS",
-  "gamesPlatformLabel": "DOS",
-  "description": "26 portes de DOS no catálogo."
+  "description": "27 portes de Game Boy Advance no catálogo."
  },
  {
   "id": "psp",
@@ -81,13 +81,13 @@
   "id": "outra",
   "name": "Outra",
   "gamesPlatformLabel": "Outra",
-  "description": "18 portes de Outra no catálogo."
+  "description": "16 portes de Outra no catálogo."
  },
  {
   "id": "nintendo-ds",
   "name": "Nintendo DS",
   "gamesPlatformLabel": "Nintendo DS",
-  "description": "17 portes de Nintendo DS no catálogo."
+  "description": "16 portes de Nintendo DS no catálogo."
  },
  {
   "id": "iphone-os",
@@ -129,7 +129,7 @@
   "id": "mega-drive",
   "name": "Mega Drive",
   "gamesPlatformLabel": "Mega Drive",
-  "description": "11 portes de Mega Drive no catálogo."
+  "description": "12 portes de Mega Drive no catálogo."
  },
  {
   "id": "nintendo-3ds",
@@ -144,16 +144,16 @@
   "description": "9 portes de Game Boy Color no catálogo."
  },
  {
+  "id": "java-me-j2me",
+  "name": "Java ME (J2ME)",
+  "gamesPlatformLabel": "Java ME (J2ME)",
+  "description": "9 portes de Java ME (J2ME) no catálogo."
+ },
+ {
   "id": "wii-u",
   "name": "Wii U",
   "gamesPlatformLabel": "Wii U",
   "description": "9 portes de Wii U no catálogo."
- },
- {
-  "id": "java-me-j2me",
-  "name": "Java ME (J2ME)",
-  "gamesPlatformLabel": "Java ME (J2ME)",
-  "description": "8 portes de Java ME (J2ME) no catálogo."
  },
  {
   "id": "ps-vita",
@@ -168,10 +168,10 @@
   "description": "8 portes de Switch 2 no catálogo."
  },
  {
-  "id": "nes",
-  "name": "NES",
-  "gamesPlatformLabel": "NES",
-  "description": "7 portes de NES no catálogo."
+  "id": "amiga",
+  "name": "Amiga",
+  "gamesPlatformLabel": "Amiga",
+  "description": "7 portes de Amiga no catálogo."
  },
  {
   "id": "pc-steam",
@@ -192,22 +192,16 @@
   "description": "6 portes de PlayStation 3 no catálogo."
  },
  {
-  "id": "amiga",
-  "name": "Amiga",
-  "gamesPlatformLabel": "Amiga",
-  "description": "6 portes de Amiga no catálogo."
+  "id": "nes",
+  "name": "NES",
+  "gamesPlatformLabel": "NES",
+  "description": "6 portes de NES no catálogo."
  },
  {
   "id": "sega-saturn",
   "name": "Sega Saturn",
   "gamesPlatformLabel": "Sega Saturn",
   "description": "5 portes de Sega Saturn no catálogo."
- },
- {
-  "id": "dreamcast",
-  "name": "Dreamcast",
-  "gamesPlatformLabel": "Dreamcast",
-  "description": "5 portes de Dreamcast no catálogo."
  },
  {
   "id": "ps1",
@@ -226,6 +220,12 @@
   "name": "PS2",
   "gamesPlatformLabel": "PS2",
   "description": "5 portes de PS2 no catálogo."
+ },
+ {
+  "id": "dreamcast",
+  "name": "Dreamcast",
+  "gamesPlatformLabel": "Dreamcast",
+  "description": "4 portes de Dreamcast no catálogo."
  },
  {
   "id": "game-boy",
@@ -252,10 +252,28 @@
   "description": "3 portes de Master System no catálogo."
  },
  {
+  "id": "mac-classico",
+  "name": "Mac clássico",
+  "gamesPlatformLabel": "Mac clássico",
+  "description": "3 portes de Mac clássico no catálogo."
+ },
+ {
+  "id": "web",
+  "name": "Web",
+  "gamesPlatformLabel": "Web",
+  "description": "3 portes de Web no catálogo."
+ },
+ {
   "id": "ps3",
   "name": "PS3",
   "gamesPlatformLabel": "PS3",
   "description": "3 portes de PS3 no catálogo."
+ },
+ {
+  "id": "macos",
+  "name": "macOS",
+  "gamesPlatformLabel": "macOS",
+  "description": "2 portes de macOS no catálogo."
  },
  {
   "id": "xbox-original-usa",
@@ -292,6 +310,30 @@
   "name": "Neo Geo Pocket Color",
   "gamesPlatformLabel": "Neo Geo Pocket Color",
   "description": "1 portes de Neo Geo Pocket Color no catálogo."
+ },
+ {
+  "id": "nokia-n900",
+  "name": "Nokia N900",
+  "gamesPlatformLabel": "Nokia N900",
+  "description": "1 portes de Nokia N900 no catálogo."
+ },
+ {
+  "id": "windows-mobile",
+  "name": "Windows Mobile",
+  "gamesPlatformLabel": "Windows Mobile",
+  "description": "1 portes de Windows Mobile no catálogo."
+ },
+ {
+  "id": "j2me",
+  "name": "J2ME",
+  "gamesPlatformLabel": "J2ME",
+  "description": "1 portes de J2ME no catálogo."
+ },
+ {
+  "id": "game-gear",
+  "name": "Game Gear",
+  "gamesPlatformLabel": "Game Gear",
+  "description": "1 portes de Game Gear no catálogo."
  },
  {
   "id": "xbox-360-xbox-live-arcade",
@@ -382,12 +424,6 @@
   "name": "PS Vita|pc:PC",
   "gamesPlatformLabel": "PS Vita|pc:PC",
   "description": "1 portes de PS Vita|pc:PC no catálogo."
- },
- {
-  "id": "mac-classico",
-  "name": "Mac clássico",
-  "gamesPlatformLabel": "Mac clássico",
-  "description": "1 portes de Mac clássico no catálogo."
  },
  {
   "id": "gba-homebrew",

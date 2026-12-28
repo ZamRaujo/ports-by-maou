@@ -37,7 +37,9 @@ fun FavoritesScreen(
     val catalog = state.catalog ?: return
     val games = remember(catalog, state.favorites) {
         // Delisted games stay visible so people can see (and remove) them.
-        catalog.games.filtered(GameFilter(includeDelisted = true, sort = GameSort.Name)).filter { it.id in state.favorites }
+        (catalog.games.filtered(GameFilter(includeDelisted = true, sort = GameSort.Name)) +
+            catalog.radar.filtered(GameFilter(includeDelisted = true, sort = GameSort.Name, radarCategories = games.portsbymaou.core.RADAR_CATEGORIES.keys)))
+            .filter { it.id in state.favorites }.sortedBy { it.name.lowercase() }
     }
     Column(modifier.fillMaxSize()) {
         // Small header: the title in the brand gradient, and how to save games.

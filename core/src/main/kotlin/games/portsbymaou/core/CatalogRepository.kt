@@ -45,6 +45,8 @@ class CatalogRepository(
         const val SUPPORTED_SCHEMA = 1
         const val MANIFEST = "manifest.json"
         private val REQUIRED = listOf("games", "handhelds", "collections", "platforms", "compat")
+        /** Downloaded when the manifest offers them; older catalogs (and older apps) simply don't have them. */
+        private val OPTIONAL = listOf("radar")
     }
 
     /** Cached catalog from disk, or null if nothing (valid) is cached yet. Never touches the network. */
@@ -71,11 +73,19 @@ class CatalogRepository(
 
             val local = store.read(MANIFEST)
                 ?.let { runCatching { json.decodeFromString<Manifest>(it.decodeToString()) }.getOrNull() }
-            if (cachedBefore != null && local?.version == remote.version) return SyncResult.UpToDate(cachedBefore)
+            // Up to date only if every optional file the manifest offers is already cached intact too
+            // (a cache from before the Radar existed has the same version but no radar.json yet).
+            val optionalOk = OPTIONAL.all { name ->
+                val entry = remote.files[name] ?: return@all true
+                local?.files?.get(name)?.sha256 == entry.sha256 &&
+                    store.read("$name.json")?.let { sha256(it) == entry.sha256 } == true
+            }
+            if (cachedBefore != null && local?.version == remote.version && optionalOk) return SyncResult.UpToDate(cachedBefore)
 
             val changed = mutableListOf<String>()
-            for (name in REQUIRED) {
-                val entry = remote.files[name] ?: throw IOException("Manifest is missing '$name'")
+            for (name in REQUIRED + OPTIONAL) {
+                val entry = remote.files[name]
+                    ?: if (name in OPTIONAL) continue else throw IOException("Manifest is missing '$name'")
                 val fileName = "$name.json"
                 val cachedOk = local?.files?.get(name)?.sha256 == entry.sha256 &&
                     store.read(fileName)?.let { sha256(it) == entry.sha256 } == true
@@ -108,6 +118,7 @@ class CatalogRepository(
             collections = read("collections", GameCollection.serializer()),
             platforms = read("platforms", Platform.serializer()),
             reports = read("compat", Report.serializer()),
+            radar = if (store.openRead("radar.json") != null) read("radar", Game.serializer()) else emptyList(),
         )
     }
 }

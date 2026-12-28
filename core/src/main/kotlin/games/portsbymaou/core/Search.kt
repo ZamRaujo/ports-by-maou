@@ -51,6 +51,8 @@ data class GameFilter(
     val dualScreen: Set<String> = emptySet(),
     val tags: Set<String> = emptySet(),
     val collection: String? = null,
+    /** Radar MAOU subcategories; empty = main list only, non-empty = only Radar entries in those subcategories. */
+    val radarCategories: Set<String> = emptySet(),
     val readyToRunOnly: Boolean = false,
     /** Only ports that need the user's own game files (the "Todos os sistemas" tab). */
     val requiresFilesOnly: Boolean = false,
@@ -67,7 +69,7 @@ data class GameFilter(
      */
     fun activeCount(): Int =
         platforms.size + (if (systems.size > 1) systems.size else 0) + genres.size + countries.size + themes.size + perspectives.size + methods.size + types.size +
-            controllers.size + dualScreen.size + tags.size +
+            controllers.size + dualScreen.size + tags.size + radarCategories.size +
             (if (freeOnly) 1 else 0) + (if (collection != null) 1 else 0)
 
     /** Same search and sort, every filter cleared. */
@@ -118,14 +120,21 @@ fun List<Game>.filtered(f: GameFilter): List<Game> {
             anyOf(f.dualScreen, listOfNotNull(g.port.dualScreen)) &&
             anyOf(f.tags, g.badges) &&
             (f.collection == null || f.collection in g.collections) &&
+            (if (f.radarCategories.isEmpty()) g.radarCategory == null else g.radarCategory in f.radarCategories) &&
             (!f.readyToRunOnly || g.port.readyToRun == true) &&
             (!f.requiresFilesOnly || g.port.readyToRun == false) &&
             (!f.freeOnly || g.pricing.isGrátis) &&
             (tokens.isEmpty() || cachedFold(g) { g.name + " " + g.searchText }.let { hay -> tokens.all { it in hay } })
     }
+    // Recent: newest added first, no-date last, ties keep catalog order (the site lists newest sections
+    // first) — a plain reversed ascending sort would flip the tiebreak and surface alphabetical old ports.
+    if (f.sort == GameSort.Recent) {
+        val newestFirst = matched.sortedWith(compareByDescending<Game> { it.dates.added ?: "" })
+        return if (f.sortReversed) newestFirst.reversed() else newestFirst
+    }
     val asc = when (f.sort) {
         GameSort.Popular -> matched.sortedWith(compareBy<Game> { it.stats.popularity }.thenByDescending { it.name.lowercase() })
-        GameSort.Recent -> matched.sortedWith(compareBy<Game> { it.dates.added ?: "" }.thenByDescending { it.name.lowercase() })
+        GameSort.Recent -> matched // handled above
         GameSort.Updated -> matched.sortedWith(compareBy<Game> { it.dates.lastRelease ?: "" }.thenByDescending { it.name.lowercase() })
         GameSort.Name -> matched.sortedBy { it.name.lowercase() }
         GameSort.Price -> matched.sortedWith(compareBy<Game> { if (it.pricing.isGrátis) 0.0 else it.pricing.price }.thenBy { it.name.lowercase() })
