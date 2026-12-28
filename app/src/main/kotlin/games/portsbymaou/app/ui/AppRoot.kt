@@ -171,15 +171,13 @@ fun AppRoot(
     onResetAll: () -> Unit,
 ) {
     val context = LocalContext.current
-    // Feedback do botão Atualizar: avisa que está atualizando o catálogo e quando termina.
+    // Sync feedback is a thin line at the very top edge (below), never a toast over the covers: the
+    // catalog re-checks every few minutes and on every return to the foreground, so a toast each time
+    // sat on top of Home's rails. Only a failure still toasts, so it isn't missed.
     var wasSyncing by remember { mutableStateOf(false) }
     androidx.compose.runtime.LaunchedEffect(rawState.syncing) {
-        if (rawState.syncing && !wasSyncing && rawState.catalog != null) {
-            android.widget.Toast.makeText(context, "Atualizando catálogo…", android.widget.Toast.LENGTH_SHORT).show()
-        }
         if (!rawState.syncing && wasSyncing && rawState.catalog != null) {
-            val msg = rawState.syncError ?: "Catálogo atualizado: ${rawState.catalog.games.size} portes."
-            android.widget.Toast.makeText(context, msg, android.widget.Toast.LENGTH_SHORT).show()
+            rawState.syncError?.let { android.widget.Toast.makeText(context, it, android.widget.Toast.LENGTH_SHORT).show() }
         }
         wasSyncing = rawState.syncing
     }
@@ -308,6 +306,9 @@ fun AppRoot(
         val obs = androidx.lifecycle.LifecycleEventObserver { _, ev ->
             if (ev == androidx.lifecycle.Lifecycle.Event.ON_STOP) saveResume(context, tab, overlay, openGameId, openHandheldId)
             if (ev == androidx.lifecycle.Lifecycle.Event.ON_RESUME) {
+                // A new opening: Home's featured carousel and "Para você" draw fresh sets (the process
+                // stays alive between opens, so without this the same ports repeated every time).
+                HomeShuffleSeed.renew()
                 scanTick++; games.portsbymaou.app.ApkInstaller.sweep(context)
                 appScope.launch { games.portsbymaou.app.AppUpdate.checkIfStale(context) }
             }
@@ -316,8 +317,9 @@ fun AppRoot(
         onDispose { owner?.lifecycle?.removeObserver(obs) }
     }
     val goTab: (MainTab) -> Unit = { t ->
-        // Choosing Home from the dock starts it at the top; coming back from a game or device keeps its place.
-        if (t == MainTab.Home) HomeMemory.reset()
+        // Choosing Home from the dock starts it at the top with a fresh draw; coming back from a game
+        // or device keeps its place.
+        if (t == MainTab.Home) { HomeMemory.reset(); HomeShuffleSeed.renew() }
         tab = t; openGameId = null; openHandheldId = null; overlay = null
         haptics.perform(Haptic.Tick)
         if (t != MainTab.Report) reportGameId = null
@@ -966,6 +968,20 @@ fun AppRoot(
                     }
                 }
             }
+        }
+
+        // Catalog sync: a thin line along the top edge while it runs (discreet, covers no covers).
+        androidx.compose.animation.AnimatedVisibility(
+            visible = rawState.syncing && rawState.catalog != null,
+            modifier = Modifier.align(Alignment.TopCenter),
+            enter = fadeIn(),
+            exit = fadeOut(),
+        ) {
+            androidx.compose.material3.LinearProgressIndicator(
+                modifier = Modifier.fillMaxWidth().height(2.dp),
+                color = SitePurple,
+                trackColor = androidx.compose.ui.graphics.Color.Transparent,
+            )
         }
 
         // Touch-only, upright: bottom navigation bar with the page icons; always on screen.

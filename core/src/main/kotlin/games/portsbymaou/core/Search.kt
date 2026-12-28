@@ -146,10 +146,12 @@ fun List<Game>.filtered(f: GameFilter): List<Game> {
 /**
  * "Para você" shuffle: [this] is the ranked pool (best first); take a wide slice of it, drop [exclude]
  * (featured/recent rails) when enough remain, then shuffle for real so the same ports don't sit on top
- * every open. A new [seed] per app process (plus the catalog version) reshuffles each open/update.
+ * every open. A fresh [seed] on every opening (see AppOpenSeed.renew) reshuffles each open. The slice
+ * is wide (16x) because most ports tie at zero downloads: a narrow top slice kept the same names in
+ * the rail open after open.
  */
 fun List<Game>.shuffledForYou(seed: Long, take: Int, exclude: Set<String> = emptySet()): List<Game> {
-    val pool = take(maxOf(take * 6, take))
+    val pool = take(maxOf(take * 16, take))
     val fresh = pool.filter { it.id !in exclude }
     return (if (fresh.size >= take) fresh else pool).shuffled(kotlin.random.Random(seed)).take(take)
 }

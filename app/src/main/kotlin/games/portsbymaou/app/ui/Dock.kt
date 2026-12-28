@@ -312,12 +312,21 @@ fun BottomNavBar(current: MainTab, onSelect: (MainTab) -> Unit, modifier: Modifi
             Column(
                 Modifier.width(w).clip(RoundedCornerShape(50)).focusProperties { canFocus = false }
                     .clickable(interactionSource = quiet, indication = null) { onSelect(tab) }
-                    .padding(vertical = 9.dp),
+                    .padding(top = 7.dp, bottom = 5.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
                 Box(Modifier.size(26.dp).graphicsLayer { scaleX = iconScale; scaleY = iconScale }, contentAlignment = Alignment.Center) {
                     TabIcon(tab, tint, 20.dp)
                 }
+                // Short label under every icon (icons alone weren't telling what each page is).
+                Text(
+                    when (tab) {
+                        MainTab.Compat -> "Compat."
+                        else -> tab.title
+                    },
+                    color = tint, fontSize = 9.sp, fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
+                    maxLines = 1, softWrap = false,
+                )
             }
         }
     }

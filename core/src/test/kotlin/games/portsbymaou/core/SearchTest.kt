@@ -80,6 +80,20 @@ class SearchTest {
         assertEquals(true, a.map { it.id } != pool.take(25).map { it.id }) // not the fixed top
     }
 
+    @Test fun `each opening renews the seed so para voce redraws`() {
+        // Android keeps the process alive between opens: renew() is what makes two openings differ.
+        val pool = (1..400).map { Game(id = "g$it", name = "G$it") }
+        val gen0 = AppOpenSeed.generation
+        val first = pool.shuffledForYou(seed = AppOpenSeed.value, take = 25)
+        AppOpenSeed.renew()
+        assertEquals(gen0 + 1, AppOpenSeed.generation)
+        val second = pool.shuffledForYou(seed = AppOpenSeed.value, take = 25)
+        assertEquals(true, first.map { it.id } != second.map { it.id }) // two openings, different rail
+        // The wide pool (16x) reaches well past the old top-150 slice.
+        val seeds = (1L..40L).flatMap { seed -> pool.shuffledForYou(seed = seed, take = 25).map { it.id } }.toSet()
+        assertEquals(true, seeds.size > 150)
+    }
+
     @Test fun `recent sort is newest added first, no-date last, ties keep catalog order`() {
         fun g(id: String, added: String?) = Game(id = id, name = id, dates = GameDates(added = added))
         val list = listOf(g("old-alpha", null), g("dec25-a", "2026-12-25"), g("dec28-a", "2026-12-28"),

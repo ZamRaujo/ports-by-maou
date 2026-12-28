@@ -57,8 +57,22 @@ data class PortRequirements(
 @Serializable
 data class Pricing(val price: Double = 0.0, val isGrátis: Boolean = true, val freeDemo: Boolean? = null)
 
-/** Random once per app process: reshuffles "Para você" on every app open. */
-object AppOpenSeed { val value: Long = kotlin.random.Random.nextLong() }
+/**
+ * Seed for the Home shuffles (featured carousel + "Para você"). Android keeps the process alive between
+ * opens, so a seed drawn once per process never changed and the same ports sat on top every open:
+ * [renew] is called on every return to the foreground (and when Home is picked in the dock), so each
+ * opening draws a fresh seed.
+ */
+object AppOpenSeed {
+    @Volatile var value: Long = kotlin.random.Random.nextLong()
+        private set
+    @Volatile var generation: Int = 0
+        private set
+    fun renew() {
+        value = kotlin.random.Random.nextLong()
+        generation++
+    }
+}
 
 /** Radar MAOU subcategories, in display order: projects that are not (yet) playable Android ports. */
 val RADAR_CATEGORIES: Map<String, String> = linkedMapOf(

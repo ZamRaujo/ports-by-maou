@@ -19,7 +19,6 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.foundation.layout.aspectRatio
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.Box
 import games.portsbymaou.core.bestCompatibility
@@ -100,7 +99,11 @@ fun HomeScreen(
     }
     val updated = remember(catalog) { catalog.games.filtered(GameFilter(sort = GameSort.Updated)).filter { it.dates.lastRelease != null }.take(25) }
     val homeContext = androidx.compose.ui.platform.LocalContext.current
-    val featured = remember(catalog) { featuredPorts(catalog, homeContext) }
+    // Fresh draw on every opening: HomeShuffleSeed.renew() runs when the app returns to the foreground
+    // (and when Home is picked in the dock), so the carousel and "Para você" reshuffle each time instead
+    // of repeating the same group all day / for the whole process.
+    val shuffleTick = HomeShuffleSeed.tick
+    val featured = remember(catalog, shuffleTick) { featuredPorts(catalog, homeContext, newest.map { it.id }.toSet()) }
     val installed = state.settings.installed.keys
     // For You: ports matching the systems, genres and perspectives picked under Your Interests.
     val favSystems = state.settings.favoriteSystems
@@ -108,7 +111,7 @@ fun HomeScreen(
     val favPersp = state.settings.favoritePerspectives
     // Shuffled for real on every app open (and catalog update): a wide ranked pool, minus the featured
     // carousel and the recent rail when possible, so the same ports don't repeat on top.
-    val forYou = remember(catalog, favSystems, favGenres, favPersp, installed, featured, newest) {
+    val forYou = remember(catalog, favSystems, favGenres, favPersp, installed, featured, newest, shuffleTick) {
         val seed = games.portsbymaou.core.AppOpenSeed.value xor catalog.version.hashCode().toLong()
         val exclude = (featured.map { it.id } + newest.map { it.id }).toSet()
         val ranked = if (favSystems.isEmpty() && favGenres.isEmpty() && favPersp.isEmpty()) {
@@ -152,16 +155,16 @@ fun HomeScreen(
     val returning = remember { homeScroll.value > 0 }
     val fmt = remember { java.text.NumberFormat.getIntegerInstance() }
     val listScope = rememberCoroutineScope()
-    val addedCaption = remember { { g: Game -> relativePhrase(g.dates.added)?.let { "Added " + it.replaceFirstChar { c -> c.lowercase() } } } }
-    val downloadsCaption = remember { { g: Game -> val n = g.stats.downloads.toLong(); "${fmt.format(n)} download" + if (n == 1L) "" else "s" } }
-    val updatedCaption = remember { { g: Game -> relativePhrase(g.dates.lastRelease)?.let { "Updated " + it.replaceFirstChar { c -> c.lowercase() } } } }
+    val addedCaption = remember { { g: Game -> relativePhrase(g.dates.added)?.let { "Adicionado " + it.replaceFirstChar { c -> c.lowercase() } } } }
+    val downloadsCaption = remember { { g: Game -> val n = g.stats.downloads.toLong(); "${fmt.format(n)} baixado" + if (n == 1L) "" else "s" } }
+    val updatedCaption = remember { { g: Game -> relativePhrase(g.dates.lastRelease)?.let { "Atualizado " + it.replaceFirstChar { c -> c.lowercase() } } } }
     // In the top bar (landscape, dock at the bottom) the title is registered here, outside the list, so scrolling
     // the list never takes it away.
     val titleInBar = LocalToolbarInTopBar.current
     if (titleInBar) HomeTitle(catalog)
     Column(
         Modifier.fillMaxSize().nestedScroll(StickNoRefresh).verticalScroll(homeScroll)
-            .padding(top = 4.dp, bottom = DockLimparance),
+            .padding(top = 4.dp, bottom = DockLimparance + 68.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         // The wordmark and counts (a single compact line in landscape).
@@ -182,7 +185,7 @@ fun HomeScreen(
             GameRowSection("Adicionados recentemente", newest, catalog, state.favorites, onOpenGame, onToggleSalvard, onFocusedGame, cardWidth, installed, hot = hot, caption = addedCaption)
         }
         Box(railIn(firstRail + 1)) {
-            GameRowSection("Most Downloaded", mostDownloaded, catalog, state.favorites, onOpenGame, onToggleSalvard, onFocusedGame, cardWidth, installed, hot = hot, caption = downloadsCaption)
+            GameRowSection("Mais baixados", mostDownloaded, catalog, state.favorites, onOpenGame, onToggleSalvard, onFocusedGame, cardWidth, installed, hot = hot, caption = downloadsCaption)
         }
         // The rails further down are built a moment later, so switching to Home stays quick; they're ready long before
         // they can be scrolled into view.
@@ -190,7 +193,7 @@ fun HomeScreen(
         // back to where the user was.
         Deferred(if (returning) 0 else 180, immediate = returning) {
             Column(railIn(firstRail + 2), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                GameRowSection("Recently Updated", updated, catalog, state.favorites, onOpenGame, onToggleSalvard, onFocusedGame, cardWidth, installed, hot = hot, caption = updatedCaption)
+                GameRowSection("Atualizados recentemente", updated, catalog, state.favorites, onOpenGame, onToggleSalvard, onFocusedGame, cardWidth, installed, hot = hot, caption = updatedCaption)
                 GameRowSection("Pronto para jogar", ready, catalog, state.favorites, onOpenGame, onToggleSalvard, onFocusedGame, cardWidth, installed, hot = hot)
                 GameRowSection("Melhor compatibilidade", topRated, catalog, state.favorites, onOpenGame, onToggleSalvard, onFocusedGame, cardWidth, installed, hot = hot)
                 HandheldRow("Aparelhos em destaque", staff, catalog, reportCounts, onOpenHandheld, showStaffPick = false)
@@ -211,7 +214,7 @@ private fun HomeTitle(catalog: Catalog) {
     val wide = androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp >= 600
     val landscapeTitle = androidx.compose.ui.platform.LocalConfiguration.current.let { it.screenWidthDp > it.screenHeightDp }
     val totals = remember(catalog) { HomeGreeting.totals(catalog) }
-    val spaced = androidx.compose.ui.unit.TextUnit(0.12f, androidx.compose.ui.unit.TextUnitType.Em)
+    val spaced = androidx.compose.ui.unit.TextUnit(0.08f, androidx.compose.ui.unit.TextUnitType.Em)
     // A new version of Heavenly Ports itself: a badge on the right, across from the counts (nothing at all otherwise).
     val context = androidx.compose.ui.platform.LocalContext.current
     androidx.compose.runtime.LaunchedEffect(Unit) { games.portsbymaou.app.AppUpdate.checkIfStale(context) }
@@ -221,8 +224,8 @@ private fun HomeTitle(catalog: Catalog) {
     val line: @Composable (Modifier, Boolean) -> Unit = { m, spread ->
         Row(m, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
             MaouWordmark(22.sp)
-            Text(totals.uppercase(), color = Muted, fontWeight = FontWeight.Normal, fontSize = 11.sp, letterSpacing = spaced, maxLines = 1,
-                modifier = if (spread) Modifier.weight(1f, fill = true) else Modifier)
+            Text(totals.uppercase(), color = Muted, fontWeight = FontWeight.Normal, fontSize = 11.sp, letterSpacing = spaced, maxLines = 1, softWrap = false,
+                modifier = if (spread) Modifier.weight(1f, fill = false) else Modifier)
             if (update != null) AppUpdateBadge(update)
         }
     }
@@ -246,7 +249,8 @@ private fun HomeTitle(catalog: Catalog) {
         Row(Modifier.fillMaxWidth().padding(top = 5.dp), verticalAlignment = Alignment.CenterVertically) {
             Text(
                 totals.uppercase(), color = Muted, fontWeight = FontWeight.Normal, fontSize = 12.sp, letterSpacing = spaced,
-                modifier = Modifier.weight(1f),
+                maxLines = 1, softWrap = false,
+                modifier = Modifier.weight(1f, fill = false),
             )
             if (update != null) AppUpdateBadge(update)
         }
@@ -265,8 +269,8 @@ private fun AppUpdateBadge(update: games.portsbymaou.app.AppUpdate.Found) {
     val pill = RoundedCornerShape(50)
     val label = when (st) {
         is games.portsbymaou.app.DownloadState.Running -> st.progress?.let { "Baixando ${(it * 100).toInt()}%" } ?: "Baixando…"
-        is games.portsbymaou.app.DownloadState.Ready -> "Install Heavenly Ports ${update.version}"
-        else -> "Update Heavenly Ports ${update.version}"
+        is games.portsbymaou.app.DownloadState.Ready -> "Instalar Heavenly Ports ${update.version}"
+        else -> "Atualizar Heavenly Ports ${update.version}"
     }
     Row(
         Modifier.clip(pill).background(ButtonBrush).padFocus(pill)
@@ -276,7 +280,7 @@ private fun AppUpdateBadge(update: games.portsbymaou.app.AppUpdate.Found) {
         horizontalArrangement = Arrangement.spacedBy(6.dp),
     ) {
         androidx.compose.material3.Icon(ApIcons.Download, contentDescription = null, tint = Color.White, modifier = Modifier.size(14.dp))
-        Text(label, color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold, maxLines = 1)
+        Text(label, color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
     }
 }
 
@@ -301,12 +305,14 @@ private fun GameRowSection(
     if (games.isEmpty()) return
     Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
         SectionTitle(title, Modifier.padding(horizontal = 16.dp))
-        val rowState = remember(title, HomeMemory.scroll) { HomeMemory.rail(title) }
+        // Keyed by the opening tick too: a rail's sideways offset from a previous opening must not make
+        // the first card start cut off on the left. Coming back from a game page (same opening) keeps it.
+        val rowState = remember(title, HomeMemory.scroll, HomeShuffleSeed.tick) { HomeMemory.rail(title, HomeShuffleSeed.tick) }
         // New contents (after a refresh): jump back to the start so whatever's new is in view.
         val firstKeys = games.take(3).map { it.id }
         var seen by remember { mutableStateOf(firstKeys) }
         androidx.compose.runtime.LaunchedEffect(firstKeys) {
-            if (firstKeys != seen) { seen = firstKeys; rowState.animateScrollToItem(0) }
+            if (firstKeys != seen) { seen = firstKeys; rowState.scrollToItem(0) }
         }
         // Coming down (or up) into the rail with a controller keeps the same column: it lands on the cover sitting where
         // the last highlighted cover was (across the screen), not whichever one the focus search picks.
@@ -329,7 +335,7 @@ private fun GameRowSection(
                     }
                 }
                 .focusGroup(),
-            state = rowState, contentPadding = PaddingValues(horizontal = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp),
+            state = rowState, contentPadding = PaddingValues(start = 16.dp, end = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             itemsIndexed(games, key = { _, g -> g.id }, contentType = { _, _ -> "card" }) { i, g ->
                 val req = remember { androidx.compose.ui.focus.FocusRequester() }
@@ -367,13 +373,13 @@ private fun HandheldRow(title: String, items: List<Handheld>, catalog: Catalog, 
     if (items.isEmpty()) return
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         SectionTitle(title, Modifier.padding(horizontal = 16.dp))
-        val rowState = remember(title, HomeMemory.scroll) { HomeMemory.rail(title) }
+        val rowState = remember(title, HomeMemory.scroll, HomeShuffleSeed.tick) { HomeMemory.rail(title, HomeShuffleSeed.tick) }
         val firstKeys = items.take(3).map { it.id }
         var seen by remember { mutableStateOf(firstKeys) }
         androidx.compose.runtime.LaunchedEffect(firstKeys) {
-            if (firstKeys != seen) { seen = firstKeys; rowState.animateScrollToItem(0) }
+            if (firstKeys != seen) { seen = firstKeys; rowState.scrollToItem(0) }
         }
-        LazyRow(modifier = Modifier.blocksPageSwipes(), state = rowState, contentPadding = PaddingValues(horizontal = 12.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        LazyRow(modifier = Modifier.blocksPageSwipes(), state = rowState, contentPadding = PaddingValues(start = 16.dp, end = 12.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             items(items, key = { it.id }) { h ->
                 HandheldCard(h, catalog.imageUrl(h.hero ?: h.images.firstOrNull()), { onOpen(h.id) }, Modifier.width(190.dp), reports = reportCounts[h.id] ?: 0, showStaffPick = showStaffPick, plainBrand = true)
             }
@@ -399,31 +405,24 @@ private fun HomeStat(value: String, label: String, color: Color, modifier: Modif
 }
 
 /**
- * Six ports for the carousel, a new set every day, each spot with its own job:
- * 1. A port ticked "Destaques" in Softr (they take turns, one a day).
- * 2–3. Trending: the most downloads in the last week, counted against the port's total, so a port that's suddenly
- *    popular beats one that's simply big.
- * 4–5. Fresh: added, or given a new release, lately (the boost fades over about two weeks).
- * 6. Hidden gem: rated highly (stars or compatibility reports) but not downloaded much yet.
- *
- * Within each spot the pick is a weighted draw from the top dozen (the higher the score, the likelier), seeded by the
- * date, and ports shown in the last 7 days sit out, so the row changes every day. A spot with nothing for it (no
- * updates this week) goes to the best of everything else. At most two from the same system, one per game, and no two
- * of a system side by side. The day's six are kept, so the row stays the same all day.
+ * Six ports for the carousel, drawn fresh on every opening of the app (seed renewed per opening, see
+ * HomeShuffleSeed), from the whole catalog — not a fixed group for the day. The previous opening's six
+ * sit out when the catalog allows, so the same port doesn't come straight back; ports already in the
+ * "Adicionados recentemente" rail are also left out when possible ("Para você" in turn excludes these).
+ * Spots: one hand-picked "Destaques" port when there is one, then trending (downloads this week against
+ * the total), fresh (added or updated lately), a hidden gem (rated highly, downloaded little), and
+ * wildcards drawn evenly from every port with artwork, so any port in the catalog can surface.
+ * At most two from the same system, one per game, and no two of a system side by side.
  */
-private fun featuredPorts(catalog: Catalog, context: android.content.Context): List<Game> {
+private fun featuredPorts(catalog: Catalog, context: android.content.Context, excludeRecent: Set<String> = emptySet()): List<Game> {
     val count = 6
-    val today = java.time.LocalDate.now()
-    val day = today.toEpochDay()
+    val day = java.time.LocalDate.now().toEpochDay()
     val live = catalog.games.filter { !it.flags.delisted && (it.fanArt != null || it.screenshot != null || it.screenshots.isNotEmpty() || it.cover != null) }
     if (live.isEmpty()) return emptyList()
-    val byId = live.associateBy { it.id }
 
-    // What was shown on the last few days (this device), so the same ports don't come back straight away.
+    // The previous opening's six sit this one out (no repeat in sequence), when the catalog allows.
     val prefs = context.getSharedPreferences("featured", android.content.Context.MODE_PRIVATE)
-    val history = prefs.all.mapNotNull { (k, v) -> k.removePrefix("d").toLongOrNull()?.let { it to (v as? String).orEmpty().split(',').filter(String::isNotBlank) } }.toMap()
-    history[day]?.mapNotNull(byId::get)?.takeIf { it.size >= minOf(count, live.size) }?.let { return it }
-    val cooldown = history.filterKeys { it in (day - 7) until day }.values.flatten().toSet()
+    val cooldown = prefs.getString("last", null).orEmpty().split(',').filter(String::isNotBlank).toSet()
 
     fun system(g: Game) = g.platformGroups().firstOrNull() ?: ""
     fun sameGame(g: Game) = g.igdbId?.trim()?.takeIf { it.isNotEmpty() } ?: g.id
@@ -464,14 +463,18 @@ private fun featuredPorts(catalog: Catalog, context: android.content.Context): L
     fun fits(g: Game, maxPerSystem: Int = 2) =
         out.size < count && g !in out && sameGame(g) !in gamesTaken && (perSystem[system(g)] ?: 0) < maxPerSystem
     fun take(g: Game) { out += g; gamesTaken += sameGame(g); perSystem[system(g)] = (perSystem[system(g)] ?: 0) + 1 }
-    val rnd = java.util.Random(day * 7919 + 13)
-    /** A weighted draw from the dozen best (by [score], above zero) that fit; ports on cooldown only if nothing else. */
+    val rnd = java.util.Random(games.portsbymaou.core.AppOpenSeed.value)
+    /**
+     * A weighted draw from the best-scoring ports that fit (a wide pool, so it isn't the same dozen
+     * every time). The previous opening's ports and the recent rail sit out first; each exclusion is
+     * relaxed only when nothing else is left.
+     */
     fun draw(score: (Game) -> Double, maxPerSystem: Int = 2): Boolean {
-        fun pool(rested: Boolean) = live.asSequence()
-            .filter { (!rested || it.id !in cooldown) && fits(it, maxPerSystem) }
+        fun pool(rested: Boolean, notRecent: Boolean) = live.asSequence()
+            .filter { (!rested || it.id !in cooldown) && (!notRecent || it.id !in excludeRecent) && fits(it, maxPerSystem) }
             .map { it to score(it) }.filter { it.second > 0.0 }
-            .sortedByDescending { it.second }.take(12).toList()
-        val top = pool(true).ifEmpty { pool(false) }
+            .sortedByDescending { it.second }.take(40).toList()
+        val top = pool(true, true).ifEmpty { pool(true, false) }.ifEmpty { pool(false, false) }
         if (top.isEmpty()) return false
         val total = top.sumOf { it.second }
         var r = rnd.nextDouble() * total
@@ -479,18 +482,29 @@ private fun featuredPorts(catalog: Catalog, context: android.content.Context): L
         take(pick)
         return true
     }
-
-    // 1. Hand-picked in Softr: one a day, taking turns (cooldown doesn't apply: it's your pick).
-    val picked = live.filter { it.flags.featured }.sortedBy { it.id }
-    if (picked.isNotEmpty()) {
-        val start = (day % picked.size).toInt()
-        (picked.drop(start) + picked.take(start)).firstOrNull { fits(it) }?.let(::take)
+    /** An even draw from the whole catalog (wide artwork preferred), same exclusions as [draw]. */
+    fun wildcard(maxPerSystem: Int = 2): Boolean {
+        fun pool(rested: Boolean, notRecent: Boolean, wideArt: Boolean) = live.filter {
+            (!rested || it.id !in cooldown) && (!notRecent || it.id !in excludeRecent) && fits(it, maxPerSystem) &&
+                (!wideArt || it.fanArt != null || it.screenshot != null || it.screenshots.isNotEmpty())
+        }
+        val top = pool(true, true, true).ifEmpty { pool(true, true, false) }
+            .ifEmpty { pool(true, false, false) }.ifEmpty { pool(false, false, false) }
+        if (top.isEmpty()) return false
+        take(top[rnd.nextInt(top.size)])
+        return true
     }
-    // 2–6. Each spot, or the best of everything else when it has nothing.
-    val spots: List<(Game) -> Double> = listOf(::trending, ::trending, ::fresh, ::fresh, ::gem)
-    for (spot in spots) if (!draw(spot)) draw(::overall)
-    // Still short (a small catalog): anything left, relaxing the per-system limit.
-    while (out.size < minOf(count, live.size) && (draw({ overall(it) + 0.01 }) || draw({ overall(it) + 0.01 }, maxPerSystem = count))) Unit
+
+    // 1. Hand-picked "Destaques": a fresh draw among them each opening (not a daily rotation).
+    val picked = live.filter { it.flags.featured }
+    if (picked.isNotEmpty()) {
+        val pool = picked.filter { fits(it) && it.id !in cooldown }.ifEmpty { picked.filter { fits(it) } }
+        if (pool.isNotEmpty()) take(pool[rnd.nextInt(pool.size)])
+    }
+    // 2–4. Trending, fresh and a hidden gem (or the best of everything else when a spot is empty).
+    for (spot in listOf(::trending, ::fresh, ::gem)) if (!draw(spot)) draw(::overall)
+    // 5–6 (and any spot left over): wildcards from the whole catalog.
+    while (out.size < minOf(count, live.size) && (wildcard() || wildcard(maxPerSystem = count) || draw({ overall(it) + 0.01 }, maxPerSystem = count))) Unit
 
     // No two of the same system side by side, where it can be helped.
     val ordered = ArrayList<Game>()
@@ -500,10 +514,10 @@ private fun featuredPorts(catalog: Catalog, context: android.content.Context): L
         val next = left.firstOrNull { system(it) != prev } ?: left.first()
         ordered += next; left.remove(next)
     }
-    // Remember today's six; forget anything over two weeks old.
+    // Remember this opening's six for the next opening's cooldown; forget the old per-day sets.
     prefs.edit().apply {
-        history.keys.filter { it < day - 14 }.forEach { remove("d$it") }
-        putString("d$day", ordered.joinToString(",") { it.id })
+        prefs.all.keys.filter { it != "last" }.forEach { remove(it) }
+        putString("last", ordered.joinToString(",") { it.id })
     }.apply()
     return ordered
 }
@@ -601,6 +615,11 @@ private fun FeaturedCarousel(games: List<Game>, catalog: Catalog, saved: Set<Str
     val config = androidx.compose.ui.platform.LocalConfiguration.current
     val wide = config.screenWidthDp >= 600
     val landscape = config.screenWidthDp > config.screenHeightDp
+    // Fixed, reserved banner height (same on every page and every opening): the pager used to size
+    // itself from the tallest card, so the banner grew/shrank between openings and covered the green
+    // "DESTAQUES" heading above it. The heading sits in its own row over a pager of exactly this height.
+    val bannerHeight = if (landscape) 210.dp
+        else ((config.screenWidthDp - if (wide) 128 else 32) * 9 / 16).coerceIn(180, 260).dp
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         FeaturedTitle(modifier = Modifier.padding(horizontal = if (wide) 64.dp else 16.dp))
         androidx.compose.foundation.pager.HorizontalPager(
@@ -611,7 +630,7 @@ private fun FeaturedCarousel(games: List<Game>, catalog: Catalog, saved: Set<Str
             // Potato Mode: only the cards on screen load their pictures (the ones further along wait until they're near).
             beyondViewportPageCount = if (Potato.on) 0 else if (landscape) 3 else 1,
             // Coming into the carousel from above or below lands on the card in front, never one off to the side.
-            modifier = Modifier.blocksPageSwipes().onFocusChanged { carouselFocused = it.hasFocus }
+            modifier = Modifier.height(bannerHeight).blocksPageSwipes().onFocusChanged { carouselFocused = it.hasFocus }
                 .focusProperties { enter = { cardFocus[pager.currentPage] ?: androidx.compose.ui.focus.FocusRequester.Default } }
                 .focusGroup(),
         ) { page ->
@@ -622,6 +641,7 @@ private fun FeaturedCarousel(games: List<Game>, catalog: Catalog, saved: Set<Str
             FeaturedCard(
                 g, catalog, g.id in saved, { onOpen(g.id) }, { onToggleSalvard(g.id) },
                 compact = landscape,
+                bannerHeight = bannerHeight,
                 hot = g.id in hot,
                 front = page == pager.currentPage,
                 modifier = Modifier.focusRequester(fr).graphicsLayer {
@@ -633,7 +653,7 @@ private fun FeaturedCarousel(games: List<Game>, catalog: Catalog, saved: Set<Str
             )
         }
         if (n > 1) {
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center) {
+            Row(Modifier.fillMaxWidth().height(14.dp), horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically) {
                 val cur = pager.currentPage % n
                 games.indices.forEach { i ->
                     val w by androidx.compose.animation.core.animateDpAsState(if (i == cur) 18.dp else 6.dp, label = "dot")
@@ -655,11 +675,11 @@ private fun potatoFeaturedRequest(context: android.content.Context, url: String)
     coil.request.ImageRequest.Builder(context).data(url).size(640, 360).precision(coil.size.Precision.INEXACT).build()
 
 @Composable
-private fun FeaturedCard(g: Game, catalog: Catalog, saved: Boolean, onClick: () -> Unit, onToggleSalvard: () -> Unit, compact: Boolean = false, hot: Boolean = false, modifier: Modifier = Modifier, progress: (() -> Float)? = null, front: Boolean = true) {
+private fun FeaturedCard(g: Game, catalog: Catalog, saved: Boolean, onClick: () -> Unit, onToggleSalvard: () -> Unit, compact: Boolean = false, hot: Boolean = false, modifier: Modifier = Modifier, progress: (() -> Float)? = null, front: Boolean = true, bannerHeight: androidx.compose.ui.unit.Dp = 210.dp) {
     var focused by remember { mutableStateOf(false) }
     val shape = RoundedCornerShape(18.dp)
     Box(
-        modifier.fillMaxWidth().heightIn(max = if (compact) 210.dp else 260.dp).aspectRatio(if (compact) 1.9f else 16f / 9f)
+        modifier.fillMaxWidth().height(bannerHeight)
             .onFocusChanged { focused = it.isFocused; FocusedGame.note(g.id, it.isFocused) }
             .focusBorder(focused, shape)
             .clip(shape)
@@ -716,12 +736,12 @@ private fun FeaturedCard(g: Game, catalog: Catalog, saved: Boolean, onClick: () 
             horizontalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             CoverImage(g, catalog.imageUrl(g.cover), contentDescription = null, contentScale = ContentScale.Crop,
-                modifier = Modifier.width(64.dp).aspectRatio(3f / 4f).shadow(4.dp, RoundedCornerShape(8.dp)).clip(RoundedCornerShape(8.dp)).background(Color(0x33000000)),
+                modifier = Modifier.width(56.dp).aspectRatio(3f / 4f).shadow(4.dp, RoundedCornerShape(8.dp)).clip(RoundedCornerShape(8.dp)).background(Color(0x33000000)),
             )
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
-                Text(g.name, color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.ExtraBold, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                Text(g.name, color = Color.White, fontSize = 17.sp, fontWeight = FontWeight.ExtraBold, maxLines = 2, overflow = TextOverflow.Ellipsis)
                 g.developer?.let { Text(it, color = Color.White.copy(alpha = 0.75f), fontSize = 12.sp, maxLines = 1, overflow = TextOverflow.Ellipsis) }
-                statusLabel(g)?.let { (label, color) -> StatusPill(label, color, slot = "featured") }
+                statusLabel(g)?.let { (label, color) -> StatusPill(label, color, slot = "featured", fillAlpha = 0.34f) }
             }
         }
     }
@@ -735,10 +755,29 @@ object HomeMemory {
     var scroll by androidx.compose.runtime.mutableStateOf(androidx.compose.foundation.ScrollState(0))
         private set
     private val rails = HashMap<String, androidx.compose.foundation.lazy.LazyListState>()
-    fun rail(title: String) = rails.getOrPut(title) { androidx.compose.foundation.lazy.LazyListState() }
+    private var railsTick = -1
+    /** Rail state for this opening: a new opening starts every rail aligned at its first card. */
+    fun rail(title: String, tick: Int): androidx.compose.foundation.lazy.LazyListState {
+        if (tick != railsTick) { rails.clear(); railsTick = tick }
+        return rails.getOrPut(title) { androidx.compose.foundation.lazy.LazyListState() }
+    }
     fun reset() {
         rails.clear()
         scroll = androidx.compose.foundation.ScrollState(0)
+    }
+}
+
+/**
+ * One tick per opening of the app (return to foreground, or Home picked in the dock). Home's shuffles
+ * and rail offsets key on it, so each opening draws fresh featured/"Para você" sets and rails start
+ * aligned, while moving around inside one opening keeps everything where it was.
+ */
+object HomeShuffleSeed {
+    var tick by mutableStateOf(0)
+        private set
+    fun renew() {
+        games.portsbymaou.core.AppOpenSeed.renew()
+        tick++
     }
 }
 

@@ -313,7 +313,7 @@ fun GameRow(
 
 /** Short facts for a list row: when it was added and when it was last updated (downloads are shown with an icon). */
 private fun rowFacts(g: Game): List<String> = buildList {
-    relativeDay(g.dates.added)?.let { add("＋ added " + it.replaceFirstChar { c -> c.lowercase() }) }
+    relativeDay(g.dates.added)?.let { add("＋ adicionado " + it.replaceFirstChar { c -> c.lowercase() }) }
     relativeDay(g.dates.lastRelease)?.let { add("↻ Atualizado " + it.replaceFirstChar { c -> c.lowercase() }) }
 }
 
@@ -455,8 +455,8 @@ fun relativeDay(iso: String?): String? {
         days < 30 -> "há ${days / 7} semanas"
         days < 60 -> "há 1 mês"
         days < 365 -> "há ${days / 30} meses"
-        days < 730 -> "1 year ago"
-        else -> "${days / 365} years ago"
+        days < 730 -> "há 1 ano"
+        else -> "há ${days / 365} anos"
     }
 }
 
@@ -508,7 +508,7 @@ fun shortDate(iso: String?): String? {
     return "%02d/%02d/%04d".format(d.monthValue, d.dayOfMonth, d.year)
 }
 
-/** "Hoje", "Ontem", "3 days ago", "last week", "2 weeks ago", "last month", "5 months ago", "last year"… */
+/** "Hoje", "Ontem", "há 3 dias", "há 1 semana", "há 2 semanas", "há 1 mês", "há 5 meses", "há 1 ano"… */
 fun relativePhrase(iso: String?): String? {
     val d = runCatching { java.time.LocalDate.parse(iso!!.trim().take(10)) }.getOrNull() ?: return null
     val days = java.time.temporal.ChronoUnit.DAYS.between(d, java.time.LocalDate.now()).toInt()
@@ -516,12 +516,12 @@ fun relativePhrase(iso: String?): String? {
         days <= 0 -> "Hoje"
         days == 1 -> "Ontem"
         days < 7 -> "há $days dias"
-        days < 14 -> "last week"
+        days < 14 -> "há 1 semana"
         days < 30 -> "há ${days / 7} semanas"
-        days < 60 -> "last month"
+        days < 60 -> "há 1 mês"
         days < 365 -> "há ${days / 30} meses"
-        days < 730 -> "last year"
-        else -> "${days / 365} years ago"
+        days < 730 -> "há 1 ano"
+        else -> "há ${days / 365} anos"
     }
 }
 

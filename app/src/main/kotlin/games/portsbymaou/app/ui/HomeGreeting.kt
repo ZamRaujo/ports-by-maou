@@ -34,7 +34,7 @@ object HomeGreeting {
         val fmt = java.text.NumberFormat.getIntegerInstance()
         val ports = catalog.games.count { !it.flags.delisted }
         val reports = catalog.reports.size
-        return "${fmt.format(ports)} " + (if (ports == 1) "port" else "ports") + " · ${fmt.format(reports)} " + (if (reports == 1) "report" else "reports")
+        return "${fmt.format(ports)} " + (if (ports == 1) "porte" else "portes") + " · ${fmt.format(reports)} " + (if (reports == 1) "relato" else "relatos")
     }
 
     /** What's new: ports added since the last visit and updates for installed ports, or null when there's nothing. */
