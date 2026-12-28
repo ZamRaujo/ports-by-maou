@@ -1,5 +1,632 @@
 [
  {
+  "id": "bulk-slash-decompilacao-porte-nativo-saturn",
+  "name": "Bulk Slash — decompilação + porte nativo (Saturn)",
+  "cover": "bulk-slash.webp",
+  "summary": "Decompilação completa do clássico de Saturn com porte nativo para Android, widescreen até 32:9, controles dual-stick modernos e toque.",
+  "genres": [
+   "Ação",
+   "Tiro"
+  ],
+  "platforms": [
+   "Sega Saturn"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua cópia japonesa ou com patch inglês 1.001 (.chd/.cue/.iso/.bin)."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua cópia japonesa ou com patch inglês 1.001 (.chd/.cue/.iso/.bin).",
+  "notes": "Pede: não confirmado pelo projeto; testado em Retroid Pocket 6, com driver Turnip customizado. · Estado: jogável segundo o autor (wootbeer), ainda sem validação ampla. · ⚠️ Alerta: o link direto do repositório ainda não foi localizado — este card ganha o botão quando ele for confirmado. Não baixe APK de terceiros.",
+  "links": {},
+  "packageName": null
+ },
+ {
+  "id": "the-witcher-enhanced-edition-witcher-re",
+  "name": "The Witcher: Enhanced Edition — witcher-re",
+  "cover": "witcher-1.webp",
+  "summary": "Primeira beta pública do Witcher 1 no Android, com controles de toque.",
+  "genres": [
+   "RPG",
+   "Ação"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua cópia de PC (base GOG): pastas System/Data + 3 DLLs."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua cópia de PC (base GOG): pastas System/Data + 3 DLLs.",
+  "notes": "Pede: arm64, Android 10+, Vulkan 1.1 e ~15 GB com todos os idiomas. · Estado: beta; testado só no prólogo num Pixel 6 (~40 fps a 720p frio, 25–30 quente); relatos de corpos invisíveis num Moto G34.",
+  "links": {
+   "github": {
+    "owner": "VinTeRuS",
+    "repo": "witcher-re",
+    "url": "https://github.com/VinTeRuS/witcher-re"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "the-witcher-3-wild-hunt-native-ghost-edition-switch",
+  "name": "The Witcher 3: Wild Hunt — Native [Ghost Edition] (Switch)",
+  "cover": "witcher-3.webp",
+  "summary": "Build nativa da Complete Edition de Switch, com expansões, mods, frame generation e saves PC↔Android.",
+  "genres": [
+   "RPG",
+   "Ação"
+  ],
+  "platforms": [
+   "Switch"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "seus arquivos da Complete Edition de Switch 4.04b + suas chaves."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "seus arquivos da Complete Edition de Switch 4.04b + suas chaves.",
+  "notes": "Pede: aparelho topo de linha (teste fechado: ~30 fps a 1080p em RedMagic 11 Pro). · Estado: público após teste fechado, mas sem repositório público — a distribuição é só pelo Discord do autor. · ⚠️ Alerta: sem botão de baixar aqui. Espelho com o jogo embutido é pirataria e risco de malware — não baixe.",
+  "links": {},
+  "packageName": null
+ },
+ {
+  "id": "london-seirei-tanteidan-recompiled-ps1",
+  "name": "London Seirei Tanteidan — Recompiled (PS1)",
+  "cover": "london-seirei.webp",
+  "summary": "Porte nativo do clássico japonês de PS1, com estreia no Android em modo retrato, toque e tradução experimental em português brasileiro.",
+  "genres": [
+   "Ação",
+   "Puzzle"
+  ],
+  "platforms": [
+   "PlayStation"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "seu disco japonês original SLPS-01787 (.bin/.chd)."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "seu disco japonês original SLPS-01787 (.bin/.chd).",
+  "notes": "Pede: não confirmado pelo projeto. · Estado: repositório com poucos dias e pouca validação; completude não declarada.",
+  "links": {
+   "github": {
+    "owner": "akaboshi2234",
+    "repo": "London-Seirei-Tanteidan-Recompiled",
+    "url": "https://github.com/akaboshi2234/London-Seirei-Tanteidan-Recompiled"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "god-of-war-sons-of-sparta-ps4",
+  "name": "God of War: Sons of Sparta (PS4)",
+  "cover": "gow-sons-of-sparta.webp",
+  "summary": "Estreia no Android, com co-op online crossplay com PC, toque e tradução PT-BR ampliada. Não confundir com Ghost of Sparta, que já tem card próprio.",
+  "genres": [
+   "Ação",
+   "Plataforma"
+  ],
+  "platforms": [
+   "PlayStation 4"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "seu pacote PS4 CUSA57767 USA 1.00/1.01."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "seu pacote PS4 CUSA57767 USA 1.00/1.01.",
+  "notes": "Pede: Android 11+, Vulkan 1.1+, arm64 e kernel com páginas de 4 KiB. · Estado: testado num único Motorola Edge 30; o co-op ficou abaixo de 30 fps nele; Mali não comprovado.",
+  "links": {
+   "github": {
+    "owner": "saulob",
+    "repo": "god-of-war-sons-of-sparta-pc",
+    "url": "https://github.com/saulob/god-of-war-sons-of-sparta-pc"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "pokemon-omega-ruby-alpha-sapphire-3comp-3ds",
+  "name": "Pokémon Omega Ruby/Alpha Sapphire — 3comp (3DS)",
+  "cover": "pokemon-oras-3comp.webp",
+  "summary": "Os dois jogos recompilados no aparelho, com widescreen 16:9, 60 fps nativo e layout de tela única.",
+  "genres": [
+   "RPG"
+  ],
+  "platforms": [
+   "Nintendo 3DS"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua cópia 3DS descriptografada (.3ds/.cci/.cia); a cópia US é a testada para os aprimoramentos."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua cópia 3DS descriptografada (.3ds/.cci/.cia); a cópia US é a testada para os aprimoramentos.",
+  "notes": "Pede: Android 11+, arm64, Vulkan 1.3, 6 GB de RAM no mínimo (8 GB+ recomendado) e ~1 GB na instalação. · Estado: testado em AYN Thor e Retroid Pocket Duo/6; flickering conhecido ao voar; Mali sem teste.",
+  "links": {
+   "github": {
+    "owner": "teton-dev",
+    "repo": "3comp",
+    "url": "https://github.com/teton-dev/3comp"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "the-elder-scrolls-travels-shadowkey-project-reforged-n-gage",
+  "name": "The Elder Scrolls Travels: Shadowkey — Project Reforged (N-Gage)",
+  "cover": "shadowkey-reforged.webp",
+  "summary": "Engine nova que roda os arquivos originais do Shadowkey, com modos Classic/Modern, mapas e saves modernos, até 120 fps. Uso de IA declarado pelo autor.",
+  "genres": [
+   "RPG",
+   "Ação"
+  ],
+  "platforms": [
+   "N-Gage"
+  ],
+  "country": "🇮🇪 Irlanda",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "os arquivos da sua cópia N-Gage (pasta 6R51)."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "os arquivos da sua cópia N-Gage (pasta 6R51).",
+  "notes": "Pede: Android 8.1+ 64-bit, Vulkan ou OpenGL ES 3.1, 3 GB de RAM ou mais e 2 GB de armazenamento. · Estado: lançado pelo site oficial do projeto; baixe só de lá.",
+  "links": {
+   "source": "https://project-reforged.danwhelan.ie/"
+  },
+  "packageName": null
+ },
+ {
+  "id": "bioshock-2-remastered-android-pc",
+  "name": "BioShock 2 Remastered — Android (PC)",
+  "cover": "bioshock-2.webp",
+  "summary": "APK de ~13 MB em preview, da mesma leva do BioShock Infinite.",
+  "genres": [
+   "Tiro",
+   "Ação",
+   "Terror"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua cópia de PC (Build/Final/Bioshock2HD.exe + ContentBaked/ + ShaderCache/)."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua cópia de PC (Build/Final/Bioshock2HD.exe + ContentBaked/ + ShaderCache/).",
+  "notes": "Pede: arm64-v8a e Android 10+; RAM/GPU mínimas não confirmadas. · Estado: preview — o autor dizia que o teste em hardware Android real estava pendente. · ⚠️ Alerta: o repositório do projeto foi removido do GitHub em dezembro de 2026 — sem botão de baixar. Não baixe APK de terceiros.",
+  "links": {},
+  "packageName": null
+ },
+ {
+  "id": "bioshock-infinite-android-pc",
+  "name": "BioShock Infinite — Android (PC)",
+  "cover": "bioshock-infinite.webp",
+  "summary": "APK de ~13 MB em preview, da mesma leva do BioShock 2 Remastered.",
+  "genres": [
+   "Tiro",
+   "Ação"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua cópia de PC (Binaries/Win32/BioShockInfinite.exe + XGame/ + Engine/)."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua cópia de PC (Binaries/Win32/BioShockInfinite.exe + XGame/ + Engine/).",
+  "notes": "Pede: arm64-v8a e Android 10+; RAM/GPU mínimas não confirmadas. · Estado: preview — o autor dizia que o teste em hardware Android real estava pendente. · ⚠️ Alerta: o repositório do projeto foi removido do GitHub em dezembro de 2026 — sem botão de baixar. Não baixe APK de terceiros.",
+  "links": {},
+  "packageName": null
+ },
+ {
+  "id": "devil-may-cry-4-special-edition-android-ps4",
+  "name": "Devil May Cry 4 Special Edition — Android (PS4)",
+  "cover": "dmc4-se.webp",
+  "summary": "Porte experimental sobre o runtime gow3_android, com foco em estabilidade/MediaTek; boota, joga e salva em Adreno/Turnip e Mali/PanVK segundo a cobertura.",
+  "genres": [
+   "Ação"
+  ],
+  "platforms": [
+   "PlayStation 4"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "seu dump de PS4 CUSA01708 v01.00 (não é a versão de PC)."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "seu dump de PS4 CUSA01708 v01.00 (não é a versão de PC).",
+  "notes": "Pede: Vulkan 1.3 com driver Turnip no Adreno (ou PanVK no Mali); 8 GB de RAM ou mais recomendado. · Estado: em desenvolvimento ativo; testado em tablet Snapdragon 8 Gen 2, Dimensity 7300 e Xiaomi Mali-G720 de 12 GB segundo a cobertura.",
+  "links": {
+   "github": {
+    "owner": "quinaaa",
+    "repo": "DMC4SE-Android",
+    "url": "https://github.com/quinaaa/DMC4SE-Android"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "littlebigplanet-ps3-lbp-recomp",
+  "name": "LittleBigPlanet (PS3) — LBP Recomp",
+  "cover": "lbp-ps3.webp",
+  "summary": "O LittleBigPlanet de PS3 sem emulador, em versão pública de teste. O card que já existia é o de PSP; este é outro projeto. Online desligado, sem planos.",
+  "genres": [
+   "Plataforma"
+  ],
+  "platforms": [
+   "PlayStation 3"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua cópia descriptografada da edição americana Game de the Year (BCUS98208) — outras edições não servem."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua cópia descriptografada da edição americana Game of the Year (BCUS98208) — outras edições não servem.",
+  "notes": "Pede: Android 10+, chip ~Snapdragon 855+ e ~8,5 GB livres além do disco. · Estado: teste público; início a 30 fps na primeira versão.",
+  "links": {
+   "github": {
+    "owner": "MPDERPER",
+    "repo": "lbp-recomp",
+    "url": "https://github.com/MPDERPER/lbp-recomp"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "shadow-of-the-colossus-awakening-of-mono-ps2-europeu",
+  "name": "Shadow of the Colossus — Awakening of Mono (PS2 europeu)",
+  "cover": "sotc-awakening-mono.webp",
+  "summary": "Co-op local em tela dividida, jogar como Mono, boss rush dos 16 colossi, mods e toque. O card que já existia usa o disco americano; este é outro projeto, com o disco europeu.",
+  "genres": [
+   "Ação"
+  ],
+  "platforms": [
+   "PlayStation 2"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "seu disco europeu SCES-53326 (EUA/Japão não servem)."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "seu disco europeu SCES-53326 (EUA/Japão não servem).",
+  "notes": "Pede: Android 10+, arm64, 6 GB de RAM segundo a cobertura e 4,6 GB livres; OpenGL ES 3.0 ou Vulkan. · Estado: Android testado num único Retroid Pocket 6; tela preta em Android 16 teve build corretiva em 1 dia.",
+  "links": {
+   "github": {
+    "owner": "awakening-of-mono",
+    "repo": "awakening-of-mono",
+    "url": "https://github.com/awakening-of-mono/awakening-of-mono"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "halo-2-decompilacao-completa-porte-nativo-xbox-original",
+  "name": "Halo 2 — decompilação completa + porte nativo (Xbox original)",
+  "cover": "halo-2-decomp.webp",
+  "summary": "Decompilação 100% com match de bytes e porte nativo em teste no Android, com toque/controle e sem rede. O card que já existia é o Halo 2 Recomp; este é outro projeto.",
+  "genres": [
+   "Tiro",
+   "Ação"
+  ],
+  "platforms": [
+   "Xbox original"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "seu disco de Xbox original."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "seu disco de Xbox original.",
+  "notes": "Pede: não confirmado pelo projeto. · Estado: Android precoce, sem rede ainda; campanha completada em teste e velocidade de console num Retroid Pocket 6 segundo o projeto/cobertura.",
+  "links": {
+   "github": {
+    "owner": "kirklandsig",
+    "repo": "halo2-decompiled",
+    "url": "https://github.com/kirklandsig/halo2-decompiled"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "the-legend-of-zelda-link-s-awakening-las-recomp-switch",
+  "name": "The Legend of Zelda: Link's Awakening — LAS Recomp (Switch)",
+  "cover": "las-recomp.webp",
+  "summary": "Android como alvo oficial do projeto; o código é compilado no aparelho na primeira vez. O card que já existia é o ZLAA; este é outro projeto.",
+  "genres": [
+   "Ação",
+   "Puzzle"
+  ],
+  "platforms": [
+   "Switch"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "seus arquivos da sua cópia Switch v1.0.0/1.0.1/1.1.0 (exefs/romfs)."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "seus arquivos da sua cópia Switch v1.0.0/1.0.1/1.1.0 (exefs/romfs).",
+  "notes": "Pede: Android 11+ arm64, ~Snapdragon 865/Adreno 650+, Vulkan 1.3, 8 GB de RAM e ~15 GB livres. · Estado: beta, com betas 6.x posteriores já publicadas.",
+  "links": {
+   "github": {
+    "owner": "peiikai",
+    "repo": "LASRecomp",
+    "url": "https://github.com/peiikai/LASRecomp"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "super-mario-64-sm64coopdx-n64",
+  "name": "Super Mario 64 — sm64coopdx (N64)",
+  "cover": "sm64coopdx.webp",
+  "summary": "Mario 64 com co-op online e mods Lua, em APK pronto. O card que já existia é o Super Mario 64 (Ghostship); este é o projeto co-op.",
+  "genres": [
+   "Plataforma"
+  ],
+  "platforms": [
+   "Nintendo 64"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua ROM US .z64 (baserom.us.z64)."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua ROM US .z64 (baserom.us.z64).",
+  "notes": "Pede: aparelho 64-bit (a build 32-bit foi removida); Android mínimo não confirmado pelo projeto. · Estado: ativo, com atualizações ao longo de 2025–2026.",
+  "links": {
+   "github": {
+    "owner": "maniscat2",
+    "repo": "sm64coopdx",
+    "url": "https://github.com/maniscat2/sm64coopdx"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "star-wars-jedi-outcast-jedi-academy-dark-forces-jedi-knight-",
+  "name": "Star Wars: Jedi Outcast, Jedi Academy, Dark Forces, Jedi Knight e Mysteries of the Sith — Psi-Touch (PC)",
+  "cover": "psi-touch.webp",
+  "summary": "Um app só para cinco clássicos de Star Wars de PC, do autor dos portes clássicos, agora para Android moderno, com toque, controle e mods.",
+  "genres": [
+   "Tiro",
+   "Ação"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "os arquivos das suas cópias de PC (.pk3 e afins, por jogo)."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "os arquivos das suas cópias de PC (.pk3 e afins, por jogo).",
+  "notes": "Pede: Android 5.0+. · Estado: lançado e atualizado; a v2.0 somou Jedi Knight: Dark Forces II e Mysteries of the Sith.",
+  "links": {
+   "source": "https://opentouchgaming.com/psi-touch/"
+  },
+  "packageName": null
+ },
+ {
+  "id": "pokemon-emerald-pokeemerald-multiplatform-gba",
+  "name": "Pokémon Emerald — pokeemerald-multiplatform (GBA)",
+  "cover": "pokemon-emerald-multi.webp",
+  "summary": "Emerald recompilado a partir da decompilação, experimental. O card que já existia é o do gbarecomp; este é outro projeto.",
+  "genres": [
+   "RPG"
+  ],
+  "platforms": [
+   "Game Boy Advance"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua ROM US."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua ROM US.",
+  "notes": "Pede: build 32-bit (armeabi-v7a) — não instala em aparelho só-64-bit; compilar pode ser necessário. Android mínimo não confirmado. · Estado: experimental.",
+  "links": {
+   "github": {
+    "owner": "gradenGnostic",
+    "repo": "pokeemerald-multiplatform",
+    "url": "https://github.com/gradenGnostic/pokeemerald-multiplatform"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "the-legend-of-zelda-the-minish-cap-projeto-matheovignaud-gba",
+  "name": "The Legend of Zelda: The Minish Cap — projeto MatheoVignaud (GBA)",
+  "cover": "minish-cap-matheo.webp",
+  "summary": "Minish Cap jogável no Android, com escala e fps ajustáveis; controle recomendado, porque o toque é pequeno. Os cards que já existiam são o TriBA e o Dual Screen; este é outro projeto.",
+  "genres": [
+   "Ação"
+  ],
+  "platforms": [
+   "Game Boy Advance"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua ROM US (baserom.gba) ou EU (baserom_eu.gba)."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua ROM US (baserom.gba) ou EU (baserom_eu.gba).",
+  "notes": "Pede: não confirmado pelo projeto. · Estado: porte Android adicionado na 0.2.0-pre, em maio de 2026.",
+  "links": {
+   "github": {
+    "owner": "MatheoVignaud",
+    "repo": "tmc",
+    "url": "https://github.com/MatheoVignaud/tmc"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "balatro-balatro-mobile-maker-pc",
+  "name": "Balatro — Balatro Mobile Maker (PC)",
+  "cover": "balatro-mobile-maker.webp",
+  "summary": "Ferramenta que constrói o APK do Balatro a partir da sua cópia Steam, no PC. O card que já existia é o Balatro Lite; este gera o APK da sua cópia.",
+  "genres": [
+   "Puzzle",
+   "Estratégia"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "seu Balatro.exe/Game.love da Steam."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "seu Balatro.exe/Game.love da Steam.",
+  "notes": "Pede: um PC para gerar o APK; Android mínimo não confirmado. · Estado: beta, em desenvolvimento desde 2024.",
+  "links": {
+   "github": {
+    "owner": "blake502",
+    "repo": "balatro-mobile-maker",
+    "url": "https://github.com/blake502/balatro-mobile-maker"
+   }
+  },
+  "packageName": null
+ },
+ {
   "id": "five-nights-at-frickbear-s-3-frickbears3ds",
   "name": "Five Nights at Frickbear's 3 — Frickbears3DS",
   "cover": "frickbears3-ds.webp",

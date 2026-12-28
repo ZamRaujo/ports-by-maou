@@ -3,7 +3,7 @@
   "id": "pc",
   "name": "PC",
   "gamesPlatformLabel": "PC",
-  "description": "410 portes de PC no catálogo."
+  "description": "415 portes de PC no catálogo."
  },
  {
   "id": "xbox-360",
@@ -15,7 +15,7 @@
   "id": "switch",
   "name": "Switch",
   "gamesPlatformLabel": "Switch",
-  "description": "63 portes de Switch no catálogo."
+  "description": "65 portes de Switch no catálogo."
  },
  {
   "id": "xbox",
@@ -24,22 +24,22 @@
   "description": "47 portes de Xbox no catálogo."
  },
  {
-  "id": "nintendo-64",
-  "name": "Nintendo 64",
-  "gamesPlatformLabel": "Nintendo 64",
-  "description": "36 portes de Nintendo 64 no catálogo."
- },
- {
   "id": "playstation-2",
   "name": "PlayStation 2",
   "gamesPlatformLabel": "PlayStation 2",
-  "description": "36 portes de PlayStation 2 no catálogo."
+  "description": "37 portes de PlayStation 2 no catálogo."
+ },
+ {
+  "id": "nintendo-64",
+  "name": "Nintendo 64",
+  "gamesPlatformLabel": "Nintendo 64",
+  "description": "37 portes de Nintendo 64 no catálogo."
  },
  {
   "id": "playstation",
   "name": "PlayStation",
   "gamesPlatformLabel": "PlayStation",
-  "description": "30 portes de PlayStation no catálogo."
+  "description": "31 portes de PlayStation no catálogo."
  },
  {
   "id": "gamecube",
@@ -54,6 +54,12 @@
   "description": "28 portes de Android no catálogo."
  },
  {
+  "id": "game-boy-advance",
+  "name": "Game Boy Advance",
+  "gamesPlatformLabel": "Game Boy Advance",
+  "description": "26 portes de Game Boy Advance no catálogo."
+ },
+ {
   "id": "dos",
   "name": "DOS",
   "gamesPlatformLabel": "DOS",
@@ -64,12 +70,6 @@
   "name": "PSP",
   "gamesPlatformLabel": "PSP",
   "description": "25 portes de PSP no catálogo."
- },
- {
-  "id": "game-boy-advance",
-  "name": "Game Boy Advance",
-  "gamesPlatformLabel": "Game Boy Advance",
-  "description": "24 portes de Game Boy Advance no catálogo."
  },
  {
   "id": "super-nintendo",
@@ -96,6 +96,12 @@
   "description": "15 portes de iPhone OS no catálogo."
  },
  {
+  "id": "xbox-original",
+  "name": "Xbox original",
+  "gamesPlatformLabel": "Xbox original",
+  "description": "14 portes de Xbox original no catálogo."
+ },
+ {
   "id": "arcade",
   "name": "Arcade",
   "gamesPlatformLabel": "Arcade",
@@ -114,10 +120,10 @@
   "description": "13 portes de Wii no catálogo."
  },
  {
-  "id": "xbox-original",
-  "name": "Xbox original",
-  "gamesPlatformLabel": "Xbox original",
-  "description": "13 portes de Xbox original no catálogo."
+  "id": "playstation-4",
+  "name": "PlayStation 4",
+  "gamesPlatformLabel": "PlayStation 4",
+  "description": "12 portes de PlayStation 4 no catálogo."
  },
  {
   "id": "mega-drive",
@@ -126,22 +132,16 @@
   "description": "11 portes de Mega Drive no catálogo."
  },
  {
-  "id": "playstation-4",
-  "name": "PlayStation 4",
-  "gamesPlatformLabel": "PlayStation 4",
-  "description": "10 portes de PlayStation 4 no catálogo."
+  "id": "nintendo-3ds",
+  "name": "Nintendo 3DS",
+  "gamesPlatformLabel": "Nintendo 3DS",
+  "description": "10 portes de Nintendo 3DS no catálogo."
  },
  {
   "id": "game-boy-color",
   "name": "Game Boy Color",
   "gamesPlatformLabel": "Game Boy Color",
   "description": "9 portes de Game Boy Color no catálogo."
- },
- {
-  "id": "nintendo-3ds",
-  "name": "Nintendo 3DS",
-  "gamesPlatformLabel": "Nintendo 3DS",
-  "description": "9 portes de Nintendo 3DS no catálogo."
  },
  {
   "id": "wii-u",
@@ -186,22 +186,28 @@
   "description": "7 portes de GBA no catálogo."
  },
  {
+  "id": "playstation-3",
+  "name": "PlayStation 3",
+  "gamesPlatformLabel": "PlayStation 3",
+  "description": "6 portes de PlayStation 3 no catálogo."
+ },
+ {
   "id": "amiga",
   "name": "Amiga",
   "gamesPlatformLabel": "Amiga",
   "description": "6 portes de Amiga no catálogo."
  },
  {
+  "id": "sega-saturn",
+  "name": "Sega Saturn",
+  "gamesPlatformLabel": "Sega Saturn",
+  "description": "5 portes de Sega Saturn no catálogo."
+ },
+ {
   "id": "dreamcast",
   "name": "Dreamcast",
   "gamesPlatformLabel": "Dreamcast",
   "description": "5 portes de Dreamcast no catálogo."
- },
- {
-  "id": "playstation-3",
-  "name": "PlayStation 3",
-  "gamesPlatformLabel": "PlayStation 3",
-  "description": "5 portes de PlayStation 3 no catálogo."
  },
  {
   "id": "ps1",
@@ -226,12 +232,6 @@
   "name": "Game Boy",
   "gamesPlatformLabel": "Game Boy",
   "description": "4 portes de Game Boy no catálogo."
- },
- {
-  "id": "sega-saturn",
-  "name": "Sega Saturn",
-  "gamesPlatformLabel": "Sega Saturn",
-  "description": "4 portes de Sega Saturn no catálogo."
  },
  {
   "id": "snes",
@@ -274,6 +274,12 @@
   "name": "Amiga AGA",
   "gamesPlatformLabel": "Amiga AGA",
   "description": "2 portes de Amiga AGA no catálogo."
+ },
+ {
+  "id": "n-gage",
+  "name": "N-Gage",
+  "gamesPlatformLabel": "N-Gage",
+  "description": "1 portes de N-Gage no catálogo."
  },
  {
   "id": "32x",

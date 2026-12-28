@@ -15,7 +15,7 @@ COUNTRIES = {"brasil": "🇧🇷 Brasil", "portugal": "🇵🇹 Portugal",
              "hispanofono": "🌎 Hispanófono — Espanha / América Latina",
              "russia": "🇷🇺 Rússia", "indonesia": "🇮🇩 Indonésia",
              "alemanha": "🇩🇪 Alemanha", "filipinas": "🇵🇭 Filipinas",
-             "china": "🇨🇳 China", "polonia": "🇵🇱 Polônia",
+             "china": "🇨🇳 China", "polonia": "🇵🇱 Polônia", "irlanda": "🇮🇪 Irlanda",
              "origem-nao-declarada": "Origem não declarada"}
 GENRES = {"tiro": "Tiro", "acao": "Ação", "aventura": "Aventura", "rpg": "RPG",
           "corrida": "Corrida", "plataforma": "Plataforma", "terror": "Terror",

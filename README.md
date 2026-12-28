@@ -7,7 +7,7 @@
 **Biblioteca e instalador de portes nativos de jogos de console e PC para Android, mantido por MAOU.**
 
 ![Versão](branding/badge-versao.svg)
-![Portes](https://img.shields.io/badge/portes-1.165-00C853)
+![Portes](https://img.shields.io/badge/portes-1.184-00C853)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-00E676)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-22C55E)
 
@@ -23,7 +23,7 @@ O **Heavenly Ports** reúne os portes nativos em um só lugar: você navega pelo
 
 ## Recursos
 
-- **Catálogo com 1.165 portes**, atualizado automaticamente de hora em hora, sem precisar atualizar o APK.
+- **Catálogo com 1.184 portes**, atualizado automaticamente de hora em hora, sem precisar atualizar o APK.
 - **Filtros clicáveis** por país (Brasil, China e Rússia primeiro), plataforma (PS2, PS1, PSP, PS Vita, SNES, Xbox, Atari e mais), gênero, sistema e controle.
 - **Instalador próprio**: o porte instala pelo Heavenly Ports, sem seletor de arquivos do Android.
 - **Relatos da comunidade**: avaliação, aparelho, processador e RAM de quem testou cada porte.
