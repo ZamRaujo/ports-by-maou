@@ -707,9 +707,14 @@ private fun MaoGuide(line: String, compact: Boolean, modifier: Modifier = Modifi
         label = "bob",
     )
     Row(modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        // Avatar redondo, como MAOU pediu no print da tela Bem-vindo (31/12/2026).
         androidx.compose.foundation.Image(
             androidx.compose.ui.res.painterResource(games.portsbymaou.app.R.drawable.mao), contentDescription = "MAO, sua guia de configuração",
-            modifier = Modifier.height(if (compact) 58.dp else 76.dp).graphicsLayer { translationY = dy * density },
+            contentScale = androidx.compose.ui.layout.ContentScale.Crop,
+            modifier = Modifier.size(if (compact) 58.dp else 76.dp)
+                .graphicsLayer { translationY = dy * density }
+                .clip(CircleShape)
+                .border(2.dp, Accent, CircleShape),
         )
         // Bubble with a small tail pointing at MAO.
         val bubble = ap.tagBg
