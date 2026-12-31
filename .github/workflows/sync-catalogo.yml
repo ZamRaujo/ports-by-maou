@@ -21,10 +21,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Importar catalogo
-        env:
-          FONTE_CATALOGO: ${{ secrets.FONTE_CATALOGO }}
         run: |
-          curl -s "$FONTE_CATALOGO" -o /tmp/fonte.html
+          curl -sL "https://ports-android.pages.dev/" -o /tmp/fonte.html
           python3 tools/importar_catalogo.py /tmp/fonte.html
       - name: Verificar mudancas
         id: check
