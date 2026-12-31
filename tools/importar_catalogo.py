@@ -20,7 +20,8 @@ COUNTRIES = {"brasil": "🇧🇷 Brasil", "portugal": "🇵🇹 Portugal",
 GENRES = {"tiro": "Tiro", "acao": "Ação", "aventura": "Aventura", "rpg": "RPG",
           "corrida": "Corrida", "plataforma": "Plataforma", "terror": "Terror",
           "estrategia": "Estratégia", "esporte": "Esporte", "luta": "Luta",
-          "puzzle": "Puzzle", "simulacao": "Simulação"}
+          "puzzle": "Puzzle", "simulacao": "Simulação", "arcade": "Arcade",
+          "musica": "Música", "visualnovel": "Romance visual"}
 
 
 TRADUCOES_REQUER = [
@@ -97,6 +98,10 @@ for is_radar, attrs, body in cards:
         if ext:
             links["source"] = ext.group(1)
     notes = " · ".join(f"{k}: {v}" for k, v in facts.items() if k in ("Pede", "Estado", "⚠️ Alerta"))
+    oficial = "oficial" in (re.search(r'data-cat="([^"]*)"', attrs) or [None, ""])[1].split()
+    preco_m = re.search(r"US\$\s*([\d.,]+)", body)
+    preco = float(preco_m.group(1).replace(",", ".")) if oficial and preco_m else 0
+    pkg_m = re.search(r"play\.google\.com/store/apps/details\?id=([\w.]+)", body)
     item = {
         "id": gid, "name": name,
         "cover": img.group(1) if img else None,
@@ -104,14 +109,15 @@ for is_radar, attrs, body in cards:
         "genres": genres,
         "platforms": [plat] if plat else [],
         "country": country,
-        "port": {"type": "Não oficial", "readyToRun": None if radar_cat else False,
-                 "requiresGameFiles": [traduzir_requer(facts["Você traz"])] if "Você traz" in facts else []},
-        "pricing": {"price": 0, "isFree": True},
+        "port": {"type": "Oficial" if oficial else "Não oficial",
+                 "readyToRun": None if radar_cat else oficial,
+                 "requiresGameFiles": [] if oficial else ([traduzir_requer(facts["Você traz"])] if "Você traz" in facts else [])},
+        "pricing": {"price": preco, "isFree": not oficial},
         "installSummary": facts.get("Você traz"),
         "dates": dates,
         "notes": notes or None,
         "links": links,
-        "packageName": _old_pkg.get(gid) or (_old_pkg.get(f"gh:{links['github']['owner'].lower()}/{links['github']['repo'].lower()}") if links.get("github") else None),
+        "packageName": (pkg_m.group(1) if pkg_m else None) or _old_pkg.get(gid) or (_old_pkg.get(f"gh:{links['github']['owner'].lower()}/{links['github']['repo'].lower()}") if links.get("github") else None),
     }
     if radar_cat:
         item["radarCategory"] = radar_cat
