@@ -1,5 +1,293 @@
 [
  {
+  "id": "dispatch-oficial-android",
+  "name": "Dispatch — oficial Android",
+  "cover": "dispatch-oficial-android.webp",
+  "summary": "Versão oficial para Android da aventura narrativa de super-heróis da AdHoc Studio, refeita para toque e jogo na vertical; os quatro primeiros episódios são grátis.",
+  "genres": [
+   "Estratégia",
+   "RPG"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Oficial",
+   "readyToRun": true,
+   "requiresGameFiles": []
+  },
+  "pricing": {
+   "price": 19.99,
+   "isFree": false
+  },
+  "installSummary": "pronto para jogar: episódios 1 a 4 grátis; jogo completo por US$ 19,99 na Google Play.",
+  "dates": {
+   "added": "2026-12-31"
+  },
+  "notes": "Pede: conferir requisitos na Google Play. · Estado: lançamento oficial em 09/12/2026 (AdHoc Studio), modos Cinemático e Dinâmico. · ⚠️ Alerta: ",
+  "links": {
+   "source": "https://play.google.com/store/apps/details?id=com.adhoc.dispatch"
+  },
+  "packageName": "com.adhoc.dispatch"
+ },
+ {
+  "id": "replaced-oficial-android",
+  "name": "REPLACED — oficial Android",
+  "cover": "replaced-oficial-android.webp",
+  "summary": "Versão oficial para Android do platformer narrativo 2.5D cyberpunk da Sad Cat Studios, portado pela The Knights of U; compra única no programa Google Play Games.",
+  "genres": [
+   "Plataforma",
+   "Ação"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "country": "🇵🇱 Polônia",
+  "port": {
+   "type": "Oficial",
+   "readyToRun": true,
+   "requiresGameFiles": []
+  },
+  "pricing": {
+   "price": 19.99,
+   "isFree": false
+  },
+  "installSummary": "pronto para jogar: compra na Google Play por US$ 19,99.",
+  "dates": {
+   "added": "2026-12-31"
+  },
+  "notes": "Pede: conferir requisitos na Google Play. · Estado: lançamento oficial em 08/12/2026 (Atari/Sad Cat Studios, porte The Knights of U). · ⚠️ Alerta: ",
+  "links": {
+   "source": "https://play.google.com/store/apps/details?id=com.thunderful.replaced4mobile"
+  },
+  "packageName": "com.thunderful.replaced4mobile"
+ },
+ {
+  "id": "battlefield-2142-openbf2142",
+  "name": "Battlefield 2142 — OpenBF2142",
+  "cover": "battlefield-2142-openbf2142.webp",
+  "summary": "Primeiro APK pronto de Battlefield 2142 para Android, a partir da decompilação do motor, sem arquivos do jogo incluídos.",
+  "genres": [
+   "Ação",
+   "Tiro"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua cópia de Battlefield 2142 1.51."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua cópia de Battlefield 2142 1.51.",
+  "dates": {
+   "added": "2026-12-31"
+  },
+  "notes": "Pede: Android 9+, arm64, Vulkan. · Estado: primeira versão (2026.12.29, sami16kazah); testado só num Galaxy A25, partes novas ainda sem teste em partida no celular; filmes de introdução e chat de voz desligados. · ⚠️ Alerta: trocar de assinatura obriga desinstalar e os arquivos do jogo vão junto — guardar cópia da pasta.",
+  "links": {
+   "github": {
+    "owner": "sami16kazah",
+    "repo": "open-bf2142-adnroid",
+    "url": "https://github.com/sami16kazah/open-bf2142-adnroid"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "pokemon-pinball-ruby-sapphire-new-pokepinball",
+  "name": "Pokémon Pinball: Ruby & Sapphire — new-pokepinball",
+  "cover": "pokemon-pinball-ruby-sapphire-new-pokepinball.webp",
+  "summary": "Remasterização a partir da decompilação pret, com mesas em 3D, modo clássico e português brasileiro entre os 7 idiomas; nada do jogo original incluído.",
+  "genres": [
+   "Puzzle"
+  ],
+  "platforms": [
+   "Game Boy Advance"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua ROM americana (BPPE, .gba de 8 MB)."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua ROM americana (BPPE, .gba de 8 MB).",
+  "dates": {
+   "added": "2026-12-31"
+  },
+  "notes": "Pede: Android 8.0+, OpenGL ES 3.1; internet só na primeira abertura para baixar os modelos 3D uma vez. · Estado: primeira versão pública 1.0.0 (ZallaxDev), jogável, toque e controle, retrato e paisagem. · Atualizar por cima sem desinstalar, senão os saves somem.",
+  "links": {
+   "github": {
+    "owner": "ZallaxDev",
+    "repo": "new-pokepinball",
+    "url": "https://github.com/ZallaxDev/new-pokepinball"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "road-rash-rashroad-road-rash-decomp",
+  "name": "Road Rash — rashroad (Road Rash Decomp)",
+  "cover": "road-rash-rashroad.webp",
+  "summary": "Recompilação estática da versão de PC refeita para rodar nativa no Android, com toque editável, controle, widescreen opcional e exportação de saves; sem arte, som ou pistas incluídos.",
+  "genres": [
+   "Corrida",
+   "Ação"
+  ],
+  "platforms": [
+   "PC"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua cópia Steam da edição 30th Anniversary."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua cópia Steam da edição 30th Anniversary.",
+  "dates": {
+   "added": "2026-12-31"
+  },
+  "notes": "Pede: Android 8.0+, arm64; cerca de 180 MB importados, ou 480 MB com os vídeos. · Estado: v1.2.5 (driftywinds), em desenvolvimento; recursos anunciados ainda sem conferência ampla em aparelho segundo os próprios registros do projeto. · ⚠️ Alerta: projeto muito novo e feito com agentes de IA segundo o autor — conferir antes de confiar.",
+  "links": {
+   "github": {
+    "owner": "driftywinds",
+    "repo": "rashroad",
+    "url": "https://github.com/driftywinds/rashroad"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "motorstorm-arctic-edge-msaeps2recompandroid-ps2",
+  "name": "MotorStorm: Arctic Edge — MSAEPS2RecompAndroid (PS2)",
+  "cover": "motorstorm-arctic-edge-msaeps2recompandroid.webp",
+  "summary": "Recompilação estática da versão de PlayStation 2 para Android nativo arm64; sem dados do jogo incluídos.",
+  "genres": [
+   "Corrida"
+  ],
+  "platforms": [
+   "PlayStation 2"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua imagem de disco da versão de PS2."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua imagem de disco da versão de PS2.",
+  "dates": {
+   "added": "2026-12-31"
+  },
+  "notes": "Pede: arm64; requisitos completos não documentados pelo projeto (sem README). · Estado: v0.1.0 (KushagraSingh78), primeira build de depuração (app-debug.apk), alpha — para testar, não para jogar todo dia. · ⚠️ Alerta: desempenho anunciado não verificado.",
+  "links": {
+   "github": {
+    "owner": "KushagraSingh78",
+    "repo": "MSAEPS2RecompAndroid",
+    "url": "https://github.com/KushagraSingh78/MSAEPS2RecompAndroid"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "motorstorm-arctic-edge-psprecomp-msae-psp",
+  "name": "MotorStorm: Arctic Edge — PSPRecomp-MSAE (PSP)",
+  "cover": "motorstorm-arctic-edge-psprecomp-msae.webp",
+  "summary": "Recompilação estática da versão de PSP dentro do framework PSPRecomp, rodando nativa no Android; sem arquivos do jogo incluídos.",
+  "genres": [
+   "Corrida"
+  ],
+  "platforms": [
+   "PSP"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua cópia da versão de PSP."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua cópia da versão de PSP.",
+  "dates": {
+   "added": "2026-12-31"
+  },
+  "notes": "Pede: seguir o guia do perfil do jogo no repositório. · Estado: v0.2.0 (coole42-pixel), inicial, sem testes amplos relatados. · Achado na conferência de 31/12/2026: é um segundo porte do mesmo jogo, diferente do de PS2.",
+  "links": {
+   "github": {
+    "owner": "coole42-pixel",
+    "repo": "PSPRecomp-MSAE",
+    "url": "https://github.com/coole42-pixel/PSPRecomp-MSAE"
+   }
+  },
+  "packageName": null
+ },
+ {
+  "id": "metroid-prime-2-echoes-echoes-unbound",
+  "name": "Metroid Prime 2: Echoes — Echoes Unbound",
+  "cover": "metroid-prime-2-echoes-echoes-unbound.webp",
+  "summary": "Porte nativo a partir da decompilação PrimeDecomp, com multiplayer, widescreen e controles personalizáveis; nenhum conteúdo do jogo incluído.",
+  "genres": [
+   "Ação"
+  ],
+  "platforms": [
+   "GameCube"
+  ],
+  "country": "Origem não declarada",
+  "port": {
+   "type": "Não oficial",
+   "readyToRun": false,
+   "requiresGameFiles": [
+    "sua imagem de disco do GameCube ou da Trilogy."
+   ]
+  },
+  "pricing": {
+   "price": 0,
+   "isFree": true
+  },
+  "installSummary": "sua imagem de disco do GameCube ou da Trilogy.",
+  "dates": {
+   "added": "2026-12-31"
+  },
+  "notes": "Pede: Android arm64. · Estado: pré-lançamento jogável (Odrannnn; fork Timdeuces na v0.16.0). · ⚠️ Alerta: o repositório original do autor saiu do ar; o link vai para o fork que mantém o código — assinatura pode diferir do original, guardar saves antes de trocar de build.",
+  "links": {
+   "github": {
+    "owner": "Timdeuces",
+    "repo": "MetroidPrime2Port",
+    "url": "https://github.com/Timdeuces/MetroidPrime2Port"
+   }
+  },
+  "packageName": null
+ },
+ {
   "id": "bulk-slash-decompilacao-porte-nativo-saturn",
   "name": "Bulk Slash — decompilação + porte nativo (Saturn)",
   "cover": "bulk-slash.webp",
@@ -996,7 +1284,9 @@
   "cover": "29c71eb46c.webp",
   "summary": "Porte não oficial de fãs (projeto Adolfheim) de A Dance of Fire and Ice para Android, testado pelo autor em um aparelho (POCO F7).",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade",
+   "Música"
   ],
   "platforms": [
    "Android"
@@ -1379,7 +1669,8 @@
   "cover": "bf34e77b16.webp",
   "summary": "Desofuscação e recompilação do Flappy Bird original (projeto reFlappy), atualizada para Android moderno.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Android"
@@ -1418,7 +1709,9 @@
   "summary": "Cliente open source decompilado (OpenDash) de Geometry Dash 2.2091, o mais fiel possível ao original; é preciso ter a própria cópia do jogo.",
   "genres": [
    "Plataforma",
-   "Ação"
+   "Ação",
+   "Arcade",
+   "Música"
   ],
   "platforms": [
    "Android"
@@ -1724,7 +2017,8 @@
   "summary": "Recompilação de SHADOWGUN para Android. Campanha + expansão THE LEFTOVER, offline, com controle.",
   "genres": [
    "Tiro",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Android"
@@ -1838,7 +2132,8 @@
   "cover": "35c73b6c33.webp",
   "summary": "Versão revivida e 100% offline de Spider-Man Unlimited: as partes que eram do servidor (eventos e portais) foram reconstruídas no aparelho.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Android"
@@ -2104,7 +2399,8 @@
   "summary": "Reimplementação independente em Godot do jogo arcade Donkey Kong (não é um emulador), com opções de exibição; o autor declara não ter testado em aparelho Android real e as conquistas ainda são rascunho. O APK sem ROM importa gráficos e som do seu próprio dkong.zip versão US.",
   "genres": [
    "Plataforma",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Arcade"
@@ -2182,7 +2478,8 @@
   "summary": "Remake nativo não oficial em HD de Moon Patrol, feito em Godot; no Android é preview ainda sem teste em aparelho físico. Requer sua ROM de arcade original da Irem (mpatrol.zip).",
   "genres": [
    "Tiro",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Arcade"
@@ -2259,7 +2556,8 @@
   "summary": "Recompilação estática do arcade Model 3 Sega Rally 2 (1998), em beta. Requer sua ROM de Arcade.",
   "genres": [
    "Corrida",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Arcade"
@@ -2299,7 +2597,8 @@
   "genres": [
    "Corrida",
    "Esporte",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Arcade"
@@ -2415,7 +2714,8 @@
   "summary": "Ultimate Mortal Kombat 3 (arcade, rev. 1.2) com o código do jogo reescrito em Rust função por função e validado contra o original, com lobby online, controles por toque e suporte a controles. Requer seu próprio umk3.zip do MAME. Versão de testes.",
   "genres": [
    "Luta",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Arcade"
@@ -2456,7 +2756,8 @@
    "Ação",
    "Tiro",
    "Estratégia",
-   "Simulação"
+   "Simulação",
+   "Arcade"
   ],
   "platforms": [
    "DOS"
@@ -2649,7 +2950,8 @@
   "summary": "Day of the Viper 3D: recriação não oficial em C de Day of the Viper (Accolade, 1989), reconstruída por engenharia reversa do executável de DOS, com visão 3D em tempo real dos corredores (ou visão clássica passo a passo), suporte total a controles físicos e de toque, e gráficos e músicas opcionais do Amiga. Usa seus…",
   "genres": [
    "Ação",
-   "Estratégia"
+   "Estratégia",
+   "Arcade"
   ],
   "platforms": [
    "DOS"
@@ -2998,7 +3300,8 @@
   "summary": "Decompilação de Operation Carnage para DOS. Requer seus arquivos de jogo de DOS.",
   "genres": [
    "Tiro",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "DOS"
@@ -3230,7 +3533,8 @@
   "cover": "32d482d49e.webp",
   "summary": "Recompilação estática de Tristan para DOS. Requer seus arquivos de jogo do DOS.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "DOS"
@@ -3269,7 +3573,8 @@
   "summary": "Port livre do clássico Tyrian 2000 (DOS). Os dados do jogo são freeware e entram à parte.",
   "genres": [
    "Tiro",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "DOS"
@@ -4118,7 +4423,8 @@
   "summary": "Reimplementação nativa em C/SDL3 de Mario Kart: Super Circuit com qualquer resolução, fps destravado, tela dividida e mods. Precisa da sua ROM americana de GBA.",
   "genres": [
    "Corrida",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Game Boy Advance"
@@ -4422,7 +4728,8 @@
   "summary": "Super Monkey Ball Jr em recompilação estática (fase 2), mas o APK da release ainda é a casca mGBA (recompilado só compilando do próprio ROM). Foco em Wear OS (relógio), com app de celular. Requer sua ROM de GBA.",
   "genres": [
    "Puzzle",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Game Boy Advance"
@@ -4618,7 +4925,8 @@
   "summary": "Recompilação estática experimental que usa o giroscópio do celular. Precisa da sua ROM de GBA.",
   "genres": [
    "Puzzle",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Game Boy Advance"
@@ -4733,7 +5041,8 @@
   "cover": "8bf82ef719.webp",
   "summary": "Pinball NS: emulador GBC com hooks nas rotinas do Pokémon Pinball (também roda Pinball Generations 1.6). Requer sua ROM de GBC.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Game Boy Color"
@@ -5005,7 +5314,8 @@
   "summary": "Recompilação estática de Crazy Taxi para GameCube. Requer a sua ROM de GameCube.",
   "genres": [
    "Corrida",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "GameCube"
@@ -5198,7 +5508,8 @@
   "summary": "Recompilação experimental de Mario Kart: Double Dash!! (GameCube) com renderização em OpenGL ES e controles de toque. Precisa da sua ISO do jogo.",
   "genres": [
    "Corrida",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "GameCube"
@@ -5659,7 +5970,8 @@
   "cover": "f8ec8799ef.webp",
   "summary": "Bounce Classic: APK nativo completo (~96 KB) do clássico Bounce de J2ME.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Java ME (J2ME)"
@@ -6197,7 +6509,8 @@
   "cover": "5de903bcd7.webp",
   "summary": "Port nativo em C de Golden Axe (Mega Drive/Genesis) a partir de análise e descompilação, com remaster HD opcional. Em desenvolvimento. Requer sua ROM.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Mega Drive"
@@ -6235,7 +6548,8 @@
   "cover": "0df37c2b3d.webp",
   "summary": "Native port of Paperboy (Sega Genesis, Tengen 1991), statically recompiled from 68000 to C, with save states, rewind, widescreen, a CRT filter, analog steering and touch controls. Requires your own ROM.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Mega Drive"
@@ -7284,7 +7598,8 @@
   "summary": "G-Diffuser: source port decompilado (libultraship) de F-Zero X (N64) com o Expansion Kit do 64DD.",
   "genres": [
    "Corrida",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Nintendo 64"
@@ -7748,7 +8063,8 @@
   "summary": "Recompilação estática de South Park para N64. Requer sua ROM de N64.",
   "genres": [
    "Tiro",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Nintendo 64"
@@ -8603,7 +8919,8 @@
   "summary": "Redbound: source port/reimplementação de Bounce Evolution (Nokia N900, 2009), sem emulação. Requer os seus ficheiros de jogo da Nokia N900.",
   "genres": [
    "Plataforma",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Nokia N900"
@@ -9179,7 +9496,8 @@
   "genres": [
    "Tiro",
    "Puzzle",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Outra"
@@ -9447,7 +9765,8 @@
   "cover": "ee270280ab.webp",
   "summary": "Porte Unity (IL2CPP arm64) de Akane: APK genérico que monta a OBB a partir da cópia do usuário.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -9641,7 +9960,8 @@
   "cover": "7b9712c01b.webp",
   "summary": "Decompilação + porte SDL3 de Apeiron (Mac clássico 68k/PPC, Mac OS 7/8/9). Requer sua cópia do jogo.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Mac clássico"
@@ -10033,7 +10353,8 @@
    "Tiro",
    "RPG",
    "Terror",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -11553,7 +11874,8 @@
   "summary": "Port nativo da aventura de 1994 com os dados do jogo incluídos: eles se preparam no primeiro uso.",
   "genres": [
    "Ação",
-   "Terror"
+   "Terror",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -11903,7 +12225,9 @@
   "name": "Fate/stay night REMASTERED Native",
   "cover": "dabd31853e.webp",
   "summary": "Reimplementação nativa do zero do motor de Fate/stay night REMASTERED que lê diretamente os arquivos de dados originais da Steam, com suporte a toque e controle. As chaves de descriptografia são geradas no PC a partir da sua própria instalação.",
-  "genres": [],
+  "genres": [
+   "Romance visual"
+  ],
   "platforms": [
    "PC"
   ],
@@ -12020,7 +12344,8 @@
   "cover": "e55850e0f9.webp",
   "summary": "Recompilação estática de Feeding Frenzy 2 para PC. Sem trazer arquivos: baixe o APK e instale, experiência original incluída no pacote.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -12059,7 +12384,8 @@
   "summary": "Launcher não oficial de Fight'N Rage: o APK vem sem o jogo; copie FIGHT_N_RAGE.exe + pasta data da sua cópia GOG/Steam.",
   "genres": [
    "Ação",
-   "Luta"
+   "Luta",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -12520,7 +12846,8 @@
   "genres": [
    "Ação",
    "Plataforma",
-   "Puzzle"
+   "Puzzle",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -12716,7 +13043,8 @@
   "summary": "Decompilação e modernização em C++ de Gridrunner++ da Llamasoft, com melhor desempenho e gráficos.",
   "genres": [
    "Tiro",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -13110,7 +13438,8 @@
   "genres": [
    "Ação",
    "RPG",
-   "Simulação"
+   "Simulação",
+   "Arcade"
   ],
   "platforms": [
    "macOS"
@@ -13149,7 +13478,8 @@
   "summary": "Port SDL3 de Icy Tower 1.5.1 construído a partir de uma reconstrução correspondente do código do jogo original, com simulação fixa de 50 Hz, interpolação opcional, widescreen e controles por toque ou gamepad.",
   "genres": [
    "Plataforma",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -13576,7 +13906,9 @@
   "name": "Katawa Shoujo: Re-Engineered",
   "cover": "c4232199c9.webp",
   "summary": "Refactor completo em Ren'Py 8 da visual novel Katawa Shoujo (repo é espelho). APK Android pronto na release.",
-  "genres": [],
+  "genres": [
+   "Romance visual"
+  ],
   "platforms": [
    "PC"
   ],
@@ -13651,7 +13983,8 @@
   "cover": "e2e87bad05.webp",
   "summary": "Jogo de fã completo de pesca (minigame expandido), para Windows, Android e navegador. APK na release.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -14152,7 +14485,9 @@
   "name": "Mahoyo: Witch on the Holy Night",
   "cover": "624eac8038.webp",
   "summary": "Port nativo não oficial da visual novel Mahoyo: Witch on the Holy Night (edição Steam); o app baixa os dados direto no celular, sem PC.",
-  "genres": [],
+  "genres": [
+   "Romance visual"
+  ],
   "platforms": [
    "PC"
   ],
@@ -14767,7 +15102,8 @@
   "cover": "2e27950bf2.webp",
   "summary": "DrillPod: launcher para Android dedicado a Motherload (XGen Studios, 2004), com suporte a gamepad, controles de toque e painel em segunda tela.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -14885,7 +15221,8 @@
   "genres": [
    "Plataforma",
    "Luta",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -15079,7 +15416,8 @@
    "Ação",
    "Tiro",
    "RPG",
-   "Simulação"
+   "Simulação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -15543,7 +15881,8 @@
   "cover": "8ffa0be000.webp",
   "summary": "Decompilação + source port do Pinball Fantasies (DOS, 1992), super beta, testado em Retroid Pocket 6; controles de toque em andamento. Precisa dos dados do jogo.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "DOS"
@@ -15582,7 +15921,8 @@
   "summary": "Reimplementação da edição GOTY. Precisa dos dados da sua cópia.",
   "genres": [
    "Estratégia",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -15854,7 +16194,8 @@
   "summary": "Porte nativo de Post Void com runner GameMaker próprio (bytecode GMS 2.3+ direto no ARM, sem emulação). Requer o data.win da sua cópia Steam v1.4C.",
   "genres": [
    "Tiro",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -16949,7 +17290,8 @@
   "cover": "6478532df6.webp",
   "summary": "Reconstrução de fã de Rollerbot: A Time Journey, feita para o AYN Thor (2 telas); ~85% pronto, 14 fases rodam, teste só em emulador. Requer disco/imagem ISO-BIN/ZIP instalado.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -18113,7 +18455,8 @@
    "Ação",
    "RPG",
    "Estratégia",
-   "Simulação"
+   "Simulação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -19430,6 +19773,7 @@
   "cover": "45b4f6f2d2.webp",
   "summary": "Versão Android em Ren'Py (visual novel) de Therapy with Dr Albert Krueger, feita por Unkzittys.",
   "genres": [
+   "Romance visual",
    "Terror"
   ],
   "platforms": [
@@ -19584,7 +19928,8 @@
   "summary": "Porte SDL2 sobre a decompilação da comunidade de Touhou 6; projeto arquivado/sem manutenção ativa. Vulkan é backend opcional (padrão OpenGL).",
   "genres": [
    "Tiro",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -19623,7 +19968,8 @@
   "summary": "Reimplementação clean-room em Rust de Touhou 8: Imperishable Night. Precisa dos arquivos da sua cópia.",
   "genres": [
    "Tiro",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -19853,7 +20199,8 @@
   "summary": "Recompilação estática de Ultra Street Fighter IV (PC, Steam) com Vulkan 1.1; há APK Android arm64, mas o README diz \"Linux today, Android next\" — estado Android frágil/contraditório. Requer sua cópia Steam.",
   "genres": [
    "Luta",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -20237,7 +20584,10 @@
   "name": "WACCA Reverse — Lily",
   "cover": "00c7fc85d0.webp",
   "summary": "Lily: reimplementação nativa fiel em Rust do jogo de arcade WACCA Reverse, tudo desbloqueado (sem multiplayer/cartões/login). No Android, só testado em emulador de tablet — ainda não em aparelho real.",
-  "genres": [],
+  "genres": [
+   "Arcade",
+   "Música"
+  ],
   "platforms": [
    "Arcade"
   ],
@@ -20577,7 +20927,9 @@
   "name": "Wonderful Everyday/Subarashiki Hibi",
   "cover": "e908624b19.webp",
   "summary": "Port Android do OpenBGI, reimplementação do motor Ethornell/BGI, ajustado para a visual novel Subarashiki Hibi. Traz a pasta da edição em inglês.",
-  "genres": [],
+  "genres": [
+   "Romance visual"
+  ],
   "platforms": [
    "PC"
   ],
@@ -20804,7 +21156,9 @@
   "name": "YU-NO: A Girl Who Chants Love at the Bound of this World",
   "cover": "302a72a65d.webp",
   "summary": "Port Android nativo de YU-NO sobre o motor ai5-sdl2/SDL2, sem assets do jogo. Traz os arquivos da instalação de PC com tradução TLWiki de 2011 (patch de voz do Saturn opcional).",
-  "genres": [],
+  "genres": [
+   "Romance visual"
+  ],
   "platforms": [
    "PC"
   ],
@@ -20880,7 +21234,8 @@
   "summary": "Runner GameMaker (Butterscotch) que roda ZeroRanger a partir da sua cópia Steam, com suporte a controle e tela companheira de toque em portáteis de tela dupla.",
   "genres": [
    "Tiro",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -20956,7 +21311,8 @@
   "cover": "c9ea885d95.webp",
   "summary": "Port não oficial do Zuma Deluxe com o jogo incluído. Atenção ao idioma: o README diz interface em chinês (tradução em andamento), embora a release se chame english-v3.",
   "genres": [
-   "Puzzle"
+   "Puzzle",
+   "Arcade"
   ],
   "platforms": [
    "PC"
@@ -21226,7 +21582,8 @@
   "summary": "Street Fighter X Tekken do PS Vita recompilado para Android arm64, com a GPU traduzida para Vulkan. Requer seu PKG americano e sua licença.",
   "genres": [
    "Luta",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PS Vita"
@@ -21420,7 +21777,9 @@
   "name": "DJMax Portable 3",
   "cover": "d03d7b98eb.webp",
   "summary": "Recompilação de DJMax Portable 3 para PSP, compilada no celular. Traz ISO/CHD das edições KR/JP/US ou PSN US.",
-  "genres": [],
+  "genres": [
+   "Música"
+  ],
   "platforms": [
    "PSP"
   ],
@@ -21456,7 +21815,9 @@
   "name": "DJMAX Portable Clazziquai Edition y Black Square — EmotionalSense-Metro",
   "cover": "913c45fde7.webp",
   "summary": "Recompilação estática de DJMAX Portable Clazziquai Edition e Black Square (PSP, Coreia), construída no aparelho a partir do seu disco. Só ISO KR v1.04/v1.13 (ISO/CSO/ZSO, não CHD).",
-  "genres": [],
+  "genres": [
+   "Música"
+  ],
   "platforms": [
    "PSP"
   ],
@@ -21723,7 +22084,9 @@
   "name": "K-On! Hōkago Live!!",
   "cover": "062c0e9ef9.webp",
   "summary": "Recompilação estática de K-On! Hōkago Live!! (PSP), versão 0.8.2 beta. Requer sua ISO ou CSO do jogo.",
-  "genres": [],
+  "genres": [
+   "Música"
+  ],
   "platforms": [
    "PSP"
   ],
@@ -22185,7 +22548,9 @@
   "name": "Bust a Groove",
   "cover": "d082d11863.webp",
   "summary": "OpenGroove: engine nova reimplementada de Bust a Groove (PS1), jogada a partir do seu disco, com netplay e RetroAchievements em beta. Suporta as versões europeia, americana e japonesa.",
-  "genres": [],
+  "genres": [
+   "Música"
+  ],
   "platforms": [
    "PlayStation"
   ],
@@ -22298,7 +22663,9 @@
   "name": "Crash Bash",
   "cover": "b3f635fff1.webp",
   "summary": "Decompilação para C + port nativo de Crash Bash (PS1), com APK Android na release; o remaster beta é só Windows. Requer seu disco USA ou europeu.",
-  "genres": [],
+  "genres": [
+   "Arcade"
+  ],
   "platforms": [
    "PlayStation"
   ],
@@ -22875,7 +23242,9 @@
   "name": "Serial Experiments Lain",
   "cover": "d113cf75b7.webp",
   "summary": "Decompilação + cliente nativo de Serial Experiments Lain (PS1), aventura/visual novel. Requer os discos 1 e 2 japoneses.",
-  "genres": [],
+  "genres": [
+   "Romance visual"
+  ],
   "platforms": [
    "PlayStation"
   ],
@@ -23106,7 +23475,9 @@
   "name": "Vib-Ribbon",
   "cover": "27db75563c.webp",
   "summary": "Versão de fã de Vib-Ribbon (PS1) com lógica própria em C++ portátil (projeto Vib-Ribbon VR, também Windows/Quest); Android experimental, com toque ou controle e tela deitada. Requer sua imagem europeia.",
-  "genres": [],
+  "genres": [
+   "Música"
+  ],
   "platforms": [
    "PlayStation"
   ],
@@ -23603,6 +23974,7 @@
   "cover": "e758b4d37e.webp",
   "summary": "Mikazuki X3: porte nativo de Kamaitachi no Yoru ×3 (PS2) com runtime/lógica próprios, pacote de teste; Android conferido em emulador, falta retorno em aparelho real. Requer sua ISO japonesa; texto JP/ZH/EN.",
   "genres": [
+   "Romance visual",
    "Terror"
   ],
   "platforms": [
@@ -24379,7 +24751,9 @@
   "name": "WHITE ALBUM2",
   "cover": "956d27c47d.webp",
   "summary": "WHITE ALBUM2, visual novel, rodando a partir dos arquivos .pak originais da sua cópia (entradas Main/Special Contents).",
-  "genres": [],
+  "genres": [
+   "Romance visual"
+  ],
   "platforms": [
    "PlayStation 3"
   ],
@@ -24417,7 +24791,8 @@
   "summary": "Loader OCTR + JIT FEX + renderizador shadPS4/Turnip que executa sua cópia de PS4 de Crash Team Racing Nitro-Fueled no Android, beta público. Requer o jogo com update e ~22 GB de espaço.",
   "genres": [
    "Corrida",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "PlayStation 4"
@@ -24806,7 +25181,8 @@
   "cover": "5d433f2060.webp",
   "summary": "Recompilação estática de Fighters Megamix (Saturn, SH-2→C++, sem emulador e sem BIOS), com toque, controle e online rollback. Requer sua imagem de disco USA.",
   "genres": [
-   "Luta"
+   "Luta",
+   "Arcade"
   ],
   "platforms": [
    "Sega Saturn"
@@ -24920,7 +25296,8 @@
   "cover": "bac2fe88af.webp",
   "summary": "Saturn Bomberman em build playtest: as sessões são gravadas e enviadas ao autor a cada 10 min e ao sair (sem código de tester, ficam no aparelho). Requer seu disco US.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Sega Saturn"
@@ -25380,7 +25757,8 @@
   "cover": "3be0411116.webp",
   "summary": "Recompilação estática de Super Bomberman 4 (SNES) em build de teste privada: o APK do repo embute a ROM do autor — o README alerta não tornar público com esse artefato. Requer sua ROM japonesa na revisão exata.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Super Nintendo"
@@ -25418,7 +25796,8 @@
   "cover": "6eaec26936.webp",
   "summary": "Recompilação estática de Super Bomberman 5 para SNES. Requer sua ROM de SNES.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Super Nintendo"
@@ -25724,7 +26103,8 @@
   "cover": "63c3db2406.webp",
   "summary": "Porte nativo Android de Zombies Ate My Neighbors (SNES). Requer sua ROM USA.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Super Nintendo"
@@ -25763,7 +26143,8 @@
   "summary": "Recompilação estática experimental (alpha) de Alex Kidd in Miracle World DX (Switch), feita com nx2android. Precisa do seu dump NSP e das suas prod.keys.",
   "genres": [
    "Ação",
-   "Plataforma"
+   "Plataforma",
+   "Arcade"
   ],
   "platforms": [
    "Switch"
@@ -26345,7 +26726,9 @@
   "cover": "9681662d58.webp",
   "summary": "DivaMix+: porte nativo não oficial de Hatsune Miku: Project DIVA Mega Mix (Switch) em nx2android customizado, com otimizações Mali, mods e toque customizado. Roda em Mali-G57 MC2 no preset médio a 30 fps. Requer sua cópia USA + update 1.0.6 + prod.keys.",
   "genres": [
-   "Ação"
+   "Ação",
+   "Arcade",
+   "Música"
   ],
   "platforms": [
    "Switch"
@@ -26501,7 +26884,8 @@
   "summary": "MK8D-Launcher: Mario Kart 8 Deluxe (Switch) rodando nativamente, só em Snapdragon médio/alto. Requer seu pacote de dados 3.0.5 (ou .nsp + prod.keys).",
   "genres": [
    "Corrida",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Switch"
@@ -27467,7 +27851,9 @@
   "name": "Tsukihime: A Piece of Blue Glass Moon",
   "cover": "f5332ebc2a.webp",
   "summary": "Tsukihime: A Piece of Blue Glass Moon (Switch), visual novel, recompilada no próprio celular a partir do seu dump (edições JP e global).",
-  "genres": [],
+  "genres": [
+   "Romance visual"
+  ],
   "platforms": [
    "Switch"
   ],
@@ -27503,7 +27889,9 @@
   "name": "Umineko: The Symphony of Catbox and Dreams",
   "cover": "d6176ef1f8.webp",
   "summary": "Open Catbox: Umineko no Naku Koro ni Saku (Switch), visual novel reconstruída para rodar nativamente, em inglês com o patch Catbox e toque no Android. Requer seu NSP/XCI/.nup + prod.keys.",
-  "genres": [],
+  "genres": [
+   "Romance visual"
+  ],
   "platforms": [
    "Switch"
   ],
@@ -27657,7 +28045,8 @@
   "summary": "FAST Fusion Recomp: recompilação nativa de FAST Fusion (Switch 2, update 1.4) com toque, giroscópio e controle. O APK Android é o 1.0.0 (a v1.1.0 é Windows/Linux, APK inalterado). O pacote .fastpack é montado no launcher Windows a partir da sua cópia.",
   "genres": [
    "Corrida",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Switch 2"
@@ -27887,6 +28276,7 @@
   "cover": "096cf15a95.webp",
   "summary": "Muscle March Recomp: recompilação de Muscle March (WiiWare) em beta, jogo inteiro jogável (foco do README é PC, mas há APK). Requer seu WAD USA + common key.",
   "genres": [
+   "Arcade",
    "Ação"
   ],
   "platforms": [
@@ -28541,7 +28931,8 @@
   "summary": "Recompilação de Dead or Alive 3 (Xbox) em alpha (pré-release): menu e luta testados, campanha completa não. Requer sua ISO USA.",
   "genres": [
    "Luta",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Xbox"
@@ -28925,7 +29316,8 @@
   "genres": [
    "Plataforma",
    "Corrida",
-   "Esporte"
+   "Esporte",
+   "Música"
   ],
   "platforms": [
    "Xbox"
@@ -29505,7 +29897,8 @@
   "summary": "Recompilação de Street Fighter III: 3rd Strike (Xbox). Precisa do seu disco .iso/.zip/.7z.",
   "genres": [
    "Luta",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Xbox"
@@ -31135,7 +31528,9 @@
   "name": "Guitar Hero Series",
   "cover": "2500f5a54f.webp",
   "summary": "Guitar Dream Engine: reimplementação das engines de Guitar Hero/Rock Band (sem código/assets originais), com vários jogos parciais e bases PS2/Xbox 360/DS/Xbox One. Precisa da sua mídia original ripada (ISO/ROM).",
-  "genres": [],
+  "genres": [
+   "Música"
+  ],
   "platforms": [
    "Xbox 360"
   ],
@@ -31212,7 +31607,8 @@
   "genres": [
    "Plataforma",
    "Tiro",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Xbox 360"
@@ -31329,7 +31725,8 @@
   "summary": "Recompilação experimental de Midnight Club: Los Angeles Complete Edition (Xbox 360) — desenvolvimento pausado e repositório arquivado, sem suporte ativo. Precisa dos 13 arquivos extraídos da Complete Edition (~6,2 GB livres).",
   "genres": [
    "Corrida",
-   "Ação"
+   "Ação",
+   "Arcade"
   ],
   "platforms": [
    "Xbox 360"
@@ -33181,7 +33578,9 @@
   "name": "Miku Flick/02",
   "cover": "ddeb6cd5a2.webp",
   "summary": "Reimplementação clean-room de Miku Flick/02 em C11/SDL2 a partir de engenharia reversa. Precisa do seu IPA descriptografado 1.1.5; cada release é assinada com chave diferente, atualizar exige desinstalar.",
-  "genres": [],
+  "genres": [
+   "Música"
+  ],
   "platforms": [
    "iPhone OS"
   ],
@@ -33219,7 +33618,8 @@
   "summary": "OpenMinotaur: reconstrução em C++ dos jogos iOS do Minotaur Project da Llamasoft — os 9 jogos e assets vêm incluídos com permissão do autor, nada a trazer. Qualificação em aparelho real ainda em andamento.",
   "genres": [
    "Ação",
-   "Puzzle"
+   "Puzzle",
+   "Arcade"
   ],
   "platforms": [
    "iPhone OS"
@@ -33296,7 +33696,8 @@
   "cover": "9b606248a6.webp",
   "summary": "Descompilação aprimorada de Om Nom: Candy Flick + portada ao Unity 6.4, APK completo — nada a trazer.",
   "genres": [
-   "Puzzle"
+   "Puzzle",
+   "Arcade"
   ],
   "platforms": [
    "iPhone OS"
@@ -33334,7 +33735,8 @@
   "cover": "6887403505.webp",
   "summary": "Peggle Enhanced: descompilação da versão de iOS portada ao MonoGame, inclui Peggle + Nights + Extreme + WoW, APK completo — nada a trazer.",
   "genres": [
-   "Puzzle"
+   "Puzzle",
+   "Arcade"
   ],
   "platforms": [
    "iPhone OS"
@@ -39313,7 +39715,9 @@
   "name": "Pokémon Pinball: Ruby & Sapphire — JVPPBPort (GBA)",
   "cover": "04373450d8.jpg",
   "summary": "O pinball de Pokémon do GBA em porte nativo, com a física igual à do original. Teste público experimental.",
-  "genres": [],
+  "genres": [
+   "Arcade"
+  ],
   "platforms": [
    "GBA"
   ],
@@ -40555,7 +40959,8 @@
   "cover": "f122a11cf2.jpg",
   "summary": "Romance visual/RPG de cartas do PS Vita.",
   "genres": [
-   "RPG"
+   "RPG",
+   "Romance visual"
   ],
   "platforms": [
    "PS Vita"
@@ -41702,7 +42107,9 @@
   "name": "红楼梦四合一 — Dream of the Red Chamber (4 em 1)",
   "cover": "5972c17631.jpg",
   "summary": "Romances visuais chineses de 2009 e 2010 (simplificado e tradicional) refeitos em Ren'Py: quatro versões separadas num lançador só, segundo o projeto.",
-  "genres": [],
+  "genres": [
+   "Romance visual"
+  ],
   "platforms": [
    "PC"
   ],

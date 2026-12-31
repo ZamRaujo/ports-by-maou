@@ -3,7 +3,7 @@
   "id": "pc",
   "name": "PC",
   "gamesPlatformLabel": "PC",
-  "description": "384 portes de PC no catálogo."
+  "description": "388 portes de PC no catálogo."
  },
  {
   "id": "xbox-360",
@@ -27,7 +27,7 @@
   "id": "playstation-2",
   "name": "PlayStation 2",
   "gamesPlatformLabel": "PlayStation 2",
-  "description": "35 portes de PlayStation 2 no catálogo."
+  "description": "36 portes de PlayStation 2 no catálogo."
  },
  {
   "id": "nintendo-64",
@@ -45,7 +45,13 @@
   "id": "gamecube",
   "name": "GameCube",
   "gamesPlatformLabel": "GameCube",
-  "description": "29 portes de GameCube no catálogo."
+  "description": "30 portes de GameCube no catálogo."
+ },
+ {
+  "id": "game-boy-advance",
+  "name": "Game Boy Advance",
+  "gamesPlatformLabel": "Game Boy Advance",
+  "description": "28 portes de Game Boy Advance no catálogo."
  },
  {
   "id": "playstation",
@@ -60,22 +66,16 @@
   "description": "28 portes de Android no catálogo."
  },
  {
-  "id": "game-boy-advance",
-  "name": "Game Boy Advance",
-  "gamesPlatformLabel": "Game Boy Advance",
-  "description": "27 portes de Game Boy Advance no catálogo."
+  "id": "psp",
+  "name": "PSP",
+  "gamesPlatformLabel": "PSP",
+  "description": "22 portes de PSP no catálogo."
  },
  {
   "id": "super-nintendo",
   "name": "Super Nintendo",
   "gamesPlatformLabel": "Super Nintendo",
   "description": "22 portes de Super Nintendo no catálogo."
- },
- {
-  "id": "psp",
-  "name": "PSP",
-  "gamesPlatformLabel": "PSP",
-  "description": "21 portes de PSP no catálogo."
  },
  {
   "id": "outra",
