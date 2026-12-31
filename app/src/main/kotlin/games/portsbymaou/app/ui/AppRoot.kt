@@ -734,6 +734,12 @@ fun AppRoot(
                         catalog = catalog,
                         onDownloads = { openGameId = null; openHandheldId = null; overlay = Overlay.Downloads },
                         onSalvard = { openGameId = null; openHandheldId = null; overlay = Overlay.Salvard },
+                        salvosCount = state.favorites.size,
+                        onGenero = { g ->
+                            openGameId = null; openHandheldId = null; overlay = null
+                            onFilter { f -> GameFilter(genres = setOf(g), sort = f.sort, sortReversed = f.sortReversed) }
+                            tab = MainTab.Games
+                        },
                         barWithBack = overlay != null && openGameId == null && openHandheldId == null,
                         onOpenGame = { openGameId = it },
                     )
@@ -1175,6 +1181,8 @@ private fun TopBar(
     catalog: games.portsbymaou.core.Catalog? = null,
     onDownloads: () -> Unit = {},
     onSalvard: () -> Unit = {},
+    salvosCount: Int = 0,
+    onGenero: (String) -> Unit = {},
     /** The open page is one opened over a tab (not a game or device page): its title may sit beside the back arrow. */
     barWithBack: Boolean = false,
     onOpenGame: (String) -> Unit = {},
@@ -1273,7 +1281,25 @@ private fun TopBar(
                     Column(Modifier.onPreviewKeyEvent { e ->
                         if (e.key == openKey) { if (e.type == KeyEventType.KeyDown) menu = false; true } else false
                     }) {
-                        MenuRow("Jogos salvos", null, androidx.compose.material.icons.Icons.Filled.Favorite, modifier = Modifier.focusRequester(firstItem)) { menu = false; onSalvard() }
+                        MenuRow(
+                            "Jogos salvos",
+                            if (salvosCount > 0) "● $salvosCount salvos neste aparelho" else null,
+                            androidx.compose.material.icons.Icons.Filled.Favorite,
+                            modifier = Modifier.focusRequester(firstItem),
+                        ) { menu = false; onSalvard() }
+                        // Paridade com o site: categorias expansíveis no menu.
+                        var generosAbertos by remember { mutableStateOf(false) }
+                        MenuRow(
+                            "Gêneros", if (generosAbertos) "▾" else "▸",
+                            androidx.compose.material.icons.Icons.Filled.Favorite,
+                        ) { generosAbertos = !generosAbertos }
+                        if (generosAbertos) {
+                            listOf("RPG", "Ação", "Tiro", "Corrida", "Plataforma", "Terror", "Luta", "Estratégia").forEach { g ->
+                                MenuRow(g, null, androidx.compose.material.icons.Icons.Filled.Favorite) {
+                                    menu = false; onGenero(g)
+                                }
+                            }
+                        }
                         MenuRow("Enviar porte", null, ApIcons.Lightbulb) { menu = false; haptics.perform(Haptic.Select); onAdd() }
                         MenuRow("Configurações", null, Icons.Filled.Settings) { menu = false; onSettings() }
                     }

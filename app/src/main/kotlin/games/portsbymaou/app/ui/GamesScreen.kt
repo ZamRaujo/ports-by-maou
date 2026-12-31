@@ -146,6 +146,11 @@ fun GamesScreen(
             placeholder = "Buscar jogos",
         )
         RecentSearchStrip("games", searchActive, filter.query, { q -> change { it.copy(query = q) } })
+        // Paridade com o site: atalhos de categoria na busca vazia e índice A–Z com contagem.
+        if (searchActive && filter.query.isBlank()) {
+            AtalhosCategoria { g -> change { GameFilter(genres = setOf(g), sort = it.sort, sortReversed = it.sortReversed) } }
+        }
+        IndiceAZ(catalog, onOpen)
         // ---- Tab rail (styled like the dock): All Games, Ready To Run, Requires Game Files, Systems. Tapping Systems slides
         // the first three away to the left and opens the system tabs to the right; the back arrow returns to Requires Game Files.
         var systemsMode by rememberSaveable { mutableStateOf(filter.systems.isNotEmpty()) }

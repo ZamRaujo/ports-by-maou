@@ -269,6 +269,8 @@ fun GameDetailScreen(
         }
 
         Column(Modifier.padding(horizontal = if (landscape) 24.dp else 16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+            // Paridade com o site: caminho de volta, Compartilhar e Copiar link.
+            CaminhoECompartilhar(game)
             // ---- Stats (portrait; landscape has them beside the cover): community rating, how it runs (tap for the
             // reports), and game files or the Android version.
             if (!landscape && !game.isRadar) Box(fadeIn) { HeaderStats(game, gameReports.size, reportAverage, onCompat = toCompat, onFiles = toFiles) }

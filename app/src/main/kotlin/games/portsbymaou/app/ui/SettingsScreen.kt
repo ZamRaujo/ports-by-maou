@@ -251,10 +251,12 @@ fun SettingsScreen(
             { LinkRow("Reiniciar o Heavenly Ports") { restartApp(context) } },
         )
 
+        GroupLabel("Perguntas frequentes")
+        Group({ PerguntasFrequentes() })
+
         GroupLabel("Ajuda")
         Group(
             { LinkRow("Como atualizar portes com o Obtainium") { context.openUrl("$SITE/how-to-obtainium") } },
-            { LinkRow("Perguntas frequentes") { context.openUrl("$SITE/faqs") } },
             { LinkRow("Política de privacidade") { context.openUrl("$SITE/privacy") } },
             { LinkRow("Termos de uso") { context.openUrl("$SITE/terms") } },
             { LinkRow("Aviso de afiliados") { context.openUrl("$SITE/affiliate-disclosure") } },
